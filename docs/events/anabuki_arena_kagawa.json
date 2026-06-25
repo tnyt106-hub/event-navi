@@ -1,6 +1,6 @@
 {
   "venue_id": "anabuki_arena_kagawa",
-  "last_success_at": "2026-06-13",
+  "last_success_at": "2026-06-25",
   "events": [
     {
       "title": "プラセール フットサルスクール",
@@ -157,6 +157,33 @@
         ],
         "flags": [
           "night"
+        ]
+      }
+    },
+    {
+      "title": "第79回四国高等学校バレーボール選手権大会",
+      "date_from": "2026-06-19",
+      "date_to": "2026-06-21",
+      "open_time": "08:30",
+      "start_time": "15:30",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": null,
+      "source_url": "https://kagawa-arena.com/event/1353/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "free",
+          "weekend"
         ]
       }
     },
@@ -326,7 +353,7 @@
       "description": null,
       "image_url": null,
       "price": "無料",
-      "contact": "050-8882-5252",
+      "contact": "サンポート高松トライアスロン大会事務局\r\n050-8882-5252",
       "source_url": "https://kagawa-arena.com/event/1154/",
       "source_type": "hybrid_api_scraping",
       "venue_name": null,
@@ -472,6 +499,30 @@
         "flags": [
           "weekend"
         ]
+      }
+    },
+    {
+      "title": "かがわドリームスポーツ教室（柔道）",
+      "date_from": "2026-07-20",
+      "date_to": "2026-07-20",
+      "open_time": null,
+      "start_time": "13:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "香川県教育委員会事務局保健体育課スポーツグループ　087ｰ832ｰ3762",
+      "source_url": "https://kagawa-arena.com/event/1398/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
       }
     },
     {
@@ -827,6 +878,33 @@
       }
     },
     {
+      "title": "全日本卓球選手権大会(カデットの部)香川県予選会",
+      "date_from": "2026-09-05",
+      "date_to": "2026-09-05",
+      "open_time": "08:00",
+      "start_time": "08:15",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": null,
+      "source_url": "https://kagawa-arena.com/event/1397/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
       "title": "香川県レディース卓球フェスティバル大会",
       "date_from": "2026-09-06",
       "date_to": "2026-09-06",
@@ -1002,6 +1080,33 @@
           "sports"
         ],
         "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "【Mrs. GREEN APPLE】Mrs. GREEN APPLE Ringo Jam Tour “SHADOWS”",
+      "date_from": "2026-09-30",
+      "date_to": "2026-10-01",
+      "open_time": "17:00",
+      "start_time": "18:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "指定席　15,000円(税込)\r\n着席指定席　15,000円(税込)",
+      "contact": "デューク高松 087-822-2520（平日11:00～17:00）",
+      "source_url": "https://kagawa-arena.com/event/1392/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "paid",
           "night"
         ]
       }
@@ -1278,6 +1383,58 @@
       "price": null,
       "contact": "公式サイトにお問い合わせください。",
       "source_url": "https://kagawa-arena.com/event/1301/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2026-12-16",
+      "date_to": "2026-12-16",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1388/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2026-12-23",
+      "date_to": "2026-12-23",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1389/",
       "source_type": "hybrid_api_scraping",
       "venue_name": null,
       "status": null,

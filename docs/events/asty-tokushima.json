@@ -1,6 +1,6 @@
 {
   "venue_id": "asty-tokushima",
-  "last_success_at": "2026-06-13",
+  "last_success_at": "2026-06-25",
   "events": [
     {
       "title": "とくしま就活ナビ 企業・団体就職ガイダンス",
@@ -493,13 +493,138 @@
       }
     },
     {
-      "title": "ＪＡ共済 防災フェスタ",
+      "title": "阿波おどりの練習と練習風景の観覧",
+      "date_from": "2026-06-18",
+      "date_to": "2026-06-18",
+      "open_time": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n有名連の阿波おどり練習風景を観覧いただけます。私服での練習です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2924.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "阿波おどりの練習と練習風景の観覧",
+      "date_from": "2026-06-19",
+      "date_to": "2026-06-19",
+      "open_time": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n有名連の阿波おどり練習風景を観覧いただけます。私服での練習です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2924.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "阿波おどりの練習と練習風景の観覧",
+      "date_from": "2026-06-22",
+      "date_to": "2026-06-22",
+      "open_time": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n有名連の阿波おどり練習風景を観覧いただけます。私服での練習です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2924.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "阿波おどりの練習と練習風景の観覧",
+      "date_from": "2026-06-23",
+      "date_to": "2026-06-23",
+      "open_time": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n有名連の阿波おどり練習風景を観覧いただけます。私服での練習です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2924.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "阿波おどりの練習と練習風景の観覧",
+      "date_from": "2026-06-25",
+      "date_to": "2026-06-25",
+      "open_time": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n有名連の阿波おどり練習風景を観覧いただけます。私服での練習です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2924.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "※台風接近のため中止※ＪＡ共済 防災フェスタ",
       "date_from": "2026-06-27",
       "date_to": "2026-06-27",
       "open_time": null,
       "start_time": "10:00",
       "end_time": null,
-      "description": "会場: 多目的ホール\n親子で楽しむ防災イベント",
+      "description": "会場: 多目的ホール\n台風接近のため中止となりましたが、日程変更の予定は今のところございません。",
       "image_url": null,
       "price": "入場無料",
       "contact": null,
@@ -514,6 +639,81 @@
         "flags": [
           "free",
           "weekend"
+        ]
+      }
+    },
+    {
+      "title": "阿波おどりの練習と練習風景の観覧",
+      "date_from": "2026-06-28",
+      "date_to": "2026-06-28",
+      "open_time": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n有名連の阿波おどり練習風景を観覧いただけます。私服での練習です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2924.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "阿波おどりの練習と練習風景の観覧",
+      "date_from": "2026-06-29",
+      "date_to": "2026-06-29",
+      "open_time": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n有名連の阿波おどり練習風景を観覧いただけます。私服での練習です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2924.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "阿波おどりの練習と練習風景の観覧",
+      "date_from": "2026-06-30",
+      "date_to": "2026-06-30",
+      "open_time": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n有名連の阿波おどり練習風景を観覧いただけます。私服での練習です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2924.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
         ]
       }
     },
@@ -539,6 +739,56 @@
         "flags": [
           "paid",
           "weekend"
+        ]
+      }
+    },
+    {
+      "title": "Human-Robot World Challenge 2026 LIVE WITH ROBOTS",
+      "date_from": "2026-07-18",
+      "date_to": "2026-07-18",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n「ロボットを見る時代」から「ロボットと生きる時代」へをコンセプトに本イベントでは、シェイクスピア劇や阿波踊りといった文化プログラムを通じて、ロボットの役割を「作業者」から「共に生きる存在」へと拡張し、安全性を前提とした人とロボットの新しい関係性を提示します。",
+      "image_url": null,
+      "price": "入場料：2,980円（税込）※子供など一部無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2373.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [],
+        "flags": [
+          "free",
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "Human-Robot World Challenge 2026 LIVE WITH ROBOTS",
+      "date_from": "2026-07-19",
+      "date_to": "2026-07-19",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n「ロボットを見る時代」から「ロボットと生きる時代」へをコンセプトに本イベントでは、シェイクスピア劇や阿波踊りといった文化プログラムを通じて、ロボットの役割を「作業者」から「共に生きる存在」へと拡張し、安全性を前提とした人とロボットの新しい関係性を提示します。",
+      "image_url": null,
+      "price": "入場料：2,980円（税込）※子供など一部無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2373.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [],
+        "flags": [
+          "free",
+          "paid"
         ]
       }
     }

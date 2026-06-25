@@ -1,57 +1,29 @@
 {
   "venue_id": "kochi-skbh",
-  "last_success_at": "2026-06-13",
+  "last_success_at": "2026-06-25",
   "events": [
     {
-      "title": "FORUM8 presents 松任谷由実 THE WORMHOLE TOUR 2025-26",
-      "date_from": "2026-06-13",
-      "date_to": "2026-06-13",
-      "open_time": "17:00",
-      "start_time": "18:00",
-      "end_time": "20:00",
+      "title": "高知県文化施設協議会 「文化施設のアクセシビリティーを学ぶ ～だれでも参加できる環境づくり～」",
+      "date_from": "2026-07-07",
+      "date_to": "2026-07-07",
+      "open_time": "10:30",
+      "start_time": "11:00",
+      "end_time": "17:00",
       "description": null,
       "image_url": null,
-      "price": "完売",
+      "price": "関係者",
       "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2852",
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2881",
       "source_type": "web",
       "venue_name": "高知県立県民文化ホール オレンジホール",
       "status": null,
       "body": null,
       "tags": {
-        "type": "performance",
+        "type": "workshop",
         "genres": [
-          "music"
+          "culture"
         ],
-        "flags": [
-          "night",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "NHK公開収録「新・BS日本のうた」",
-      "date_from": "2026-06-18",
-      "date_to": "2026-06-18",
-      "open_time": "17:50",
-      "start_time": "18:30",
-      "end_time": "20:30",
-      "description": null,
-      "image_url": null,
-      "price": "事前申込（入場無料） ★観覧のお申し込みはこちらから&darr;&darr; NHKオンライン イベント・インフォメーション 観覧申し込み締切： 2026年5月24日（日）午後11時59分まで",
-      "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2853",
-      "source_type": "web",
-      "venue_name": "高知県立県民文化ホール オレンジホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free",
-          "night"
-        ]
+        "flags": []
       }
     },
     {
@@ -59,8 +31,8 @@
       "date_from": "2026-07-18",
       "date_to": "2026-07-18",
       "open_time": "13:30",
-      "start_time": null,
-      "end_time": null,
+      "start_time": "14:00",
+      "end_time": "16:00",
       "description": null,
       "image_url": null,
       "price": "全席指定 前売 3,800円 ※未就学児入場不可 ※当日は500円UP ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください",
@@ -108,9 +80,9 @@
       "title": "高知県立県民文化ホール開館50周年 ウルトラヒーローズ THE LIVE～紡ぎ続ける物語～ in 高知",
       "date_from": "2026-07-25",
       "date_to": "2026-07-25",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
+      "open_time": "10:00",
+      "start_time": "10:30",
+      "end_time": "12:00",
       "description": null,
       "image_url": null,
       "price": "全席指定 前売 4,000円 ※当日は500円UP ※ 下記「チケット購入時の注意事項」をご確認ください。",
@@ -140,7 +112,7 @@
       "end_time": "12:30",
       "description": null,
       "image_url": null,
-      "price": "全席自由 一般（高校生以上） 1,000円 こども（中学生以下） 500円 ※当日は各200円UP ※2歳以下膝上無料 ※チケット1枚につき、お一人様１回限り有効 ※各部入替制 ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください ★トークイベント「物語から現実の宇宙（そら）へ」は、上映会チケットをチケットをお持ちの方ならどなたでも参加できます",
+      "price": "全席自由 一般（高校生以上） 1,000円 こども（中学生以下） 500円 ※当日は各200円UP ※2歳以下膝上無料 ※チケット1枚につき、お一人様１回限り有効 ※各部入替制 ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください ★トークイベント「物語から現実の宇宙（そら）へ」は、上映会チケットをお持ちの方ならどなたでも参加できます",
       "contact": null,
       "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2843",
       "source_type": "web",
@@ -195,7 +167,7 @@
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "全席指定 A席 9,500円 ※未就学児入場不可 ＜6/13(土）10:00～一般発売開始＞",
+      "price": "全席指定 A席 9,500円 ※未就学児入場不可 ＜当館取り扱い分は完売しました＞",
       "contact": null,
       "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2870",
       "source_type": "web",
@@ -210,6 +182,33 @@
         "flags": [
           "paid",
           "family"
+        ]
+      }
+    },
+    {
+      "title": "珠玉の名曲コンサート ～高知コンサート・グループの仲間と共に～ in 香南市",
+      "date_from": "2026-09-13",
+      "date_to": "2026-09-13",
+      "open_time": "13:30",
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "入場無料 ※予約不要、自由席",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2873",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "free",
+          "weekend"
         ]
       }
     },

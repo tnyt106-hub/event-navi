@@ -1,6 +1,6 @@
 {
   "venue_id": "awagin-hall",
-  "last_success_at": "2026-06-13",
+  "last_success_at": "2026-06-25",
   "events": [
     {
       "title": "第45期徳島県シルバー大学校入学式",
@@ -316,7 +316,7 @@
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "大展示室 A展示室 展示室6・7 一般・会員・関係者 大学生以上 150円 高校生以下 無料",
+      "price": "大展示室／A展示室／展示室6・7 一般・会員・関係者 大学生以上 150円 高校生以下 無料",
       "contact": null,
       "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
       "source_type": "web",
@@ -366,7 +366,7 @@
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "大展示室 A展示室 B展示室 一般 無料",
+      "price": "大展示室／A展示室／B展示室 一般 無料",
       "contact": null,
       "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
       "source_type": "web",

@@ -1,61 +1,7 @@
 {
   "venue_id": "akagane-museum",
-  "last_success_at": "2026-06-13",
+  "last_success_at": "2026-06-25",
   "events": [
-    {
-      "title": "展覧会 新居浜市美術館 令和８年度春季特別展 木村伊兵衛 写真に生きる",
-      "date_from": "2026-04-25",
-      "date_to": "2026-06-21",
-      "open_time": null,
-      "start_time": "09:30",
-      "end_time": null,
-      "description": "会場: 展示室1・2 （あかがねミュージアム２階）",
-      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/04/0326_%E3%83%81%E3%83%A9%E3%82%B7_s_%E3%83%9A%E3%83%BC%E3%82%B8_1-724x1024.jpg",
-      "price": "一般1,000（800）円／65歳以上800（600）円/大学生以下無料 ＊ただし小学生以下は保護者の同伴が必要です。 ※（ ）内は、前売り及び20名以上の団体料金です。 ※身体障害者手帳、療育手帳、精神障害者保健福祉手帳、をお持ちの方(介助者1名を含む)は無料です。 ＊一般料金以外でご利用の方は、学生証や年齢確認のできるものをご持参ください。",
-      "contact": "新居浜市美術館 0897-65-3580",
-      "source_url": "https://akaganemuseum.jp/event/event-14718",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [
-          "art"
-        ],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "展覧会 にいはまの写真家展",
-      "date_from": "2026-05-26",
-      "date_to": "2026-06-21",
-      "open_time": null,
-      "start_time": "09:30",
-      "end_time": null,
-      "description": "会場: 市民ギャラリー",
-      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/05/%E5%BE%8C%E6%9C%9F_%E5%86%99%E7%9C%9F%E5%B1%95_A4%E3%83%81%E3%83%A9%E3%82%B7_%E3%83%9A%E3%83%BC%E3%82%B8_1-724x1024.jpg",
-      "price": "無料",
-      "contact": "新居浜市美術館 0897-65-3580",
-      "source_url": "https://akaganemuseum.jp/event/event-15021",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [
-          "art"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
     {
       "title": "展覧会 「FAN! FUN! にいはま」 知ってほしい！新居浜のこと、Akaganeのこと",
       "date_from": "2025-11-22",
@@ -84,31 +30,7 @@
       }
     },
     {
-      "title": "イベント あかがねシネマ 『雨に唄えば』",
-      "date_from": "2026-06-13",
-      "date_to": "2026-06-13",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 多目的ホール(あかがね座)",
-      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/05/%E9%9B%A8%E3%81%AB%E5%94%84%E3%81%88%E3%81%B0%EF%BC%BF%E3%83%81%E3%83%A9%E3%82%B7.jpg",
-      "price": null,
-      "contact": "あかがねミュージアム 0897-31-0305",
-      "source_url": "https://akaganemuseum.jp/event/event-14910",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "screening",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "展覧会 新居浜市美術館 令和８年度特別展 「カルン・タカール・コレクション インド更紗 世界をめぐる物語」",
+      "title": "展覧会 新居浜市美術館 令和８年度夏季特別展 「カルン・タカール・コレクション インド更紗 世界をめぐる物語」",
       "date_from": "2026-07-25",
       "date_to": "2026-09-27",
       "open_time": null,
@@ -127,33 +49,6 @@
         "type": "exhibition",
         "genres": [
           "art"
-        ],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "イベント 明和電機★UMEツアー2026 全国 47都道府県ひとりコンサート",
-      "date_from": "2026-06-23",
-      "date_to": "2026-06-23",
-      "open_time": null,
-      "start_time": "19:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール(あかがね座)",
-      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/05/%E6%98%8E%E5%92%8C%E9%9B%BB%E6%A9%9F%E3%83%81%E3%83%A9%E3%82%B7-723x1024.jpg",
-      "price": "前売り/当日 2,000円 小学生以下 1,000円 ※3歳以下は無料、但し座席が必要な場合は小学生以下のチケットの対象となります。",
-      "contact": "あかがねミュージアム 0897-31-0305",
-      "source_url": "https://akaganemuseum.jp/event/event-14997",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
         ],
         "flags": [
           "free",
@@ -259,6 +154,87 @@
         "flags": [
           "free",
           "night"
+        ]
+      }
+    },
+    {
+      "title": "展覧会 四国一水会展",
+      "date_from": "2026-07-01",
+      "date_to": "2026-07-05",
+      "open_time": null,
+      "start_time": "09:30",
+      "end_time": null,
+      "description": "会場: 市民ギャラリー",
+      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/06/%E4%B8%80%E6%B0%B4%E4%BC%9A-724x1024.jpg",
+      "price": "無料",
+      "contact": "あかがねミュージアム 0897-31-0305",
+      "source_url": "https://akaganemuseum.jp/event/event-15183",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "exhibition",
+        "genres": [
+          "art"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "ワークショップ・教室 あかがね遊んでサイエンスショー 「ふしぎな動き」",
+      "date_from": "2026-07-05",
+      "date_to": "2026-07-05",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": null,
+      "description": "会場: 創作スペース",
+      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/05/2026%E5%A4%8F%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%81%E3%83%A9%E3%82%B7rgb-724x1024.jpg",
+      "price": "無料（要申込・抽選） [対象] 小学生",
+      "contact": "あかがねミュージアム 0897-31-0305",
+      "source_url": "https://akaganemuseum.jp/event/event-15015",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "workshop",
+        "genres": [
+          "science"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "イベント コーロ・ミリオーレ 10周年コンサート",
+      "date_from": "2026-07-26",
+      "date_to": "2026-07-26",
+      "open_time": null,
+      "start_time": "13:30",
+      "end_time": null,
+      "description": "会場: 多目的ホール(あかがね座)",
+      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/06/%E3%82%B3%E3%83%BC%E3%83%AD%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%BC%E3%83%AC-722x1024.jpg",
+      "price": "無料",
+      "contact": "あかがねミュージアム 0897-31-0305",
+      "source_url": "https://akaganemuseum.jp/event/event-15097",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "free",
+          "weekend"
         ]
       }
     }

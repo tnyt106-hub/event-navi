@@ -1,7 +1,7 @@
 {
   "venue_id": "kenbun",
   "venue_name": "愛媛県県民文化会館",
-  "last_success_at": "2026-06-13",
+  "last_success_at": "2026-06-25",
   "events": [
     {
       "title": "令和8年度愛媛県消防大会",
@@ -1238,7 +1238,7 @@
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "全席指定 早割：2,000円（～3月31日まで）、前売り：2,500円（当日3,000円）",
+      "price": "全席指定 前売り：2,500円（当日3,000円）",
       "contact": null,
       "source_url": "https://www.kenbun.jp/event/3688/",
       "source_type": null,
@@ -1280,6 +1280,31 @@
       }
     },
     {
+      "title": "縣文怪談",
+      "date_from": "2026-07-18",
+      "date_to": "2026-07-18",
+      "open_time": "16:00",
+      "start_time": "16:30",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "第1部、第2部：前売2,000円／当日2,500円、1部・2部通し参加：前売3,500円／当日4,500円",
+      "contact": null,
+      "source_url": "https://www.kenbun.jp/event/4246/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "paid",
+          "night"
+        ]
+      }
+    },
+    {
       "title": "第28回NHK交響楽団 松山定期演奏会",
       "date_from": "2026-07-19",
       "date_to": "2026-07-19",
@@ -1303,6 +1328,33 @@
         ],
         "flags": [
           "paid",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "韓国旅FESTA 松山空港からちょっと韓国まで",
+      "date_from": "2026-07-20",
+      "date_to": "2026-07-20",
+      "open_time": "16:00",
+      "start_time": "17:00",
+      "end_time": "18:30",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": null,
+      "source_url": "https://www.kenbun.jp/event/4245/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "nature"
+        ],
+        "flags": [
+          "free",
           "night"
         ]
       }
@@ -1384,6 +1436,28 @@
           "paid",
           "night"
         ]
+      }
+    },
+    {
+      "title": "第31回 愛媛県市議会議員研修会",
+      "date_from": "2026-07-29",
+      "date_to": "2026-07-29",
+      "open_time": "12:30",
+      "start_time": "13:30",
+      "end_time": "15:30",
+      "description": null,
+      "image_url": null,
+      "price": "関係者のみ",
+      "contact": null,
+      "source_url": "https://www.kenbun.jp/event/4242/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "lecture",
+        "genres": [],
+        "flags": []
       }
     },
     {
@@ -1905,6 +1979,33 @@
       }
     },
     {
+      "title": "全学年対象 インターンシップフェア",
+      "date_from": "2026-08-02",
+      "date_to": "2026-08-02",
+      "open_time": "12:00",
+      "start_time": "13:00",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": null,
+      "source_url": "https://www.kenbun.jp/event/4254/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "lecture",
+        "genres": [
+          "business"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
       "title": "愛媛県県民文化会館開館40周年記念",
       "date_from": "2026-08-09",
       "date_to": "2026-08-09",
@@ -2155,6 +2256,33 @@
         ],
         "flags": [
           "free"
+        ]
+      }
+    },
+    {
+      "title": "第71回 愛媛県保育事業研修大会",
+      "date_from": "2026-08-29",
+      "date_to": "2026-08-29",
+      "open_time": "10:30",
+      "start_time": "11:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": null,
+      "source_url": "https://www.kenbun.jp/event/4256/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "free",
+          "weekend"
         ]
       }
     },
@@ -3033,31 +3161,6 @@
       }
     },
     {
-      "title": "Dance party10",
-      "date_from": "2026-09-20",
-      "date_to": "2026-09-20",
-      "open_time": "12:00",
-      "start_time": "12:00",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "有料￥12,000-",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/4129/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
       "title": "Music Concert in2026 (ピアノ発表会）",
       "date_from": "2026-09-20",
       "date_to": "2026-09-20",
@@ -3742,6 +3845,33 @@
           "culture"
         ],
         "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "愛媛県県民文化会館開館40周年記念",
+      "date_from": "2026-10-18",
+      "date_to": "2026-10-18",
+      "open_time": "11:00",
+      "start_time": "11:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.kenbun.jp/event/4253/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "culture"
+        ],
+        "flags": [
+          "free",
           "weekend"
         ]
       }
@@ -5113,6 +5243,57 @@
         "genres": [],
         "flags": [
           "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "愛媛県県民文化会館開館40周年記念",
+      "date_from": "2026-12-20",
+      "date_to": "2026-12-20",
+      "open_time": "13:00",
+      "start_time": "14:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "Ｓ席（１階）￥7,000-、Ａ席（２、３階）￥5,000-（全席指定・税込）",
+      "contact": null,
+      "source_url": "https://www.kenbun.jp/event/4133/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "culture"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "クリスマス発表会",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-26",
+      "open_time": "9:00",
+      "start_time": "9:15",
+      "end_time": "12:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": null,
+      "source_url": "https://www.kenbun.jp/event/4258/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
           "weekend"
         ]
       }
@@ -7974,306 +8155,6 @@
         "flags": [
           "paid",
           "weekend"
-        ]
-      }
-    },
-    {
-      "title": "令和7年度北中・城北高女・松山北高",
-      "date_from": "2025-06-14",
-      "date_to": "2025-06-14",
-      "open_time": "16:00",
-      "start_time": "17:00",
-      "end_time": "19:30",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2205/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [
-          "nature"
-        ],
-        "flags": [
-          "night",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第50回えひめこどものための音楽会",
-      "date_from": "2025-06-14",
-      "date_to": "2025-06-14",
-      "open_time": "14:00",
-      "start_time": "14:30",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "小学校を通して事前申し込み",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2221/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [
-          "music",
-          "kids"
-        ],
-        "flags": [
-          "weekend",
-          "family"
-        ]
-      }
-    },
-    {
-      "title": "第52回愛媛交響楽団サマーコンサート",
-      "date_from": "2025-06-15",
-      "date_to": "2025-06-15",
-      "open_time": "14:00",
-      "start_time": "14:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "有料（前売券：指定席2,000円、一般席1,500円、小・中・高生700円／当日券：指定席2,200円、一般席1,700円、小・中・高生800円）",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2222/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "研鑽会",
-      "date_from": "2025-06-18",
-      "date_to": "2025-06-18",
-      "open_time": "12:30",
-      "start_time": "13:00",
-      "end_time": "16:10",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2206/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "KISUKE SUMMIT2025",
-      "date_from": "2025-06-19",
-      "date_to": "2025-06-19",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2561/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "令和7年度（公社）愛媛県建築士会",
-      "date_from": "2025-06-20",
-      "date_to": "2025-06-20",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2278/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "演奏講座",
-      "date_from": "2025-06-21",
-      "date_to": "2025-06-21",
-      "open_time": "9:30",
-      "start_time": "10:00",
-      "end_time": "12:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料（要事前申し込み）",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2152/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第48回全日本おかあさんコーラス",
-      "date_from": "2025-06-22",
-      "date_to": "2025-06-22",
-      "open_time": "12:30",
-      "start_time": "13:00",
-      "end_time": "16:30",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2281/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "令和7年度愛媛県原子力防災基礎研修",
-      "date_from": "2025-06-23",
-      "date_to": "2025-06-23",
-      "open_time": "9:10",
-      "start_time": "9:30",
-      "end_time": "17:10",
-      "description": null,
-      "image_url": null,
-      "price": "関係者のみ",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2563/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": []
-      }
-    },
-    {
-      "title": "えひめ中央農業協同組合",
-      "date_from": "2025-06-24",
-      "date_to": "2025-06-24",
-      "open_time": "12:00",
-      "start_time": "13:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2279/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": []
-      }
-    },
-    {
-      "title": "令和7年度愛媛県食生活改善推進連絡協議会総会",
-      "date_from": "2025-06-25",
-      "date_to": "2025-06-25",
-      "open_time": "10:00",
-      "start_time": "10:30",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2224/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [
-          "food"
-        ],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "愛媛医療生活協同組合",
-      "date_from": "2025-06-25",
-      "date_to": "2025-06-25",
-      "open_time": "10:00",
-      "start_time": "10:30",
-      "end_time": "15:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2119/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free"
         ]
       }
     },

@@ -1,7 +1,7 @@
 {
   "venue_id": "ehime_prefectural_museum_of_art",
   "venue_name": "愛媛県美術館",
-  "last_success_at": "2026-06-13",
+  "last_success_at": "2026-06-25",
   "events": [
     {
       "title": "金曜ロードショーとジブリ展愛媛展",
@@ -366,59 +366,6 @@
       }
     },
     {
-      "title": "アルフォンス・ミュシャ展 ーアール・ヌーヴォーの華ー",
-      "date_from": "2025-04-12",
-      "date_to": "2025-06-22",
-      "open_time": null,
-      "start_time": "09:40",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "1500円",
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/exhibition/detail/72a5c320-67ac-4d16-8ece-8cf42fecc179",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館 本館1階 企画展示室1・2",
-      "status": null,
-      "body": "期間原文: 2025年4月12日（土）～2025年6月22日（日）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 観覧料 前売料金 当日料金 一般 1500円 1700円 高大生 600円 800円 小中生 400円 600円 ※団体(20名以上)は前売り料金で当日入場できます。 ※障がい者手帳等をお持ちの方とその介護者1名は無料です。 ※本展観覧当日に限りコレクション展もご覧いただけます。 ※未就学児は観覧無料です。 ※前売り券の大口購入で割引があります。詳しくは事務局（アルフォンス・ミュシャ展実行委員会事務局（南海放送）TEL：089-915-3838（平日 9:30～17:00））までお問い合わせください。",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "コレクション展Ⅰ／2025 コレクション・ハイライト/令和6年度新収蔵品展/日本美術にみる自然の線、かたち、色",
-      "date_from": "2025-04-07",
-      "date_to": "2025-06-15",
-      "open_time": null,
-      "start_time": "09:40",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "340円",
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/exhibition/detail/6946b502-55aa-4990-b1e0-c9d858904dd7",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館 愛媛県美術館 本館２階 常設展示室1・2",
-      "status": null,
-      "body": "期間原文: 2025年4月7日（月）～2025年6月15日（日）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 観覧料 当日料金 団体料金（20名以上） 一般 340円 270円 高大生 230円 180円 Ａ：中学生以下の方 Ｂ：満65歳以上の方 Ｃ：療育手帳をお持ちの方 Ｄ：身体障害者手帳をお持ちの方 Ｅ：精神障害者保健福祉手帳をお持ちの方 Ｆ：企画展チケットをお持ちの方 ※B～Eの方は証明書及び手帳をご提示ください。 ※C・D・Eの方で介護が必要な場合は、介護者も免除されます。 ※手帳に代えて、障害者手帳アプリ「ミライロＩＤ」画面の提示でも、障がい者減免を受けられます。 ※詳しくは美術館へお問い合わせください。",
-      "tags": {
-        "type": "exhibition",
-        "genres": [
-          "art",
-          "nature"
-        ],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
       "title": "コレクショントーク＋（プラス）",
       "date_from": "2026-04-01",
       "date_to": "2026-09-02",
@@ -517,30 +464,6 @@
       }
     },
     {
-      "title": "鑑賞プログラム「木曜トーク」",
-      "date_from": "2026-06-04",
-      "date_to": "2026-06-25",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/694f66d5-d8a5-4d58-95c5-d0a6232eee3c",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館",
-      "status": null,
-      "body": "期間原文: 2026年6月4日（木）11:00～11:30 2026年6月11日（木）11:00～11:30 2026年6月18日（木）11:00～11:30 2026年6月25日（木）11:00～11:30",
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
       "title": "インド藍の染め体験（ふらりコース）",
       "date_from": "2026-06-20",
       "date_to": "2026-09-19",
@@ -562,54 +485,6 @@
         "flags": [
           "weekend"
         ]
-      }
-    },
-    {
-      "title": "パラコード・ストラップ",
-      "date_from": "2026-06-21",
-      "date_to": "2026-06-21",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/96a071e7-1f27-4718-9127-876d1b8beebe",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館",
-      "status": null,
-      "body": "期間原文: 2026年6月21日（日）10:30～15:30",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "アート・ヤーンの紡ぎ方",
-      "date_from": "2026-06-24",
-      "date_to": "2026-06-24",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/0b3c4572-703c-4476-b702-29052e878f06",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館",
-      "status": null,
-      "body": "期間原文: 2026年6月24日（水）10:00～15:00",
-      "tags": {
-        "type": "other",
-        "genres": [
-          "art"
-        ],
-        "flags": []
       }
     },
     {
@@ -702,6 +577,74 @@
       "venue_name": "愛媛県美術館",
       "status": null,
       "body": "期間原文: 2026年7月5日（日）10:30～11:30 2026年7月5日（日）14:00～15:00 2026年7月12日（日）10:30～11:30 2026年7月12日（日）14:00～15:00",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "インド藍染め",
+      "date_from": "2026-07-08",
+      "date_to": "2026-07-08",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/event/info/c8c9ad9e-71c1-4433-8b00-dae2d2240ebf",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館",
+      "status": null,
+      "body": "期間原文: 2026年7月8日（水）10:30～12:00 2026年7月8日（水）13:30～15:00 2026年7月8日（水）15:00～16:30",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": []
+      }
+    },
+    {
+      "title": "フェルト",
+      "date_from": "2026-07-09",
+      "date_to": "2026-07-09",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/event/info/3a28f2fd-de43-4b3e-aa9a-7b7fad13bcc1",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館",
+      "status": null,
+      "body": "期間原文: 2026年7月9日（木）10:00～16:00",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": []
+      }
+    },
+    {
+      "title": "インド藍染め",
+      "date_from": "2026-07-11",
+      "date_to": "2026-07-11",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/event/info/130281c1-45f2-489b-9485-732c633404c7",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館",
+      "status": null,
+      "body": "期間原文: 2026年7月11日（土）10:30～12:00 2026年7月11日（土）13:30～15:00 2026年7月11日（土）15:00～16:30",
       "tags": {
         "type": "other",
         "genres": [],

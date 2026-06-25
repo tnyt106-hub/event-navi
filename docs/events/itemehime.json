@@ -1,6 +1,6 @@
 {
   "venue_id": "itemehime",
-  "last_success_at": "2026-06-13",
+  "last_success_at": "2026-06-25",
   "events": [
     {
       "title": "第232回えひめ青空市場",
@@ -78,6 +78,58 @@
         "flags": [
           "free",
           "paid"
+        ]
+      }
+    },
+    {
+      "title": "アルスターオート設立40周年記念 BMW､MINI 特別大商談会",
+      "date_from": "2026-07-18",
+      "date_to": "2026-07-18",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "0120-14-1108（9:30～18:00/火曜､第1･3水曜定休）",
+      "source_url": "https://itemehime.com/event/sale/2026/07/7130/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "lecture",
+        "genres": [
+          "business"
+        ],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "河原学園 大学園祭2026",
+      "date_from": "2026-07-11",
+      "date_to": "2026-07-11",
+      "open_time": null,
+      "start_time": "10:30",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "電話番号：089-943-5333、 089-931-9111 メールアドレス：contact@kawahara.ac.jp",
+      "source_url": "https://itemehime.com/event/exhibition/2026/07/7109/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
         ]
       }
     },
@@ -205,60 +257,6 @@
         "flags": [
           "free",
           "weekend"
-        ]
-      }
-    },
-    {
-      "title": "マイナビ インターンシップ＆キャリア発見フェア 松山会場",
-      "date_from": "2026-06-06",
-      "date_to": "2026-06-06",
-      "open_time": null,
-      "start_time": "13:00",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "csk-event3@mynavi.jp",
-      "source_url": "https://itemehime.com/event/event-other/2026/06/6754/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [
-          "nature",
-          "business"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "マイナビ進学フェア 松山会場",
-      "date_from": "2026-06-04",
-      "date_to": "2026-06-04",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "k-cyushikoku.event@mynavi.jp",
-      "source_url": "https://itemehime.com/event/event-other/2026/06/6744/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "business",
-        "genres": [
-          "nature"
-        ],
-        "flags": [
-          "free"
         ]
       }
     }

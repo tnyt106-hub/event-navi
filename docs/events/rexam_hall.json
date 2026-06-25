@@ -1,137 +1,7 @@
 {
   "venue_id": "rexam_hall",
-  "last_success_at": "2026-06-07",
+  "last_success_at": "2026-06-25",
   "events": [
-    {
-      "title": "2025 PTNAピアノコンペティション 高松地区予選",
-      "date_from": "2025-06-14",
-      "date_to": "2025-06-14",
-      "open_time": "09:10",
-      "start_time": "09:40",
-      "end_time": "19:30",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "http://kenminhall.com/visitors/event_detail/?id=8975",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": "小ホール 2025 PTNAピアノコンペティション 高松地区予選 開場 09:10/開演 09:40/終演 19:30",
-      "tags": {
-        "type": "other",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "night",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "2025 PTNAピアノコンペティション 高松地区予選",
-      "date_from": "2025-06-15",
-      "date_to": "2025-06-15",
-      "open_time": "09:10",
-      "start_time": "09:40",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "http://kenminhall.com/visitors/event_detail/?id=8977",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": "小ホール 2025 PTNAピアノコンペティション 高松地区予選 開場 09:10/開演 09:40/終演 17:00",
-      "tags": {
-        "type": "other",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第9回 響命2025 in 高松「夏至」",
-      "date_from": "2025-06-20",
-      "date_to": "2025-06-20",
-      "open_time": "18:00",
-      "start_time": "19:00",
-      "end_time": "20:30",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "http://kenminhall.com/visitors/event_detail/?id=9129",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": "小ホール 第9回 響命2025 in 高松「夏至」 開場 18:00/開演 19:00/終演 20:30",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "iri Hall Tour 2025",
-      "date_from": "2025-06-21",
-      "date_to": "2025-06-21",
-      "open_time": "17:00",
-      "start_time": "18:00",
-      "end_time": "20:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "http://kenminhall.com/visitors/event_detail/?id=8981",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": "小ホール iri Hall Tour 2025 開場 17:00/開演 18:00/終演 20:00",
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "night",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "高松交響楽団 第132回定期演奏会",
-      "date_from": "2025-06-22",
-      "date_to": "2025-06-22",
-      "open_time": "13:00",
-      "start_time": "14:00",
-      "end_time": "16:20",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "http://kenminhall.com/visitors/event_detail/?id=8983",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": "大ホール 高松交響楽団 第132回定期演奏会 開場 13:00/開演 14:00/終演 16:20 小ホール 第24回玉藻寄席 六代目 神田伯山 独演会 開場 13:15/開演 14:00/終演 16:00（予定）",
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
     {
       "title": "THE RAMPAGE LIVE TOUR 2025 PRIMAL SPIDER ～巡らせる糸～",
       "date_from": "2025-06-26",
@@ -4640,7 +4510,7 @@
       "source_type": null,
       "venue_name": null,
       "status": null,
-      "body": "大ホール LUNA SEA TOUR 2026 UNENDING JOURNEY -FOREVER- 開場 17:00/開演 18:00/終演 20:30 小ホール 2026 PTNAピアノコンペティション 高松地区予選 開場 09:10/開演 09:40/終演 20:00",
+      "body": "大ホール LUNA SEA TOUR 2026 UNENDING JOURNEY -FOREVER- 開場 17:00/開演 18:00/終演 20:30 小ホール 2026 PTNAピアノコンペティション 高松地区予選 開場 09:15/開演 09:45/終演 17:30",
       "tags": {
         "type": "performance",
         "genres": [
@@ -4667,7 +4537,7 @@
       "source_type": null,
       "venue_name": null,
       "status": null,
-      "body": "大ホール STARGLOW 1st Fan Meeting -STAR CRUISE- 開場 16:30/開演 17:30/終演 19:00 小ホール 2026 PTNAピアノコンペティション 高松地区予選 開場 09:10/開演 09:40/終演 17:00",
+      "body": "大ホール STARGLOW 1st Fan Meeting -STAR CRUISE- 開場 16:30/開演 17:30/終演 19:00 小ホール 2026 PTNAピアノコンペティション 高松地区予選 開場 09:15/開演 09:45/終演 15:55",
       "tags": {
         "type": "other",
         "genres": [],
@@ -4683,7 +4553,7 @@
       "date_to": "2026-06-20",
       "open_time": "18:00",
       "start_time": "18:30",
-      "end_time": "20:30",
+      "end_time": "20:10",
       "description": null,
       "image_url": null,
       "price": null,
@@ -4692,7 +4562,7 @@
       "source_type": null,
       "venue_name": null,
       "status": null,
-      "body": "小ホール 高松混声合唱団 第48回定期演奏会 開場 18:00/開演 18:30/終演 20:30",
+      "body": "小ホール 高松混声合唱団 第48回定期演奏会 開場 18:00/開演 18:30/終演 20:10",
       "tags": {
         "type": "performance",
         "genres": [
@@ -5221,6 +5091,539 @@
           "sports"
         ],
         "flags": []
+      }
+    },
+    {
+      "title": "第74回全日本吹奏楽コンクール香川県大会 第45回全日本小学生バンドフェスティバル香川県大会",
+      "date_from": "2026-08-01",
+      "date_to": "2026-08-01",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11350",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール 第74回全日本吹奏楽コンクール香川県大会 第45回全日本小学生バンドフェスティバル香川県大会",
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第74回全日本吹奏楽コンクール香川県大会 第45回全日本小学生バンドフェスティバル香川県大会",
+      "date_from": "2026-08-02",
+      "date_to": "2026-08-02",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11351",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール 第74回全日本吹奏楽コンクール香川県大会 第45回全日本小学生バンドフェスティバル香川県大会",
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第74回全日本吹奏楽コンクール香川県大会 第45回全日本小学生バンドフェスティバル香川県大会",
+      "date_from": "2026-08-03",
+      "date_to": "2026-08-03",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11352",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール 第74回全日本吹奏楽コンクール香川県大会 第45回全日本小学生バンドフェスティバル香川県大会",
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "第39回 ヴァイオリン・ヴィオラ発表 Fの会",
+      "date_from": "2026-08-04",
+      "date_to": "2026-08-04",
+      "open_time": "12:30",
+      "start_time": "13:00",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11353",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "小ホール 第39回 ヴァイオリン・ヴィオラ発表 Fの会 開場 12:30/開演 13:00/終演 16:30",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": []
+      }
+    },
+    {
+      "title": "ＮＨＫ全国学校音楽コンクール香川県コンクール 小学校の部・高校の部",
+      "date_from": "2026-08-05",
+      "date_to": "2026-08-05",
+      "open_time": "09:35",
+      "start_time": "10:00",
+      "end_time": "17:30",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11354",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール ＮＨＫ全国学校音楽コンクール香川県コンクール 小学校の部・高校の部 開場 09:35/開演 10:00/終演 17:30 小ホール 令和8年度 第74回 全国商業教育研究大会 開場 09:00/開演 10:00/終演 16:00",
+      "tags": {
+        "type": "other",
+        "genres": [
+          "music"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "ＮＨＫ全国学校音楽コンクール香川県コンクール 中学校の部",
+      "date_from": "2026-08-06",
+      "date_to": "2026-08-06",
+      "open_time": "12:05",
+      "start_time": "12:30",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11359",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール ＮＨＫ全国学校音楽コンクール香川県コンクール 中学校の部 開場 12:05/開演 12:30/終演 17:00",
+      "tags": {
+        "type": "other",
+        "genres": [
+          "music"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "令和8年度 第74回 全国商業教育研究大会",
+      "date_from": "2026-08-07",
+      "date_to": "2026-08-07",
+      "open_time": "09:00",
+      "start_time": "10:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11362",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "小ホール 令和8年度 第74回 全国商業教育研究大会 開場 09:00/開演 10:00/終演 16:00",
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "長渕 剛 TSUYOSHI NAGABUCHI ACOUSTIC HALL TOUR 2026 &#8220;JUST ONE&#8221;",
+      "date_from": "2026-08-08",
+      "date_to": "2026-08-08",
+      "open_time": "16:30",
+      "start_time": "17:30",
+      "end_time": "20:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11363",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール 長渕 剛 TSUYOSHI NAGABUCHI ACOUSTIC HALL TOUR 2026 &#8220;JUST ONE&#8221; 開場 16:30/開演 17:30/終演 20:00 小ホール YAMATO String Quartet classical＆unlimited ∞ in Takamatsu 開場 13:30/開演 14:00/終演 16:00",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "西野カナ KANA NISHINO TOUR 2026 &#8220;HEART BEAT&#8221;",
+      "date_from": "2026-08-09",
+      "date_to": "2026-08-09",
+      "open_time": "17:00",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11366",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール 西野カナ KANA NISHINO TOUR 2026 &#8220;HEART BEAT&#8221; 開場 17:00/開演 18:00/終演 20:00 小ホール 第79回全日本合唱コンクール香川県大会 開場 09:40/開演 10:00/終演 17:00（予定）",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第31回 桜町中学校吹奏楽部定期演奏会",
+      "date_from": "2026-08-10",
+      "date_to": "2026-08-10",
+      "open_time": "13:00",
+      "start_time": "13:30",
+      "end_time": "15:30",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11368",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "小ホール 第31回 桜町中学校吹奏楽部定期演奏会 開場 13:00/開演 13:30/終演 15:30",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "坂出高校第53回定期演奏会 サマーコンサート",
+      "date_from": "2026-08-11",
+      "date_to": "2026-08-11",
+      "open_time": "17:30",
+      "start_time": "18:00",
+      "end_time": "20:30",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11369",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール 坂出高校第53回定期演奏会 サマーコンサート 開場 17:30/開演 18:00/終演 20:30 小ホール 非公開",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "高松第一高等学校合唱部 第50回定期演奏会",
+      "date_from": "2026-08-12",
+      "date_to": "2026-08-12",
+      "open_time": "18:00",
+      "start_time": "18:30",
+      "end_time": "20:40",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11371",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "小ホール 高松第一高等学校合唱部 第50回定期演奏会 開場 18:00/開演 18:30/終演 20:40",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "第51回高松商業高校吹奏楽部定期演奏会",
+      "date_from": "2026-08-13",
+      "date_to": "2026-08-13",
+      "open_time": "17:00",
+      "start_time": "17:30",
+      "end_time": "20:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11372",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール 第51回高松商業高校吹奏楽部定期演奏会 開場 17:00/開演 17:30/終演 20:00",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "～香川県出身在学生による～東京藝術大学 Summer Concert 2026",
+      "date_from": "2026-08-15",
+      "date_to": "2026-08-15",
+      "open_time": "12:30",
+      "start_time": "13:00",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11374",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "小ホール ～香川県出身在学生による～東京藝術大学 Summer Concert 2026 開場 12:30/開演 13:00/終演 17:00（予定）",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "フィルハーモニックコンサート 2026 in 高松",
+      "date_from": "2026-08-16",
+      "date_to": "2026-08-16",
+      "open_time": "13:30",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11375",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "小ホール フィルハーモニックコンサート 2026 in 高松 開場 13:30/開演 14:00/終演 16:30（予定）",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "アフィニス夏の音楽祭 2026 高松",
+      "date_from": "2026-08-20",
+      "date_to": "2026-08-20",
+      "open_time": "18:00",
+      "start_time": "18:30",
+      "end_time": "20:30",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11376",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "小ホール アフィニス夏の音楽祭 2026 高松 開場 18:00/開演 18:30/終演 20:30",
+      "tags": {
+        "type": "festival",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "アフィニス夏の音楽祭 2026 高松",
+      "date_from": "2026-08-21",
+      "date_to": "2026-08-21",
+      "open_time": "18:00",
+      "start_time": "18:30",
+      "end_time": "20:30",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11377",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "小ホール アフィニス夏の音楽祭 2026 高松 開場 18:00/開演 18:30/終演 20:30",
+      "tags": {
+        "type": "festival",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "川久保 賜紀 ヴァイオリン リサイタル",
+      "date_from": "2026-08-22",
+      "date_to": "2026-08-22",
+      "open_time": "13:30",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11378",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "小ホール 川久保 賜紀 ヴァイオリン リサイタル 開場 13:30/開演 14:00/終演 16:00",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "名探偵プリキュアドリームステージ",
+      "date_from": "2026-08-23",
+      "date_to": "2026-08-23",
+      "open_time": "10:00",
+      "start_time": "11:00",
+      "end_time": "12:45",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11399",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール 名探偵プリキュアドリームステージ 開場 10:00/開演 11:00/終演 12:45 大ホール 名探偵プリキュアドリームステージ 開場 13:30/開演 14:30/終演 16:15 小ホール 非公開",
+      "tags": {
+        "type": "performance",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "音楽宅急便2026「クロネコ ファミリーコンサート」",
+      "date_from": "2026-08-26",
+      "date_to": "2026-08-26",
+      "open_time": "17:45",
+      "start_time": "18:30",
+      "end_time": "20:30",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11403",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール 音楽宅急便2026「クロネコ ファミリーコンサート」 開場 17:45/開演 18:30/終演 20:30",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night",
+          "family"
+        ]
+      }
+    },
+    {
+      "title": "かがわジュニア・フィルハーモニック・オーケストラ KJO第25回定期演奏会",
+      "date_from": "2026-08-30",
+      "date_to": "2026-08-30",
+      "open_time": "13:30",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "http://kenminhall.com/visitors/event_detail/?id=11404",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": "大ホール かがわジュニア・フィルハーモニック・オーケストラ KJO第25回定期演奏会 開場 13:30/開演 14:00/終演 16:00（予定） 小ホール 20周年記念発表会『バレエ・トリプルビル』 開場 11:00/開演 11:30 小ホール 20周年記念発表会『バレエ・トリプルビル』 開場 13:30/開演 14:00",
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
       }
     }
   ]
