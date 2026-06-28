@@ -1,7 +1,34 @@
 {
   "venue_id": "akagane-museum",
-  "last_success_at": "2026-06-25",
+  "last_success_at": "2026-06-28",
   "events": [
+    {
+      "title": "展覧会 第26回 書楽会小品展",
+      "date_from": "2026-06-27",
+      "date_to": "2026-06-28",
+      "open_time": null,
+      "start_time": "09:30",
+      "end_time": null,
+      "description": "会場: 市民ギャラリー",
+      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/05/1-724x1024.jpg",
+      "price": "無料",
+      "contact": "あかがねミュージアム 0897-31-0305",
+      "source_url": "https://akaganemuseum.jp/event/event-15004",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "exhibition",
+        "genres": [
+          "art"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
     {
       "title": "展覧会 「FAN! FUN! にいはま」 知ってほしい！新居浜のこと、Akaganeのこと",
       "date_from": "2025-11-22",
@@ -57,30 +84,6 @@
       }
     },
     {
-      "title": "イベント 泰峰堂寄席 第36回 桂吉弥独演会",
-      "date_from": "2026-06-24",
-      "date_to": "2026-06-24",
-      "open_time": null,
-      "start_time": "13:30",
-      "end_time": null,
-      "description": "会場: 多目的ホール(あかがね座)",
-      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/05/%E5%90%89%E5%BC%A5%E3%81%95%E3%82%93%E7%8B%AC%E6%BC%94%E4%BC%9A-724x1024.jpg",
-      "price": "自由席 前売り 2,000円/当日 2,500円 良席指定席 前売り 2,500円/当日 3,000円",
-      "contact": "表装工房 泰峰堂 0897-41-6752",
-      "source_url": "https://akaganemuseum.jp/event/event-14929",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "event",
-        "genres": [],
-        "flags": [
-          "paid"
-        ]
-      }
-    },
-    {
       "title": "イベント あかがねシネマ 「GEMNIBUS Vol.1」×新居浜市出身 ゴジラ vs メガロ 上西琢也監督 トークショー",
       "date_from": "2026-06-27",
       "date_to": "2026-06-27",
@@ -102,33 +105,6 @@
         "flags": [
           "free",
           "paid"
-        ]
-      }
-    },
-    {
-      "title": "展覧会 第26回 書楽会小品展",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-28",
-      "open_time": null,
-      "start_time": "09:30",
-      "end_time": null,
-      "description": "会場: 市民ギャラリー",
-      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/05/1-724x1024.jpg",
-      "price": "無料",
-      "contact": "あかがねミュージアム 0897-31-0305",
-      "source_url": "https://akaganemuseum.jp/event/event-15004",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [
-          "art"
-        ],
-        "flags": [
-          "free",
-          "weekend"
         ]
       }
     },
@@ -234,6 +210,31 @@
         ],
         "flags": [
           "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "イベント 四国大落語祭2026 全国アマ落語競演会 in あかがねミュージアム",
+      "date_from": "2026-07-18",
+      "date_to": "2026-07-18",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 多目的ホール(あかがね座)",
+      "image_url": "https://akaganemuseum.jp/wp-content/uploads/2026/06/260718%E5%A4%A7%E8%90%BD%E8%AA%9E%E7%A5%AD%E3%83%81%E3%83%A9%E3%82%B7-724x1024.jpg",
+      "price": "前売り800円 当日1,000円 午前午後共通券 前売り1,200円 当日1,800円 （午前・午後入替制）",
+      "contact": "あかがねミュージアム運営グループ 0897-31-0305 新居浜で落語を聴く会 niihama.rakugo@gmail.com",
+      "source_url": "https://akaganemuseum.jp/event/event-15110",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "paid",
           "weekend"
         ]
       }

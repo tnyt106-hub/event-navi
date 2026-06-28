@@ -1,7 +1,7 @@
 {
   "venue_id": "kenbun",
   "venue_name": "愛媛県県民文化会館",
-  "last_success_at": "2026-06-25",
+  "last_success_at": "2026-06-28",
   "events": [
     {
       "title": "令和8年度愛媛県消防大会",
@@ -8155,56 +8155,6 @@
         "flags": [
           "paid",
           "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第20回愛媛県老人福祉施設大会",
-      "date_from": "2025-06-26",
-      "date_to": "2025-06-26",
-      "open_time": "9:30",
-      "start_time": "10:00",
-      "end_time": "16:30",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2277/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "令和7年度 愛媛県教育・保育施設",
-      "date_from": "2025-06-27",
-      "date_to": "2025-06-27",
-      "open_time": "9:30",
-      "start_time": "10:00",
-      "end_time": "16:25",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://www.kenbun.jp/event/2223/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free"
         ]
       }
     },

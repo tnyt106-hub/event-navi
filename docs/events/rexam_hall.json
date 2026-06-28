@@ -1,60 +1,7 @@
 {
   "venue_id": "rexam_hall",
-  "last_success_at": "2026-06-25",
+  "last_success_at": "2026-06-28",
   "events": [
-    {
-      "title": "THE RAMPAGE LIVE TOUR 2025 PRIMAL SPIDER ～巡らせる糸～",
-      "date_from": "2025-06-26",
-      "date_to": "2025-06-26",
-      "open_time": "17:45",
-      "start_time": "18:30",
-      "end_time": "20:30",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "http://kenminhall.com/visitors/event_detail/?id=8994",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": "大ホール THE RAMPAGE LIVE TOUR 2025 PRIMAL SPIDER ～巡らせる糸～ 開場 17:45/開演 18:30/終演 20:30",
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "SLENDERIE RECORD ファミリーコンサート2025",
-      "date_from": "2025-06-27",
-      "date_to": "2025-06-27",
-      "open_time": "18:00",
-      "start_time": "19:00",
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "http://kenminhall.com/visitors/event_detail/?id=8996",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": "大ホール SLENDERIE RECORD ファミリーコンサート2025 開場 18:00/開演 19:00/終演 21:00",
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "night",
-          "family"
-        ]
-      }
-    },
     {
       "title": "第47回自衛隊音楽隊高松定期演奏会",
       "date_from": "2025-06-28",
@@ -4605,7 +4552,7 @@
       "date_from": "2026-06-27",
       "date_to": "2026-06-27",
       "open_time": "12:00",
-      "start_time": "13:00",
+      "start_time": "12:55",
       "end_time": "15:00",
       "description": null,
       "image_url": null,
@@ -4615,7 +4562,7 @@
       "source_type": null,
       "venue_name": null,
       "status": null,
-      "body": "大ホール 2026年 第19期 香川県民文化大学 6月講座 開場 12:00/開演 13:00/終演 15:00 小ホール 第51回全日本ジュニアクラシック音楽コンクール 香川予選 開場 09:30/開演 10:00/終演 16:00",
+      "body": "大ホール 2026年 第19期 香川県民文化大学 6月講座 開場 12:00/開演 12:55/終演 15:00 小ホール 第51回全日本ジュニアクラシック音楽コンクール 香川予選 開場 12:30/開演 13:00/終演 16:00",
       "tags": {
         "type": "lecture",
         "genres": [
