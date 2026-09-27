@@ -1,65 +1,13 @@
 {
   "venue_id": "kochi-sporthall",
-  "last_success_at": "2026-06-28",
+  "last_success_at": "2026-09-27",
   "events": [
     {
-      "title": "第65回西日本勤労者剣道大会",
-      "date_from": "2026-06-14",
-      "date_to": "2026-06-14",
+      "title": "Bリーグ エキシビションマッチ",
+      "date_from": "2026-09-05",
+      "date_to": "2026-09-05",
       "open_time": null,
-      "start_time": "07:30",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kochi-kenmin.org/events/",
-      "source_type": "web",
-      "venue_name": "高知県立県民体育館（主競技場・補助競技場）",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第75回 四国高等学校ハンドボール選手権",
-      "date_from": "2026-06-19",
-      "date_to": "2026-06-19",
-      "open_time": null,
-      "start_time": "11:00",
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kochi-kenmin.org/events/",
-      "source_type": "web",
-      "venue_name": "高知県立県民体育館（主競技場・補助競技場）",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "第75回 四国高等学校ハンドボール選手権",
-      "date_from": "2026-06-20",
-      "date_to": "2026-06-20",
-      "open_time": null,
-      "start_time": "08:00",
+      "start_time": "08:30",
       "end_time": "21:00",
       "description": null,
       "image_url": null,
@@ -82,9 +30,88 @@
       }
     },
     {
-      "title": "第75回 四国高等学校ハンドボール選手権",
-      "date_from": "2026-06-21",
-      "date_to": "2026-06-21",
+      "title": "広島ドラゴンフライズバスケットボール教室",
+      "date_from": "2026-09-06",
+      "date_to": "2026-09-06",
+      "open_time": null,
+      "start_time": "08:30",
+      "end_time": "12:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kochi-kenmin.org/events/",
+      "source_type": "web",
+      "venue_name": "高知県立県民体育館（主競技場・補助競技場）",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "県高校ハンドボール夏季大会",
+      "date_from": "2026-09-12",
+      "date_to": "2026-09-12",
+      "open_time": null,
+      "start_time": "08:30",
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kochi-kenmin.org/events/",
+      "source_type": "web",
+      "venue_name": "高知県立県民体育館（主競技場）",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "県高校ハンドボール夏季大会",
+      "date_from": "2026-09-13",
+      "date_to": "2026-09-13",
+      "open_time": null,
+      "start_time": "08:30",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kochi-kenmin.org/events/",
+      "source_type": "web",
+      "venue_name": "高知県立県民体育館（主競技場）",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "8:00～21:00",
+      "date_from": "2026-09-20",
+      "date_to": "2026-09-20",
       "open_time": null,
       "start_time": "08:00",
       "end_time": "18:00",
@@ -98,10 +125,8 @@
       "status": null,
       "body": null,
       "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
+        "type": "other",
+        "genres": [],
         "flags": [
           "night",
           "weekend"
@@ -109,11 +134,11 @@
       }
     },
     {
-      "title": "国民スポーツ大会バドミントン競技県予選",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-27",
+      "title": "SVリーグプレシーズンマッチ",
+      "date_from": "2026-09-23",
+      "date_to": "2026-09-23",
       "open_time": null,
-      "start_time": "07:30",
+      "start_time": "08:30",
       "end_time": "21:00",
       "description": null,
       "image_url": null,
@@ -130,17 +155,43 @@
           "sports"
         ],
         "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "県中学校ハンドボール選手権大会",
+      "date_from": "2026-10-03",
+      "date_to": "2026-10-03",
+      "open_time": null,
+      "start_time": "08:30",
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kochi-kenmin.org/events/",
+      "source_type": "web",
+      "venue_name": "高知県立県民体育館（主競技場）",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
           "night",
           "weekend"
         ]
       }
     },
     {
-      "title": "国民スポーツ大会バドミントン競技県予選",
-      "date_from": "2026-06-28",
-      "date_to": "2026-06-28",
+      "title": "県中学校ハンドボール選手権大会",
+      "date_from": "2026-10-04",
+      "date_to": "2026-10-04",
       "open_time": null,
-      "start_time": "07:30",
+      "start_time": "08:30",
       "end_time": "17:00",
       "description": null,
       "image_url": null,
@@ -148,7 +199,7 @@
       "contact": null,
       "source_url": "https://www.kochi-kenmin.org/events/",
       "source_type": "web",
-      "venue_name": "高知県立県民体育館（主競技場・補助競技場）",
+      "venue_name": "高知県立県民体育館（主競技場）",
       "status": null,
       "body": null,
       "tags": {
@@ -162,12 +213,12 @@
       }
     },
     {
-      "title": "8:00～21:00",
-      "date_from": "2026-07-05",
-      "date_to": "2026-07-05",
+      "title": "レディース秋季卓球選手権大会",
+      "date_from": "2026-10-04",
+      "date_to": "2026-10-04",
       "open_time": null,
       "start_time": "08:00",
-      "end_time": "13:00",
+      "end_time": "18:00",
       "description": null,
       "image_url": null,
       "price": null,
@@ -178,20 +229,23 @@
       "status": null,
       "body": null,
       "tags": {
-        "type": "other",
-        "genres": [],
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
         "flags": [
+          "night",
           "weekend"
         ]
       }
     },
     {
-      "title": "高知県スカッシュバレー連盟夏季大会",
-      "date_from": "2026-07-05",
-      "date_to": "2026-07-05",
+      "title": "令和８年度高知県登録販売者試験",
+      "date_from": "2026-10-08",
+      "date_to": "2026-10-08",
       "open_time": null,
-      "start_time": "08:00",
-      "end_time": "17:00",
+      "start_time": "08:30",
+      "end_time": "21:00",
       "description": null,
       "image_url": null,
       "price": null,
@@ -202,22 +256,44 @@
       "status": null,
       "body": null,
       "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
+        "type": "other",
+        "genres": [],
         "flags": [
-          "weekend"
+          "night"
         ]
       }
     },
     {
-      "title": "8:00～21:00",
-      "date_from": "2026-07-12",
-      "date_to": "2026-07-12",
+      "title": "DXフェア及び研修会の開催",
+      "date_from": "2026-10-16",
+      "date_to": "2026-10-16",
       "open_time": null,
-      "start_time": "08:00",
-      "end_time": "17:00",
+      "start_time": "07:30",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kochi-kenmin.org/events/",
+      "source_type": "web",
+      "venue_name": "高知県立県民体育館（主競技場）",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "business",
+        "genres": [],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "7:30～21:00",
+      "date_from": "2026-10-18",
+      "date_to": "2026-10-18",
+      "open_time": null,
+      "start_time": "07:30",
+      "end_time": "18:00",
       "description": null,
       "image_url": null,
       "price": null,
@@ -231,16 +307,17 @@
         "type": "other",
         "genres": [],
         "flags": [
+          "night",
           "weekend"
         ]
       }
     },
     {
-      "title": "体育祭",
-      "date_from": "2026-07-15",
-      "date_to": "2026-07-15",
+      "title": "令和9園芸年度 高知県園芸品販売拡大推進大会",
+      "date_from": "2026-10-22",
+      "date_to": "2026-10-22",
       "open_time": null,
-      "start_time": "07:30",
+      "start_time": "08:30",
       "end_time": "21:00",
       "description": null,
       "image_url": null,
@@ -248,45 +325,51 @@
       "contact": null,
       "source_url": "https://www.kochi-kenmin.org/events/",
       "source_type": "web",
-      "venue_name": "高知県立県民体育館（主競技場）",
+      "venue_name": "高知県立県民体育館（主競技場・補助競技場）",
       "status": null,
       "body": null,
       "tags": {
-        "type": "festival",
-        "genres": [],
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
         "flags": [
           "night"
         ]
       }
     },
     {
-      "title": "体育祭",
-      "date_from": "2026-07-16",
-      "date_to": "2026-07-16",
+      "title": "四国大学バレーボール秋季リーグ戦",
+      "date_from": "2026-10-23",
+      "date_to": "2026-10-23",
       "open_time": null,
-      "start_time": "07:30",
-      "end_time": "17:00",
+      "start_time": "08:30",
+      "end_time": "21:00",
       "description": null,
       "image_url": null,
       "price": null,
       "contact": null,
       "source_url": "https://www.kochi-kenmin.org/events/",
       "source_type": "web",
-      "venue_name": "高知県立県民体育館（主競技場）",
+      "venue_name": "高知県立県民体育館（主競技場・補助競技場）",
       "status": null,
       "body": null,
       "tags": {
-        "type": "festival",
-        "genres": [],
-        "flags": []
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
       }
     },
     {
-      "title": "第80回高知県中学校総合体育大会 卓球の部",
-      "date_from": "2026-07-18",
-      "date_to": "2026-07-18",
+      "title": "四国大学バレーボール秋季リーグ戦",
+      "date_from": "2026-10-24",
+      "date_to": "2026-10-24",
       "open_time": null,
-      "start_time": "07:30",
+      "start_time": "08:30",
       "end_time": "21:00",
       "description": null,
       "image_url": null,
@@ -309,11 +392,11 @@
       }
     },
     {
-      "title": "第80回高知県中学校総合体育大会 卓球の部",
-      "date_from": "2026-07-19",
-      "date_to": "2026-07-19",
+      "title": "四国大学バレーボール秋季リーグ戦",
+      "date_from": "2026-10-25",
+      "date_to": "2026-10-25",
       "open_time": null,
-      "start_time": "07:30",
+      "start_time": "08:30",
       "end_time": "19:00",
       "description": null,
       "image_url": null,
@@ -336,12 +419,12 @@
       }
     },
     {
-      "title": "高知県一般夏季バドミントン選手権大会",
-      "date_from": "2026-07-20",
-      "date_to": "2026-07-20",
+      "title": "就職ガイダンス（美容専門学校）",
+      "date_from": "2026-10-30",
+      "date_to": "2026-10-30",
       "open_time": null,
-      "start_time": "08:00",
-      "end_time": "18:00",
+      "start_time": "08:30",
+      "end_time": "21:00",
       "description": null,
       "image_url": null,
       "price": null,
@@ -352,85 +435,13 @@
       "status": null,
       "body": null,
       "tags": {
-        "type": "sports",
+        "type": "lecture",
         "genres": [
-          "sports"
+          "business"
         ],
         "flags": [
           "night"
         ]
-      }
-    },
-    {
-      "title": "バドミントン練習試合",
-      "date_from": "2026-07-24",
-      "date_to": "2026-07-24",
-      "open_time": null,
-      "start_time": "08:00",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kochi-kenmin.org/events/",
-      "source_type": "web",
-      "venue_name": "高知県立県民体育館（主競技場）",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "7:30～21:00",
-      "date_from": "2026-07-26",
-      "date_to": "2026-07-26",
-      "open_time": null,
-      "start_time": "07:30",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kochi-kenmin.org/events/",
-      "source_type": "web",
-      "venue_name": "高知県立県民体育館（主競技場・補助競技場）",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "全日本Jrバドミントン大会県予選",
-      "date_from": "2026-07-29",
-      "date_to": "2026-07-29",
-      "open_time": null,
-      "start_time": "07:30",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kochi-kenmin.org/events/",
-      "source_type": "web",
-      "venue_name": "高知県立県民体育館（主競技場・補助競技場）",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": []
       }
     }
   ]

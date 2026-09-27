@@ -1,418 +1,7 @@
 {
   "venue_id": "asty-tokushima",
-  "last_success_at": "2026-06-28",
+  "last_success_at": "2026-09-27",
   "events": [
-    {
-      "title": "とくしま就活ナビ 企業・団体就職ガイダンス",
-      "date_from": "2026-03-01",
-      "date_to": "2026-03-01",
-      "open_time": null,
-      "start_time": "12:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n2027年春に徳島県内の企業・団体への就職を目指す学生を対象にしたイベントです。対象：大学生・大学院生・短期大学生・専門学校生・高専生・既卒者など。",
-      "image_url": null,
-      "price": "入場無料",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1678.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [
-          "business"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "マイナビ 就職セミナー",
-      "date_from": "2026-03-05",
-      "date_to": "2026-03-05",
-      "open_time": null,
-      "start_time": "13:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n徳島にゆかりのある約60社が集結！パーソナルカラー診断や面接・ES・時事問題対策コーナーも！",
-      "image_url": null,
-      "price": "入場無料（完全予約制）",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1674.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [
-          "business"
-        ],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "エグチ・ワールド・カンパニー とくしま音旅LIVE 2026",
-      "date_from": "2026-03-08",
-      "date_to": "2026-03-08",
-      "open_time": null,
-      "start_time": "13:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n子供からお年寄りまでが楽しめる多目的コンサートです。徳島県下に音楽ファンをたくさん作りだし音楽文化の裾野を広げたいと願って実施しています。和楽器、洋楽器、邦楽、洋楽のジャンルをこえた絶妙なコラボを演出し、徳島でしか聴くことのできない都会派的なライブを目指しています。",
-      "image_url": null,
-      "price": "参加無料（事前予約制）",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1672.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "テレビトクシマ35周年感謝祭「たまたまステップ♪ おどっちゃお、わらっちゃお！！」",
-      "date_from": "2026-03-29",
-      "date_to": "2026-03-29",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\nダンスパフォーマンス、サンリオキャラクターショー、吉本芸人お笑いライブなどのステージイベントの他、屋内体験イベント、物販ブース、屋外飲食ブースなど盛りだくさんのイベントです。",
-      "image_url": null,
-      "price": "入場無料",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2289.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第146回 中部日本整形外科災害外科学会・学術集会",
-      "date_from": "2026-04-03",
-      "date_to": "2026-04-03",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 多目的ホール\n中部日本整形外科災害外科学会の学術集会です。",
-      "image_url": null,
-      "price": "関係者（無料）",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1690.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [
-          "science"
-        ],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "第146回 中部日本整形外科災害外科学会・学術集会",
-      "date_from": "2026-04-04",
-      "date_to": "2026-04-04",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 多目的ホール\n中部日本整形外科災害外科学会の学術集会です。",
-      "image_url": null,
-      "price": "関係者（無料）",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1690.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [
-          "science"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "B3リーグ2025-26シーズン徳島ガンバロウズホームゲーム",
-      "date_from": "2026-04-18",
-      "date_to": "2026-04-18",
-      "open_time": null,
-      "start_time": "15:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n対戦相手は「トライフープ岡山」です。",
-      "image_url": null,
-      "price": "有料：詳しくは公式サイトをご覧ください。",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2012.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "B3リーグ2025-26シーズン徳島ガンバロウズホームゲーム",
-      "date_from": "2026-04-19",
-      "date_to": "2026-04-19",
-      "open_time": null,
-      "start_time": "15:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n対戦相手は「トライフープ岡山」です。",
-      "image_url": null,
-      "price": "有料：詳しくは公式サイトをご覧ください。",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2012.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "徳島新聞女性クラブ 萬田久子トークショー",
-      "date_from": "2026-04-25",
-      "date_to": "2026-04-25",
-      "open_time": null,
-      "start_time": "14:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n徳島県内で暮らす女性の毎日を応援します。著名なゲストによる講演会・トークショーなどを通じて、新しい世界、新しい自分を見つけませんか？",
-      "image_url": null,
-      "price": "会員限定年会費1万3200円（税込）※当日申込・入金500円増",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1697.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "ガリバー中古車展示即売会",
-      "date_from": "2026-05-02",
-      "date_to": "2026-05-02",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n全国から厳選された中古車約100台を３日間限定、アスティとくしまで展示即売いたします！",
-      "image_url": null,
-      "price": "入場無料",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2884.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "ガリバー中古車展示即売会",
-      "date_from": "2026-05-03",
-      "date_to": "2026-05-03",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n全国から厳選された中古車約100台を３日間限定、アスティとくしまで展示即売いたします！",
-      "image_url": null,
-      "price": "入場無料",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2884.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "ガリバー中古車展示即売会",
-      "date_from": "2026-05-04",
-      "date_to": "2026-05-04",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n全国から厳選された中古車約100台を３日間限定、アスティとくしまで展示即売いたします！",
-      "image_url": null,
-      "price": "入場無料",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2884.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "WE'RE BROS. TOUR 2026",
-      "date_from": "2026-05-09",
-      "date_to": "2026-05-09",
-      "open_time": null,
-      "start_time": "15:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n福山雅治コンサートhttp://www.fukuyamamasaharu.com/",
-      "image_url": null,
-      "price": "全席指定￥12,500‐",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2225.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "WE'RE BROS. TOUR 2026",
-      "date_from": "2026-05-10",
-      "date_to": "2026-05-10",
-      "open_time": null,
-      "start_time": "15:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n福山雅治コンサートhttp://www.fukuyamamasaharu.com/",
-      "image_url": null,
-      "price": "全席指定￥12,500‐",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2225.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "STUDIO ONE EXTERA 発表会 1M•ME vol.1",
-      "date_from": "2026-05-16",
-      "date_to": "2026-05-16",
-      "open_time": null,
-      "start_time": "17:30",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n徳島のダンススクール「スタジオワン」の8年ぶりとなる過去最大規模の発表会",
-      "image_url": null,
-      "price": "前売 2,900円",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2290.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "徳島新聞女性クラブ 野々村友紀子トークショー",
-      "date_from": "2026-05-24",
-      "date_to": "2026-05-24",
-      "open_time": null,
-      "start_time": "14:00",
-      "end_time": null,
-      "description": "会場: 多目的ホール\n徳島県内で暮らす女性の毎日を応援します。著名なゲストによる講演会・トークショーなどを通じて、新しい世界、新しい自分を見つけませんか？",
-      "image_url": null,
-      "price": "会員限定年会費1万3200円（税込）※当日申込・入金500円増",
-      "contact": null,
-      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1695.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
     {
       "title": "マイナビ転職フェア",
       "date_from": "2026-05-31",
@@ -789,6 +378,465 @@
         "flags": [
           "free",
           "paid"
+        ]
+      }
+    },
+    {
+      "title": "2026/27 徳島ヴォルティス新体制発表会",
+      "date_from": "2026-07-26",
+      "date_to": "2026-07-26",
+      "open_time": null,
+      "start_time": "15:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n徳島ヴォルティスの選手たちが集い、ファン・サポーターの皆様とともに新しいシーズンに向けて一致団結する機会となります。ぜひ会場に足をお運びいただき、2026/27シーズンに向かって新たな一歩を踏み出すチームに声援を送り、力強い後押しをお願いします！",
+      "image_url": null,
+      "price": "入場無料、全席自由席 ※事前申し込み必要",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2374.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "THE AWAODORI 匠の舞台 優りび",
+      "date_from": "2026-08-11",
+      "date_to": "2026-08-11",
+      "open_time": null,
+      "start_time": "12:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n阿波おどり振興協会及び徳島県阿波踊り協会の両協会ごとに、選りすぐられた卓越した技量を持つ総勢約600人の踊り手による究極の舞台。",
+      "image_url": null,
+      "price": "特別指定席 5,000円 S席 3,800円 A席 2,800円チケット価格は、価格変動制「ダイナミックプライシング」により、変動する可能性があります。",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1704.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "theater"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "アスティおどりひろば",
+      "date_from": "2026-08-12",
+      "date_to": "2026-08-12",
+      "open_time": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n「有名連による豪華な演舞」と「お客様も一緒に踊れる体験レッスン」を入場無料で楽しんでいただけます。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1705.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "アスティおどりひろば",
+      "date_from": "2026-08-13",
+      "date_to": "2026-08-13",
+      "open_time": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n「有名連による豪華な演舞」と「お客様も一緒に踊れる体験レッスン」を入場無料で楽しんでいただけます。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1705.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "アスティおどりひろば",
+      "date_from": "2026-08-14",
+      "date_to": "2026-08-14",
+      "open_time": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n「有名連による豪華な演舞」と「お客様も一緒に踊れる体験レッスン」を入場無料で楽しんでいただけます。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1705.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "アスティおどりひろば",
+      "date_from": "2026-08-15",
+      "date_to": "2026-08-15",
+      "open_time": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n「有名連による豪華な演舞」と「お客様も一緒に踊れる体験レッスン」を入場無料で楽しんでいただけます。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1705.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第3回 徳島こどもメディカルラリー知事杯",
+      "date_from": "2026-08-23",
+      "date_to": "2026-08-23",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n「こどもメディカルラリー」は、当日の「一次救命処置、応急処置の講習」を受けた子どもたちが、3名1チームとなり、応急手当が必要な人に遭遇した際の対応などを競うものです。",
+      "image_url": null,
+      "price": "事前申し込み制・参加費無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2226.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "kids"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第18回全国理容美容学生技術大会 四国地区大会",
+      "date_from": "2026-08-25",
+      "date_to": "2026-08-25",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 多目的ホール\n全国の理容・美容学生の技術の向上を目指すための場および理容・美容学校の素晴らしさを啓発する場として、日本理容美容教育センターが、理容・美容合同で開催する全国大会（愛称「理美容甲子園」）の四国地区大会です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2227.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports",
+          "science"
+        ],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "住まいと暮らしの体験型EXPO 2026",
+      "date_from": "2026-09-12",
+      "date_to": "2026-09-12",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n住宅メーカー、リフォーム会社、住設メーカー、銀行などのブースが出展します。住宅・マンションの購入、リフォームを検討している方に、住まいづくりの情報を提供するイベントです。ステージイベントやスタンプラリー抽選会、ふわふわ遊具などもあり、家族連れでお楽しみいただけます。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1706.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "住まいと暮らしの体験型EXPO 2026",
+      "date_from": "2026-09-13",
+      "date_to": "2026-09-13",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n住宅メーカー、リフォーム会社、住設メーカー、銀行などのブースが出展します。住宅・マンションの購入、リフォームを検討している方に、住まいづくりの情報を提供するイベントです。ステージイベントやスタンプラリー抽選会、ふわふわ遊具などもあり、家族連れでお楽しみいただけます。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1706.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "りそなグループB.LEAGUE 2026-27 B.ONE リーグ戦 ホーム開幕戦",
+      "date_from": "2026-09-22",
+      "date_to": "2026-09-22",
+      "open_time": null,
+      "start_time": "15:50",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n開幕戦の対戦相手は「横浜エクセレンス」です。",
+      "image_url": null,
+      "price": "有料：詳しくは公式サイトをご覧ください。",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2456.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "りそなグループB.LEAGUE 2026-27 B.ONE リーグ戦 ホーム開幕戦",
+      "date_from": "2026-09-23",
+      "date_to": "2026-09-23",
+      "open_time": null,
+      "start_time": "15:50",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n開幕戦の対戦相手は「横浜エクセレンス」です。",
+      "image_url": null,
+      "price": "有料：詳しくは公式サイトをご覧ください。",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2456.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "次世代育成支援イベント「おぎゃっと21」",
+      "date_from": "2026-09-27",
+      "date_to": "2026-09-27",
+      "open_time": null,
+      "start_time": "09:30",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n0歳児から未就学児まで、親子で楽しめる多彩なイベントです。今年は「まなび」をテーマにしたミニセミナーを開催するほか、企業ブースも一段と充実し、より力強く子育て世代をサポートします。夢がふくらむシャボン玉ショーや警察音楽隊の生演奏など、家族で体験して思い出に残る催しが満載です。",
+      "image_url": null,
+      "price": "入場無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1707.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "event",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "りそなグループB.LEAGUE 2026-27 B.ONE リーグ戦 徳島ガンバロウズ VS バンビシャス奈良",
+      "date_from": "2026-10-03",
+      "date_to": "2026-10-03",
+      "open_time": null,
+      "start_time": "15:05",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n対戦相手は「バンビシャス奈良」です。",
+      "image_url": null,
+      "price": "有料：詳しくは公式サイトをご覧ください。",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1958.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "りそなグループB.LEAGUE 2026-27 B.ONE リーグ戦 徳島ガンバロウズ VS バンビシャス奈良",
+      "date_from": "2026-10-04",
+      "date_to": "2026-10-04",
+      "open_time": null,
+      "start_time": "15:05",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n対戦相手は「バンビシャス奈良」です。",
+      "image_url": null,
+      "price": "有料：詳しくは公式サイトをご覧ください。",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1958.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "LDHダンスワークショップ in Asty Tokushima",
+      "date_from": "2026-10-12",
+      "date_to": "2026-10-12",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 多目的ホール\n～プロの世界を体験し、未来へのステップに～徳島県内の子どもたちが第一線で活躍するダンサーと出会い、表現する楽しさや挑戦する魅力を体験できるスペシャルプログラムです。【募集期間】9月14日（月）～9月27日（日）23:59まで応募方法や応募条件については、下記URLよりご確認ください。",
+      "image_url": null,
+      "price": "参加費：無料",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2105.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "第77回徳島県人権教育研究大会",
+      "date_from": "2026-10-14",
+      "date_to": "2026-10-14",
+      "open_time": null,
+      "start_time": "09:45",
+      "end_time": null,
+      "description": "会場: 多目的ホール",
+      "image_url": null,
+      "price": "有料（一般・関係者）",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/2626.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "第77回日本学校農業クラブ全国大会 令和８年度南四国大会 大会式典",
+      "date_from": "2026-10-22",
+      "date_to": "2026-10-22",
+      "open_time": null,
+      "start_time": "09:00",
+      "end_time": null,
+      "description": "会場: 多目的ホール\n全国の農業高校生が研究や交流を行う「日本農業クラブ連盟」の全国大会が徳島と高知の２県合同で開催され、当館では各種発表会や最優秀者表彰などの式典及び展示会場となります。",
+      "image_url": null,
+      "price": "入場無料（一般・関係者）",
+      "contact": null,
+      "source_url": "https://www.asty-tokushima.jp/organizer/reserve/availability/1708.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "free"
         ]
       }
     }

@@ -1,8 +1,136 @@
 {
   "venue_id": "ehime_prefectural_museum_of_art",
   "venue_name": "愛媛県美術館",
-  "last_success_at": "2026-06-28",
+  "last_success_at": "2026-09-27",
   "events": [
+    {
+      "title": "コレクション・ハイライト",
+      "date_from": "2026-07-25",
+      "date_to": "2026-10-09",
+      "open_time": null,
+      "start_time": "09:40",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/exhibition/detail/d7c9be55-c87e-4230-bf7f-8028002b55e4",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館 本館2階 常設展示室３",
+      "status": null,
+      "body": "期間原文: 2026年7月25日（土）～2026年10月9日（金）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 一般340円（270円）、高大生230円（180円） ※カッコ内は20名以上の団体料金 ※企画展チケットで当日に限り本展もご覧いただけます。 ※次の方は、無料でご覧いただけます。中学生以下、満65歳以上の方、障がい者手帳をお持ちの方とその介護者1名",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "2025年度新収蔵品展",
+      "date_from": "2026-07-25",
+      "date_to": "2026-10-09",
+      "open_time": null,
+      "start_time": "09:40",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/exhibition/detail/e91151db-2f5b-468b-b60c-14e2a8772568",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館 本館2階 常設展示室3",
+      "status": null,
+      "body": "期間原文: 2026年7月25日（土）～2026年10月9日（金）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 一般340円（270円）、高大生230円（180円）（同時開催のコレクション・ハイライトと同一チケットでご覧いただけます。） ※カッコ内は20名以上の団体料金 ※企画展チケットで当日に限り本展もご覧いただけます。 ※次の方は、無料でご覧いただけます。中学生以下、満65歳以上の方、障がい者手帳をお持ちの方とその介護者1名",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "愛媛新聞創刊150周年記念 新！浮世絵展 ～幕末明治の天才絵師たち",
+      "date_from": "2026-07-25",
+      "date_to": "2026-09-13",
+      "open_time": null,
+      "start_time": "09:40",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/exhibition/detail/7cfaf73f-506d-4f6e-9303-f01d328ed7bf",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館 本館2階 展示室",
+      "status": null,
+      "body": "期間原文: 2026年7月25日（土）～2026年9月13日（日）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 一般1,700円（1,500円）、高大生1,000円（800円）、小中生700円（500円） ※前売券と団体（20人以上）は（ ）内の金額です。 ※障がい者手帳等をお持ちの方とその介護者１名は無料です。 ※本券で当日に限りコレクション展をご観覧いただけます。 ※「石村嘉成展」（7/18～9/23）の入場用QRコード提示で、当日に限り前売り料金でご観覧いただけます。",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "石村嘉成展 いきものだいすき ー2026 えひめー",
+      "date_from": "2026-07-18",
+      "date_to": "2026-09-23",
+      "open_time": null,
+      "start_time": "09:40",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/exhibition/detail/ee9d6313-3cf8-4605-9651-c411bf28dd0e",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館 本館1階",
+      "status": null,
+      "body": "期間原文: 2026年7月18日（土）～2026年9月23日（水）\n開館時間: 9:40～18:00（入場時間：17:30まで）",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "コレクション展Ⅰ/2026 第76回全国植樹祭えひめ2026開催記念 森のなぞなぞ美術館Ⅶ 森はめぐる！",
+      "date_from": "2026-05-16",
+      "date_to": "2026-07-17",
+      "open_time": null,
+      "start_time": "09:40",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "340円",
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/exhibition/detail/aa2e8072-0ac5-4515-953d-aa00500713c6",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館 本館2階 常設展示室３",
+      "status": null,
+      "body": "期間原文: 2026年5月16日（土）～2026年7月17日（金）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 観覧料 当日料金 団体料金（20名以上） 一般 340円 270円 高大生 230円 180円 ※企画展チケットで当日に限り本展もご覧いただけます。 ※次の方は、無料でご覧いただけます。中学生以下、満65歳以上の方、障がい者手帳をお持ちの方とその介護者1名",
+      "tags": {
+        "type": "exhibition",
+        "genres": [
+          "art",
+          "nature"
+        ],
+        "flags": [
+          "paid",
+          "night"
+        ]
+      }
+    },
     {
       "title": "金曜ロードショーとジブリ展愛媛展",
       "date_from": "2026-04-17",
@@ -25,34 +153,6 @@
         "flags": [
           "night",
           "weekend"
-        ]
-      }
-    },
-    {
-      "title": "森のなぞなぞ美術館Ⅶ",
-      "date_from": "2026-05-16",
-      "date_to": "2026-07-17",
-      "open_time": null,
-      "start_time": "09:40",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "340円",
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/exhibition/detail/aa2e8072-0ac5-4515-953d-aa00500713c6",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館 本館2階 常設展示室３",
-      "status": null,
-      "body": "期間原文: 2026年5月16日（土）～2026年7月17日（金）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 観覧料 当日料金 団体料金（20名以上） 一般 340円 270円 高大生 230円 180円 ※企画展チケットで当日に限り本展もご覧いただけます。 ※次の方は、無料でご覧いただけます。中学生以下、満65歳以上の方、障がい者手帳をお持ちの方とその介護者1名",
-      "tags": {
-        "type": "other",
-        "genres": [
-          "art",
-          "nature"
-        ],
-        "flags": [
-          "paid",
-          "night"
         ]
       }
     },
@@ -288,230 +388,6 @@
       }
     },
     {
-      "title": "愛媛朝日テレビ開局30周年記念 谷川俊太郎 絵本★百貨展",
-      "date_from": "2025-07-05",
-      "date_to": "2025-09-01",
-      "open_time": null,
-      "start_time": "09:40",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "1,100円",
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/exhibition/detail/5b189b7c-0b79-46d1-889a-2991d887cd96",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館 本館1階 企画展示室",
-      "status": null,
-      "body": "期間原文: 2025年7月5日（土）～2025年9月1日（月）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 観覧料 前売料金 当日料金 一般 1,100円 1,300円 高大生 600円 800円 小中生 400円 600円 こどもとおとなチケット （一般＋小中生） ー 1,700円 ※障がい者手帳等をお持ちの方とその介護者1名は無料です。 ※団体（20名以上）の方は前売料金で当日入場できます。 ※こどもとおとなチケットは当日のみの販売です。 ※本料金で当日に限りコレクション展もご覧いただけます。 ※大口購入で割引があります。詳しくは実行委員会事務局までお問い合わせください。",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "コレクション展Ⅱ／2025 令和7年度アートの森プロジェクト 森のなぞなぞ美術館Ⅵ あぜちさん、いしづちさん",
-      "date_from": "2025-06-24",
-      "date_to": "2025-09-05",
-      "open_time": null,
-      "start_time": "09:40",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "340円",
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/exhibition/detail/01084203-ba6e-4d44-a1c6-9401cd3d4b7a",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館 本館2階 常設展示室1・2",
-      "status": null,
-      "body": "期間原文: 2025年6月24日（火）～2025年9月5日（金）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 観覧料 当日料金 団体料金（20名以上） 一般 340円 270円 高大生 230円 180円 ※企画展チケットで本展もご覧いただけます。 ※次の方は、無料でご覧いただけます。中学生以下、満65歳以上の方、障がい者手帳をお持ちの方とその介護者1名",
-      "tags": {
-        "type": "exhibition",
-        "genres": [
-          "art",
-          "nature"
-        ],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "2025年度Ⅱ期 コレクション・ハイライト",
-      "date_from": "2025-06-24",
-      "date_to": "2025-09-05",
-      "open_time": null,
-      "start_time": "09:40",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "340円",
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/exhibition/detail/96d450df-2bdb-4d83-b80c-553978d09060",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館 愛媛県美術館 本館２階 常設展示室1",
-      "status": null,
-      "body": "期間原文: 2025年6月24日（火）～2025年9月5日（金）\n開館時間: 9:40～18:00（入場時間：17:30まで）\n料金詳細: 観覧料 当日料金 団体料金（20名以上） 一般 340円 270円 高大生 230円 180円 Ａ：中学生以下の方 Ｂ：満65歳以上の方 Ｃ：療育手帳をお持ちの方 Ｄ：身体障害者手帳をお持ちの方 Ｅ：精神障害者保健福祉手帳をお持ちの方 Ｆ：企画展チケットをお持ちの方 ※B～Eの方は証明書及び手帳をご提示ください。 ※C・D・Eの方で介護が必要な場合は、介護者も免除されます。 ※手帳に代えて、障害者手帳アプリ「ミライロＩＤ」画面の提示でも、障がい者減免を受けられます。 ※詳しくは美術館へお問い合わせください。",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "コレクショントーク＋（プラス）",
-      "date_from": "2026-04-01",
-      "date_to": "2026-09-02",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/581b935b-9991-47b5-8af6-a14aed02fecb",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館",
-      "status": null,
-      "body": "期間原文: 2026年4月1日（水）14:00～15:30 2026年5月6日（水）14:00～15:30 2026年6月3日（水）14:00～15:30 2026年7月1日（水）14:00～15:30 2026年8月5日（水）14:00～15:30 2026年9月2日（水）14:00～15:30",
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "ワークシート＜17音で美術鑑賞＞言葉をつなげて俳句を作ろう！",
-      "date_from": "2026-05-16",
-      "date_to": "2026-07-17",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/de18784d-5f26-4f6e-8777-9a24e0dd1720",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館",
-      "status": null,
-      "body": "期間原文: 2026年5月16日（土） ～ 2026年7月17日（金）",
-      "tags": {
-        "type": "other",
-        "genres": [
-          "art"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "コレクショントーク",
-      "date_from": "2026-05-17",
-      "date_to": "2026-09-20",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/31bd1cbc-d86f-4042-bf09-1801bf8397b6",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館",
-      "status": null,
-      "body": "期間原文: 2026年5月17日（日）14:00～15:00 2026年5月20日（水）14:00～15:00 2026年6月17日（水）14:00～15:00 2026年6月21日（日）14:00～15:00 2026年7月15日（水）14:00～15:00 2026年8月16日（日）14:00～15:00 2026年8月19日（水）14:00～15:00 2026年9月16日（水）14:00～15:00 2026年9月20日（日）14:00～15:00",
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "コレクショントーク・ミニ",
-      "date_from": "2026-06-03",
-      "date_to": "2026-09-06",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/879752c3-a3ab-4b31-8e3f-2e14bd2ca088",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館",
-      "status": null,
-      "body": "期間原文: 2026年6月3日（水）11:00～11:30 2026年6月7日（日）11:00～11:30 2026年7月1日（水）11:00～11:30 2026年7月5日（日）11:00～11:30 2026年8月2日（日）11:00～11:30 2026年8月5日（水）11:00～11:30 2026年9月2日（水）11:00～11:30 2026年9月6日（日）11:00～11:30",
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "インド藍の染め体験（ふらりコース）",
-      "date_from": "2026-06-20",
-      "date_to": "2026-09-19",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/5781974f-c115-4803-84ea-8a878d84e0b4",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館",
-      "status": null,
-      "body": "期間原文: 2026年6月20日（土）14:30～16:30 2026年7月18日（土）14:30～16:30 2026年8月15日（土）14:30～16:30 2026年9月19日（土）14:30～16:30",
-      "tags": {
-        "type": "workshop",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "シルクスクリーンの刷り体験（ふらりコース）",
-      "date_from": "2026-06-27",
-      "date_to": "2026-09-26",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/092b22bf-f41e-4b6d-8cd9-9c279c8b6de7",
-      "source_type": "web",
-      "venue_name": "愛媛県美術館",
-      "status": null,
-      "body": "期間原文: 2026年6月27日（土）14:30～16:30 2026年7月25日（土）14:30～16:30 2026年8月22日（土）14:30～16:30 2026年9月26日（土）14:30～16:30",
-      "tags": {
-        "type": "workshop",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
       "title": "17音で美術鑑賞",
       "date_from": "2026-06-28",
       "date_to": "2026-11-29",
@@ -538,9 +414,9 @@
       }
     },
     {
-      "title": "簡易機による織り体験（ご予約コース）",
-      "date_from": "2026-07-04",
-      "date_to": "2026-09-05",
+      "title": "シルクスクリーンの刷り体験（ふらりコース）",
+      "date_from": "2026-09-19",
+      "date_to": "2027-03-20",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -548,11 +424,11 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/bad006f0-a313-4faa-860c-415dab39616c",
+      "source_url": "https://www.ehime-art.jp/event/info/5e7ae493-a4b0-4bdc-b71a-ac331cd8874f",
       "source_type": "web",
       "venue_name": "愛媛県美術館",
       "status": null,
-      "body": "期間原文: 2026年7月4日（土）15:30～16:45 2026年8月1日（土）15:30～16:45 2026年9月5日（土）15:30～16:45",
+      "body": "期間原文: 2026年9月19日（土）14:30～16:30 2026年10月17日（土）14:30～16:30 2026年11月21日（土）14:30～16:30 2026年12月19日（土）14:30～16:30 2027年1月16日（土）14:30～16:30 2027年2月20日（土）14:30～16:30 2027年3月20日（土）14:30～16:30",
       "tags": {
         "type": "workshop",
         "genres": [],
@@ -562,9 +438,9 @@
       }
     },
     {
-      "title": "パシャパシャ！紙漉き",
-      "date_from": "2026-07-05",
-      "date_to": "2026-07-12",
+      "title": "インド藍の染め体験（ふらりコース）",
+      "date_from": "2026-09-26",
+      "date_to": "2027-03-27",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -572,11 +448,35 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/ef4bc5e7-da64-40df-8457-835bb4d61614",
+      "source_url": "https://www.ehime-art.jp/event/info/87104a65-db2f-4e01-8511-43d60c61fdc8",
       "source_type": "web",
       "venue_name": "愛媛県美術館",
       "status": null,
-      "body": "期間原文: 2026年7月5日（日）10:30～11:30 2026年7月5日（日）14:00～15:00 2026年7月12日（日）10:30～11:30 2026年7月12日（日）14:00～15:00",
+      "body": "期間原文: 2026年9月26日（土）14:30～16:30 2026年10月24日（土）14:30～16:30 2026年11月28日（土）14:30～16:30 2026年12月26日（土）14:30～16:30 2027年1月23日（土）14:30～16:30 2027年2月27日（土）14:30～16:30 2027年3月27日（土）14:30～16:30",
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "つくって、あそぼう！大きな風船",
+      "date_from": "2026-09-27",
+      "date_to": "2026-09-27",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/event/info/85da156d-a33a-4b99-b602-d29ec3f94833",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館",
+      "status": null,
+      "body": "期間原文: 2026年9月27日（日）13:30～15:30",
       "tags": {
         "type": "other",
         "genres": [],
@@ -586,9 +486,9 @@
       }
     },
     {
-      "title": "インド藍染め",
-      "date_from": "2026-07-08",
-      "date_to": "2026-07-08",
+      "title": "コレクショントーク・ミニ",
+      "date_from": "2026-10-04",
+      "date_to": "2027-03-07",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -596,21 +496,23 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/c8c9ad9e-71c1-4433-8b00-dae2d2240ebf",
+      "source_url": "https://www.ehime-art.jp/event/info/a669ca47-5065-44a7-aef5-b770dfba1135",
       "source_type": "web",
       "venue_name": "愛媛県美術館",
       "status": null,
-      "body": "期間原文: 2026年7月8日（水）10:30～12:00 2026年7月8日（水）13:30～15:00 2026年7月8日（水）15:00～16:30",
+      "body": "期間原文: 2026年10月4日（日）11:00～11:30 2026年10月7日（水）11:00～11:30 2026年11月1日（日）11:00～11:30 2026年12月2日（水）11:00～11:30 2026年12月6日（日）11:00～11:30 2027年3月3日（水）11:00～11:30 2027年3月7日（日）11:00～11:30",
       "tags": {
-        "type": "other",
+        "type": "lecture",
         "genres": [],
-        "flags": []
+        "flags": [
+          "weekend"
+        ]
       }
     },
     {
-      "title": "フェルト",
-      "date_from": "2026-07-09",
-      "date_to": "2026-07-09",
+      "title": "「悪魔のいる天国」を描いてみよう",
+      "date_from": "2026-10-04",
+      "date_to": "2026-10-04",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -618,21 +520,71 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/3a28f2fd-de43-4b3e-aa9a-7b7fad13bcc1",
+      "source_url": "https://www.ehime-art.jp/event/info/4e0f9280-125e-4711-b4b3-d9c64d376781",
       "source_type": "web",
       "venue_name": "愛媛県美術館",
       "status": null,
-      "body": "期間原文: 2026年7月9日（木）10:00～16:00",
+      "body": "期間原文: 2026年10月4日（日）10:30～12:00",
       "tags": {
         "type": "other",
         "genres": [],
-        "flags": []
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "コレクショントーク＋（プラス）",
+      "date_from": "2026-10-07",
+      "date_to": "2027-03-03",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/event/info/ee6b5a0d-2902-469c-a37e-37b2dd91685d",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館",
+      "status": null,
+      "body": "期間原文: 2026年10月7日（水）14:00～15:30 2026年11月11日（水）14:00～15:30 2026年12月2日（水）14:00～15:30 2027年1月6日（水）14:00～15:30 2027年2月3日（水）14:00～15:30 2027年3月3日（水）14:00～15:30",
+      "tags": {
+        "type": "lecture",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "シルクスクリーンの刷り体験（ご予約コース）",
+      "date_from": "2026-10-10",
+      "date_to": "2027-03-13",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/event/info/5df35bf1-c47f-4ca5-bacf-ba2de5a3df50",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館",
+      "status": null,
+      "body": "期間原文: 2026年10月10日（土）15:30～16:45 2026年11月14日（土）15:30～16:45 2026年12月12日（土）15:30～16:45 2027年1月9日（土）15:30～16:45 2027年2月13日（土）15:30～16:45 2027年3月13日（土）15:30～16:45",
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
       }
     },
     {
       "title": "インド藍染め",
-      "date_from": "2026-07-11",
-      "date_to": "2026-07-11",
+      "date_from": "2026-10-10",
+      "date_to": "2026-10-10",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -640,13 +592,85 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://www.ehime-art.jp/event/info/130281c1-45f2-489b-9485-732c633404c7",
+      "source_url": "https://www.ehime-art.jp/event/info/9130160e-56f7-480d-b884-fa358ed11363",
       "source_type": "web",
       "venue_name": "愛媛県美術館",
       "status": null,
-      "body": "期間原文: 2026年7月11日（土）10:30～12:00 2026年7月11日（土）13:30～15:00 2026年7月11日（土）15:00～16:30",
+      "body": "期間原文: 2026年10月10日（土）10:30～12:00 2026年10月10日（土）13:30～15:00 2026年10月10日（土）15:00～16:30",
       "tags": {
         "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "フリーワークボード「わたしの昆虫記」",
+      "date_from": "2026-10-10",
+      "date_to": "2026-12-13",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/event/info/392df106-e9ae-4dff-95b0-6c05cb594e5b",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館",
+      "status": null,
+      "body": "期間原文: 2026年10月10日（土） ～ 2026年12月13日（日）",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "Ehime Art Book Mart #4",
+      "date_from": "2026-10-10",
+      "date_to": "2026-10-11",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/event/info/e57e401d-dab5-4ceb-8bd7-e7dc70b38bdf",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館",
+      "status": null,
+      "body": "期間原文: 2026年10月10日（土）10:00～16:00 2026年10月11日（日）10:00～16:00",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "コレクショントーク",
+      "date_from": "2026-10-18",
+      "date_to": "2027-03-21",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.ehime-art.jp/event/info/b0597776-9ac7-4023-ab71-96fd66ee386a",
+      "source_type": "web",
+      "venue_name": "愛媛県美術館",
+      "status": null,
+      "body": "期間原文: 2026年10月18日（日）14:00～15:00 2026年11月15日（日）14:00～15:00 2026年11月18日（水）14:00～15:00 2027年2月17日（水）14:00～15:00 2027年2月21日（日）14:00～15:00 2027年3月17日（水）14:00～15:00 2027年3月21日（日）14:00～15:00",
+      "tags": {
+        "type": "lecture",
         "genres": [],
         "flags": [
           "weekend"

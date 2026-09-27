@@ -1,7 +1,212 @@
 {
   "venue_id": "itemehime",
-  "last_success_at": "2026-06-28",
+  "last_success_at": "2026-09-27",
   "events": [
+    {
+      "title": "マイナビ インターンシップ＆キャリア発見フェア 松山会場",
+      "date_from": "2026-11-29",
+      "date_to": "2026-11-29",
+      "open_time": null,
+      "start_time": "13:00",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "【電話】082-511-3574 【メール】csk-event3@mynavi.jp",
+      "source_url": "https://itemehime.com/event/event-other/2026/11/7367/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "lecture",
+        "genres": [
+          "nature",
+          "business"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第233回えひめ青空市場",
+      "date_from": "2026-11-15",
+      "date_to": "2026-11-15",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "15:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "089-953-0130",
+      "source_url": "https://itemehime.com/event/sale/2026/11/7455/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [
+          "food"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "令和8年度行政書士国家試験",
+      "date_from": "2026-11-08",
+      "date_to": "2026-11-08",
+      "open_time": null,
+      "start_time": "13:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "03-3263-7700",
+      "source_url": "https://itemehime.com/event/exam/2026/11/7430/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第4回 Komachi プレママ＆ベビーFes 2026 in Ehime",
+      "date_from": "2026-10-15",
+      "date_to": "2026-10-15",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": "有料：デジタルチケット制／1枚300円（1枚につき4名まで有効）",
+      "contact": "電話番号：089-990-8333 メールアドレス：premama-babyfes@e-komachi.com",
+      "source_url": "https://itemehime.com/event/exhibition/2026/10/7182/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "おでかけライブin愛媛176",
+      "date_from": "2026-10-12",
+      "date_to": "2026-10-12",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "有料 料金詳細：パンフレット代 900円",
+      "contact": "お問合せフォーム→https://www.youyou.co.jp/contact/ メールアドレス→abvert@youmedia.net",
+      "source_url": "https://itemehime.com/event/sale/2026/10/7349/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "ガスDEスマートライフフェア",
+      "date_from": "2026-09-12",
+      "date_to": "2026-09-12",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "リンナイ株式会社 松山営業所 【電話】089-925-5616 【メール】matsuyama-support@rinnai.co.jp",
+      "source_url": "https://itemehime.com/event/exhibition/2026/09/7193/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "business",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "ディスカバーリンナイ2026",
+      "date_from": "2026-09-11",
+      "date_to": "2026-09-11",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "リンナイ株式会社 松山営業所 【電話】089-925-5616 【メール】matsuyama-support@rinnai.co.jp",
+      "source_url": "https://itemehime.com/event/exhibition/2026/09/7192/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "リトル・ママフェスタ 松山2026 Sep.",
+      "date_from": "2026-09-05",
+      "date_to": "2026-09-05",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "メールアドレス：contact@l-ma.co.jp",
+      "source_url": "https://itemehime.com/event/exhibition/2026/09/7189/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [
+          "nature"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
     {
       "title": "第232回えひめ青空市場",
       "date_from": "2026-08-30",
@@ -51,212 +256,6 @@
         "flags": [
           "paid",
           "night"
-        ]
-      }
-    },
-    {
-      "title": "&#x1f386;2026年８月１日（土）花火観覧席開催&#x1f386;",
-      "date_from": "2026-08-01",
-      "date_to": "2026-08-02",
-      "open_time": null,
-      "start_time": "19:00",
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": "大人〚中学生以上〛：6,000円 特製弁当+飲み物2杯 小人〚小学生〛：3,000円 特製弁当+飲み物1杯 幼児〚3歳以上小学生未満〛：1,500円 特製弁当+紙パック飲料２種 ※全て税込価格 ※3歳未満の方は無料ですがお席のみのご用意になります。※席料・立体駐車場の駐車料金を含みます。",
-      "contact": "089-953-0130（平日 9:00～17:00）",
-      "source_url": "https://itemehime.com/event/festival/2026/08/6994/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [
-          "nature"
-        ],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "アルスターオート設立40周年記念 BMW､MINI 特別大商談会",
-      "date_from": "2026-07-18",
-      "date_to": "2026-07-18",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "0120-14-1108（9:30～18:00/火曜､第1･3水曜定休）",
-      "source_url": "https://itemehime.com/event/sale/2026/07/7130/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [
-          "business"
-        ],
-        "flags": [
-          "free",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "河原学園 大学園祭2026",
-      "date_from": "2026-07-11",
-      "date_to": "2026-07-11",
-      "open_time": null,
-      "start_time": "10:30",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "電話番号：089-943-5333、 089-931-9111 メールアドレス：contact@kawahara.ac.jp",
-      "source_url": "https://itemehime.com/event/exhibition/2026/07/7109/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "SURIFT with 古着卸倉庫 CLASS1 in 愛媛",
-      "date_from": "2026-06-20",
-      "date_to": "2026-06-20",
-      "open_time": null,
-      "start_time": "11:00",
-      "end_time": "19:00",
-      "description": null,
-      "image_url": null,
-      "price": "５００円",
-      "contact": "SURIFT実行委員会 【電話】090-8404-1984 【メール】surift.info@gmail.com",
-      "source_url": "https://itemehime.com/event/sale/2026/06/6885/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "おでかけライブin愛媛175",
-      "date_from": "2026-06-21",
-      "date_to": "2026-06-21",
-      "open_time": null,
-      "start_time": "11:30",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "有料 料金詳細：パンフレット代 900円",
-      "contact": "お問合せフォーム→https://www.youyou.co.jp/contact/ メールアドレス→abvert@youmedia.net",
-      "source_url": "https://itemehime.com/event/sale/2026/06/7005/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "ガリバー中古車展示即売会",
-      "date_from": "2026-06-13",
-      "date_to": "2026-06-13",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "ガリバーお客さま相談センター 【電話】０１２０－２２－１６１６",
-      "source_url": "https://itemehime.com/event/sale/2026/06/6853/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [],
-        "flags": [
-          "free",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "愛媛プロレス夏のビッグマッチ ライジングHAYATO卒業興行",
-      "date_from": "2026-06-14",
-      "date_to": "2026-06-14",
-      "open_time": null,
-      "start_time": "13:00",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": "ウルトラシート9000円、スーパーシート7000円、プレミアムシート6000円、 スタンダードシート1000～5000円、自由席500～4000円",
-      "contact": "090-6417-7139",
-      "source_url": "https://itemehime.com/event/festival/2026/06/6890/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "2027ふわりぃランドセル新作展示会",
-      "date_from": "2026-06-06",
-      "date_to": "2026-06-06",
-      "open_time": null,
-      "start_time": "11:00",
-      "end_time": "15:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "0120-415-991 ( 平日9:30～17:00 )",
-      "source_url": "https://itemehime.com/event/exhibition/2026/06/6777/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
         ]
       }
     }

@@ -1,11 +1,35 @@
 {
   "venue_id": "ehime-budoukan",
-  "last_success_at": "2026-06-28",
+  "last_success_at": "2026-09-27",
   "events": [
     {
-      "title": "令和８年度愛媛県高等学校総合体育大会（5日～6日剣道、6～7日柔道・空手道） 主道場 副道場 愛媛県高等学校体育連盟",
-      "date_from": "2026-06-05",
-      "date_to": "2026-06-05",
+      "title": "松山中央高等学校 40周年記念運動会 主道場 松山中央高等学校",
+      "date_from": "2026-09-03",
+      "date_to": "2026-09-03",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "nature"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "中四国銃剣道講習会 剣道場 副道場 愛媛県銃剣道連盟",
+      "date_from": "2026-09-04",
+      "date_to": "2026-09-04",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -27,9 +51,33 @@
       }
     },
     {
-      "title": "令和８年度愛媛県高等学校総合体育大会（5日～6日剣道、6～7日柔道・空手道） 主道場 柔道場 剣道場 副道場 愛媛県高等学校体育連盟",
-      "date_from": "2026-06-06",
-      "date_to": "2026-06-06",
+      "title": "全日本ＳＡＢＡＫＩトーナメント 主道場 新国際空手道連盟 芦原会館",
+      "date_from": "2026-09-05",
+      "date_to": "2026-09-05",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "親子武道体験教室（合気道） 柔道場 （公財）愛媛県スポーツ振興事業団",
+      "date_from": "2026-09-05",
+      "date_to": "2026-09-05",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -45,7 +93,36 @@
       "tags": {
         "type": "sports",
         "genres": [
-          "sports"
+          "sports",
+          "kids"
+        ],
+        "flags": [
+          "weekend",
+          "family"
+        ]
+      }
+    },
+    {
+      "title": "地域社会武道指導者研修会（銃剣道） 剣道場 （公財）日本武道館",
+      "date_from": "2026-09-05",
+      "date_to": "2026-09-05",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports",
+          "local"
         ],
         "flags": [
           "weekend"
@@ -53,9 +130,9 @@
       }
     },
     {
-      "title": "令和８年度愛媛県高等学校総合体育大会（5日～6日剣道、6～7日柔道・空手道） 主道場 柔道場 剣道場 愛媛県高等学校体育連盟",
-      "date_from": "2026-06-07",
-      "date_to": "2026-06-07",
+      "title": "地域社会武道指導者研修会（銃剣道） 剣道場 （公財）日本武道館",
+      "date_from": "2026-09-06",
+      "date_to": "2026-09-06",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -71,7 +148,8 @@
       "tags": {
         "type": "sports",
         "genres": [
-          "sports"
+          "sports",
+          "local"
         ],
         "flags": [
           "weekend"
@@ -79,211 +157,9 @@
       }
     },
     {
-      "title": "居合道松山審査会・講習会 副道場 （一社）愛媛県剣道連盟 居合道部会",
-      "date_from": "2026-06-07",
-      "date_to": "2026-06-07",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（バレーボール） 主道場 松山市中学校体育連盟",
-      "date_from": "2026-06-09",
-      "date_to": "2026-06-09",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（柔道） 柔道場 松山市中学校体育連盟",
-      "date_from": "2026-06-09",
-      "date_to": "2026-06-09",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（剣道） 剣道場 副道場 松山市中学校体育連盟",
-      "date_from": "2026-06-09",
-      "date_to": "2026-06-09",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（バレーボール） 主道場 松山市中学校体育連盟",
-      "date_from": "2026-06-10",
-      "date_to": "2026-06-10",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（柔道） 柔道場 松山市中学校体育連盟",
-      "date_from": "2026-06-10",
-      "date_to": "2026-06-10",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（剣道） 剣道場 副道場 松山市中学校体育連盟",
-      "date_from": "2026-06-10",
-      "date_to": "2026-06-10",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（バレーボール） 主道場 松山市中学校体育連盟",
-      "date_from": "2026-06-11",
-      "date_to": "2026-06-11",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "剣道国スポ少年選手選考会 剣道場 副道場 （一社）愛媛県剣道連盟",
-      "date_from": "2026-06-13",
-      "date_to": "2026-06-13",
+      "title": "愛媛県選抜少年柔道大会 主道場 （一財）愛媛県柔道協会",
+      "date_from": "2026-09-06",
+      "date_to": "2026-09-06",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -307,9 +183,81 @@
       }
     },
     {
-      "title": "第32回マルちゃん杯中四国少年柔道大会 主道場 柔道場 （一財）愛媛県柔道協会",
-      "date_from": "2026-06-14",
-      "date_to": "2026-06-14",
+      "title": "ナイスハート・ふれあいのスポーツ広場 主道場 全日本自動車産業労働組合総連合会 愛媛地協",
+      "date_from": "2026-09-08",
+      "date_to": "2026-09-08",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "愛媛大学夏季集中稽古 柔道場 愛媛大学本学合氣道部第62代",
+      "date_from": "2026-09-08",
+      "date_to": "2026-09-08",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "愛媛大学夏季集中稽古 柔道場 愛媛大学本学合氣道部第62代",
+      "date_from": "2026-09-09",
+      "date_to": "2026-09-09",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "めざせ運動能力ＵＰ教室（幼児編） 柔道場 （公財）愛媛県スポーツ振興事業団",
+      "date_from": "2026-09-12",
+      "date_to": "2026-09-12",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -333,9 +281,9 @@
       }
     },
     {
-      "title": "松山市空手道協会技術講習会 剣道場 松山市空手道協会",
-      "date_from": "2026-06-14",
-      "date_to": "2026-06-14",
+      "title": "剣道祭 第77回愛媛県剣道大会 主道場 （一社）愛媛県剣道連盟",
+      "date_from": "2026-09-13",
+      "date_to": "2026-09-13",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -351,8 +299,7 @@
       "tags": {
         "type": "sports",
         "genres": [
-          "sports",
-          "science"
+          "sports"
         ],
         "flags": [
           "weekend"
@@ -361,8 +308,8 @@
     },
     {
       "title": "杖道県下伝達講習会 副道場 （一社）愛媛県剣道連盟 杖道部会",
-      "date_from": "2026-06-14",
-      "date_to": "2026-06-14",
+      "date_from": "2026-09-13",
+      "date_to": "2026-09-13",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -386,9 +333,9 @@
       }
     },
     {
-      "title": "前期レクバレー大会 主道場 （公財）愛媛県スポーツ振興事業団",
-      "date_from": "2026-06-18",
-      "date_to": "2026-06-18",
+      "title": "介護予防運動教室 柔道場 （公財）愛媛県スポーツ振興事業団",
+      "date_from": "2026-09-16",
+      "date_to": "2026-09-16",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -410,9 +357,33 @@
       }
     },
     {
-      "title": "剣道称号形講習会、剣道中四国稽古会 副道場 （一社）愛媛県剣道連盟",
-      "date_from": "2026-06-20",
-      "date_to": "2026-06-20",
+      "title": "済美高校運動会 主道場 剣道場 済美高等学校",
+      "date_from": "2026-09-18",
+      "date_to": "2026-09-18",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "女子柔道交流会 柔道場 （一財）愛媛県柔道協会",
+      "date_from": "2026-09-19",
+      "date_to": "2026-09-19",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -436,9 +407,9 @@
       }
     },
     {
-      "title": "四国高等学校柔道選手権大会 主道場 柔道場 （一財）愛媛県柔道協会",
-      "date_from": "2026-06-20",
-      "date_to": "2026-06-20",
+      "title": "一般向け武道体験教室（居合道） 剣道場 （公財）愛媛県スポーツ振興事業団",
+      "date_from": "2026-09-19",
+      "date_to": "2026-09-19",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -462,9 +433,9 @@
       }
     },
     {
-      "title": "四国高等学校柔道選手権大会 主道場 柔道場 （一財）愛媛県柔道協会",
-      "date_from": "2026-06-21",
-      "date_to": "2026-06-21",
+      "title": "居合道強化錬成会 副道場 （一社）愛媛県剣道連盟 居合道部会",
+      "date_from": "2026-09-19",
+      "date_to": "2026-09-19",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -488,9 +459,9 @@
       }
     },
     {
-      "title": "親子武道体験教室（居合道） 副道場 （公財）愛媛県スポーツ振興事業団",
-      "date_from": "2026-06-21",
-      "date_to": "2026-06-21",
+      "title": "中予地区少年柔道錬成大会 主道場 愛媛県中予柔道連盟",
+      "date_from": "2026-09-20",
+      "date_to": "2026-09-20",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -506,7 +477,256 @@
       "tags": {
         "type": "sports",
         "genres": [
-          "sports",
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第一回合同演武会・稽古会 柔道場 中・四国学生合気道連盟",
+      "date_from": "2026-09-20",
+      "date_to": "2026-09-20",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "剣道段位審査会 剣道場 副道場 （一社）愛媛県剣道連盟",
+      "date_from": "2026-09-20",
+      "date_to": "2026-09-20",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "社会人卓球連盟 第23回ダブルス団体卓球大会 主道場 （一社）愛媛県卓球協会",
+      "date_from": "2026-09-21",
+      "date_to": "2026-09-21",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "第25回全四国ウエイト制空手道選手権大会 主道場 柔道場 新極真会三好道場",
+      "date_from": "2026-09-23",
+      "date_to": "2026-09-23",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "りそなグループＢ.ＬＥＡＧＵＥ2026-27 Ｂ２リーグ戦 第１節 主道場 柔道場 剣道場 副道場 （株）エヒメスポーツエンターテイメイト",
+      "date_from": "2026-09-26",
+      "date_to": "2026-09-26",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "りそなグループＢ.ＬＥＡＧＵＥ2026-27 Ｂ２リーグ戦 第１節 主道場 柔道場 剣道場 副道場 （株）エヒメスポーツエンターテイメイト",
+      "date_from": "2026-09-27",
+      "date_to": "2026-09-27",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "松山中央高等学校 40周年記念運動会",
+      "date_from": "2026-09-03",
+      "date_to": "2026-09-03",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 主道場",
+      "image_url": null,
+      "price": null,
+      "contact": "松山中央高等学校",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "nature"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "中四国銃剣道講習会",
+      "date_from": "2026-09-04",
+      "date_to": "2026-09-04",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 剣道場",
+      "image_url": null,
+      "price": null,
+      "contact": "愛媛県銃剣道連盟",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "全日本ＳＡＢＡＫＩトーナメント",
+      "date_from": "2026-09-05",
+      "date_to": "2026-09-05",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 主道場",
+      "image_url": null,
+      "price": null,
+      "contact": "新国際空手道連盟",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "親子武道体験教室（合気道）",
+      "date_from": "2026-09-05",
+      "date_to": "2026-09-05",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 柔道場",
+      "image_url": null,
+      "price": null,
+      "contact": "（公財）愛媛県スポーツ振興事業団",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "workshop",
+        "genres": [
           "kids"
         ],
         "flags": [
@@ -516,351 +736,16 @@
       }
     },
     {
-      "title": "空手協会 強化練習 副道場 松山市空手道協会",
-      "date_from": "2026-06-21",
-      "date_to": "2026-06-21",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [
-          "nature"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "フジカップ・第35回夏の全国小学生ドッジボール選手権 愛媛県予選 主道場 愛媛県ドッジボール協会",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-27",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "愛媛合気会・愛媛大学春季合同審査会 柔道場 愛媛県合気道連盟",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-27",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "女子柔道交流会 柔道場 （一財）愛媛県柔道協会",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-27",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第３回ジュニア強化練成会 副道場 （一社）愛媛県剣道連盟",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-27",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "ナカフード杯・第58回愛媛県少年剣道大会 主道場 副道場 （一社）愛媛県剣道連盟",
-      "date_from": "2026-06-28",
-      "date_to": "2026-06-28",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "food"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "中予地区少年柔道練習会 柔道場 愛媛県中予柔道連盟",
-      "date_from": "2026-06-28",
-      "date_to": "2026-06-28",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "令和８年度愛媛県高等学校総合体育大会（5日～6日剣道、6～7日柔道・空手道）",
-      "date_from": "2026-06-05",
-      "date_to": "2026-06-05",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 主道場",
-      "image_url": null,
-      "price": null,
-      "contact": "愛媛県高等学校体育連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "令和８年度愛媛県高等学校総合体育大会（5日～6日剣道、6～7日柔道・空手道）",
-      "date_from": "2026-06-06",
-      "date_to": "2026-06-06",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 主道場",
-      "image_url": null,
-      "price": null,
-      "contact": "愛媛県高等学校体育連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "令和８年度愛媛県高等学校総合体育大会（5日～6日剣道、6～7日柔道・空手道）",
-      "date_from": "2026-06-07",
-      "date_to": "2026-06-07",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 主道場",
-      "image_url": null,
-      "price": null,
-      "contact": "愛媛県高等学校体育連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "居合道松山審査会・講習会",
-      "date_from": "2026-06-07",
-      "date_to": "2026-06-07",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 副道場",
-      "image_url": null,
-      "price": null,
-      "contact": "（一社）愛媛県剣道連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "workshop",
-        "genres": [
-          "nature"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（バレーボール）",
-      "date_from": "2026-06-09",
-      "date_to": "2026-06-09",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 主道場",
-      "image_url": null,
-      "price": null,
-      "contact": "松山市中学校体育連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（柔道）",
-      "date_from": "2026-06-09",
-      "date_to": "2026-06-09",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 柔道場",
-      "image_url": null,
-      "price": null,
-      "contact": "松山市中学校体育連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（剣道）",
-      "date_from": "2026-06-09",
-      "date_to": "2026-06-09",
+      "title": "地域社会武道指導者研修会（銃剣道）",
+      "date_from": "2026-09-05",
+      "date_to": "2026-09-05",
       "open_time": null,
       "start_time": null,
       "end_time": null,
       "description": "会場: 剣道場",
       "image_url": null,
       "price": null,
-      "contact": "松山市中学校体育連盟",
+      "contact": "（公財）日本武道館",
       "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
       "source_type": null,
       "venue_name": null,
@@ -870,131 +755,7 @@
         "type": "sports",
         "genres": [
           "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（バレーボール）",
-      "date_from": "2026-06-10",
-      "date_to": "2026-06-10",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 主道場",
-      "image_url": null,
-      "price": null,
-      "contact": "松山市中学校体育連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（柔道）",
-      "date_from": "2026-06-10",
-      "date_to": "2026-06-10",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 柔道場",
-      "image_url": null,
-      "price": null,
-      "contact": "松山市中学校体育連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（剣道）",
-      "date_from": "2026-06-10",
-      "date_to": "2026-06-10",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 剣道場",
-      "image_url": null,
-      "price": null,
-      "contact": "松山市中学校体育連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第80回松山市中学校総合体育大会（バレーボール）",
-      "date_from": "2026-06-11",
-      "date_to": "2026-06-11",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 主道場",
-      "image_url": null,
-      "price": null,
-      "contact": "松山市中学校体育連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "剣道国スポ少年選手選考会",
-      "date_from": "2026-06-13",
-      "date_to": "2026-06-13",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 剣道場",
-      "image_url": null,
-      "price": null,
-      "contact": "（一社）愛媛県剣道連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
+          "local"
         ],
         "flags": [
           "weekend"
@@ -1002,9 +763,36 @@
       }
     },
     {
-      "title": "第32回マルちゃん杯中四国少年柔道大会",
-      "date_from": "2026-06-14",
-      "date_to": "2026-06-14",
+      "title": "地域社会武道指導者研修会（銃剣道）",
+      "date_from": "2026-09-06",
+      "date_to": "2026-09-06",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 剣道場",
+      "image_url": null,
+      "price": null,
+      "contact": "（公財）日本武道館",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports",
+          "local"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "愛媛県選抜少年柔道大会",
+      "date_from": "2026-09-06",
+      "date_to": "2026-09-06",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -1028,16 +816,84 @@
       }
     },
     {
-      "title": "松山市空手道協会技術講習会",
-      "date_from": "2026-06-14",
-      "date_to": "2026-06-14",
+      "title": "ナイスハート・ふれあいのスポーツ広場",
+      "date_from": "2026-09-08",
+      "date_to": "2026-09-08",
       "open_time": null,
       "start_time": null,
       "end_time": null,
-      "description": "会場: 剣道場",
+      "description": "会場: 主道場",
       "image_url": null,
       "price": null,
-      "contact": "松山市空手道協会",
+      "contact": "全日本自動車産業労働組合総連合会",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "愛媛大学夏季集中稽古",
+      "date_from": "2026-09-08",
+      "date_to": "2026-09-08",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 柔道場",
+      "image_url": null,
+      "price": null,
+      "contact": "愛媛大学本学合氣道部第62代",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": []
+      }
+    },
+    {
+      "title": "愛媛大学夏季集中稽古",
+      "date_from": "2026-09-09",
+      "date_to": "2026-09-09",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 柔道場",
+      "image_url": null,
+      "price": null,
+      "contact": "愛媛大学本学合氣道部第62代",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": []
+      }
+    },
+    {
+      "title": "めざせ運動能力ＵＰ教室（幼児編）",
+      "date_from": "2026-09-12",
+      "date_to": "2026-09-12",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 柔道場",
+      "image_url": null,
+      "price": null,
+      "contact": "（公財）愛媛県スポーツ振興事業団",
       "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
       "source_type": null,
       "venue_name": null,
@@ -1045,9 +901,32 @@
       "body": null,
       "tags": {
         "type": "workshop",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "剣道祭 第77回愛媛県剣道大会",
+      "date_from": "2026-09-13",
+      "date_to": "2026-09-13",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 主道場",
+      "image_url": null,
+      "price": null,
+      "contact": "（一社）愛媛県剣道連盟",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
         "genres": [
-          "science",
-          "nature"
+          "sports"
         ],
         "flags": [
           "weekend"
@@ -1056,8 +935,8 @@
     },
     {
       "title": "杖道県下伝達講習会",
-      "date_from": "2026-06-14",
-      "date_to": "2026-06-14",
+      "date_from": "2026-09-13",
+      "date_to": "2026-09-13",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -1079,16 +958,210 @@
       }
     },
     {
-      "title": "前期レクバレー大会",
-      "date_from": "2026-06-18",
-      "date_to": "2026-06-18",
+      "title": "介護予防運動教室",
+      "date_from": "2026-09-16",
+      "date_to": "2026-09-16",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 柔道場",
+      "image_url": null,
+      "price": null,
+      "contact": "（公財）愛媛県スポーツ振興事業団",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": []
+      }
+    },
+    {
+      "title": "済美高校運動会",
+      "date_from": "2026-09-18",
+      "date_to": "2026-09-18",
       "open_time": null,
       "start_time": null,
       "end_time": null,
       "description": "会場: 主道場",
       "image_url": null,
       "price": null,
+      "contact": "済美高等学校",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": []
+      }
+    },
+    {
+      "title": "女子柔道交流会",
+      "date_from": "2026-09-19",
+      "date_to": "2026-09-19",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 柔道場",
+      "image_url": null,
+      "price": null,
+      "contact": "（一財）愛媛県柔道協会",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "一般向け武道体験教室（居合道）",
+      "date_from": "2026-09-19",
+      "date_to": "2026-09-19",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 剣道場",
+      "image_url": null,
+      "price": null,
       "contact": "（公財）愛媛県スポーツ振興事業団",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "居合道強化錬成会",
+      "date_from": "2026-09-19",
+      "date_to": "2026-09-19",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 副道場",
+      "image_url": null,
+      "price": null,
+      "contact": "（一社）愛媛県剣道連盟",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "中予地区少年柔道錬成大会",
+      "date_from": "2026-09-20",
+      "date_to": "2026-09-20",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 主道場",
+      "image_url": null,
+      "price": null,
+      "contact": "愛媛県中予柔道連盟",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第一回合同演武会・稽古会",
+      "date_from": "2026-09-20",
+      "date_to": "2026-09-20",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 柔道場",
+      "image_url": null,
+      "price": null,
+      "contact": "中・四国学生合気道連盟",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "剣道段位審査会",
+      "date_from": "2026-09-20",
+      "date_to": "2026-09-20",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 剣道場",
+      "image_url": null,
+      "price": null,
+      "contact": "（一社）愛媛県剣道連盟",
+      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "社会人卓球連盟 第23回ダブルス団体卓球大会",
+      "date_from": "2026-09-21",
+      "date_to": "2026-09-21",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "会場: 主道場",
+      "image_url": null,
+      "price": null,
+      "contact": "（一社）愛媛県卓球協会",
       "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
       "source_type": null,
       "venue_name": null,
@@ -1103,42 +1176,16 @@
       }
     },
     {
-      "title": "剣道称号形講習会、剣道中四国稽古会",
-      "date_from": "2026-06-20",
-      "date_to": "2026-06-20",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 副道場",
-      "image_url": null,
-      "price": null,
-      "contact": "（一社）愛媛県剣道連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "四国高等学校柔道選手権大会",
-      "date_from": "2026-06-20",
-      "date_to": "2026-06-20",
+      "title": "第25回全四国ウエイト制空手道選手権大会",
+      "date_from": "2026-09-23",
+      "date_to": "2026-09-23",
       "open_time": null,
       "start_time": null,
       "end_time": null,
       "description": "会場: 主道場",
       "image_url": null,
       "price": null,
-      "contact": "（一財）愛媛県柔道協会",
+      "contact": "新極真会三好道場",
       "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
       "source_type": null,
       "venue_name": null,
@@ -1149,22 +1196,20 @@
         "genres": [
           "sports"
         ],
-        "flags": [
-          "weekend"
-        ]
+        "flags": []
       }
     },
     {
-      "title": "四国高等学校柔道選手権大会",
-      "date_from": "2026-06-21",
-      "date_to": "2026-06-21",
+      "title": "りそなグループＢ.ＬＥＡＧＵＥ2026-27 Ｂ２リーグ戦 第１節",
+      "date_from": "2026-09-26",
+      "date_to": "2026-09-26",
       "open_time": null,
       "start_time": null,
       "end_time": null,
       "description": "会場: 主道場",
       "image_url": null,
       "price": null,
-      "contact": "（一財）愛媛県柔道協会",
+      "contact": "（株）エヒメスポーツエンターテイメイト",
       "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
       "source_type": null,
       "venue_name": null,
@@ -1181,194 +1226,16 @@
       }
     },
     {
-      "title": "親子武道体験教室（居合道）",
-      "date_from": "2026-06-21",
-      "date_to": "2026-06-21",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 副道場",
-      "image_url": null,
-      "price": null,
-      "contact": "（公財）愛媛県スポーツ振興事業団",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "workshop",
-        "genres": [
-          "kids"
-        ],
-        "flags": [
-          "weekend",
-          "family"
-        ]
-      }
-    },
-    {
-      "title": "空手協会 強化練習",
-      "date_from": "2026-06-21",
-      "date_to": "2026-06-21",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 副道場",
-      "image_url": null,
-      "price": null,
-      "contact": "松山市空手道協会",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "フジカップ・第35回夏の全国小学生ドッジボール選手権 愛媛県予選",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-27",
+      "title": "りそなグループＢ.ＬＥＡＧＵＥ2026-27 Ｂ２リーグ戦 第１節",
+      "date_from": "2026-09-27",
+      "date_to": "2026-09-27",
       "open_time": null,
       "start_time": null,
       "end_time": null,
       "description": "会場: 主道場",
       "image_url": null,
       "price": null,
-      "contact": "愛媛県ドッジボール協会",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "愛媛合気会・愛媛大学春季合同審査会",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-27",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 柔道場",
-      "image_url": null,
-      "price": null,
-      "contact": "愛媛県合気道連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "女子柔道交流会",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-27",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 柔道場",
-      "image_url": null,
-      "price": null,
-      "contact": "（一財）愛媛県柔道協会",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第３回ジュニア強化練成会",
-      "date_from": "2026-06-27",
-      "date_to": "2026-06-27",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 副道場",
-      "image_url": null,
-      "price": null,
-      "contact": "（一社）愛媛県剣道連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "ナカフード杯・第58回愛媛県少年剣道大会",
-      "date_from": "2026-06-28",
-      "date_to": "2026-06-28",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 主道場",
-      "image_url": null,
-      "price": null,
-      "contact": "（一社）愛媛県剣道連盟",
-      "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "food"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "中予地区少年柔道練習会",
-      "date_from": "2026-06-28",
-      "date_to": "2026-06-28",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "会場: 柔道場",
-      "image_url": null,
-      "price": null,
-      "contact": "愛媛県中予柔道連盟",
+      "contact": "（株）エヒメスポーツエンターテイメイト",
       "source_url": "https://ehime-spa.jp/budoukan/martial-event/",
       "source_type": null,
       "venue_name": null,

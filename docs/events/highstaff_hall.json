@@ -1,11 +1,11 @@
 {
   "venue_id": "highstaff_hall",
-  "last_success_at": "2026-06-28",
+  "last_success_at": "2026-09-27",
   "events": [
     {
-      "title": "西本 裕矢 ピアノ・リサイタル",
-      "date_from": "2026-08-16",
-      "date_to": "2026-08-16",
+      "title": "第44回観音寺映画鑑賞会「てっぺんの向こうにあなたがいる」",
+      "date_from": "2026-10-04",
+      "date_to": "2026-10-04",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -13,7 +13,57 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://www.kanon-kaikan.jp/event/2026/953.html",
+      "source_url": "https://www.kanon-kaikan.jp/event/2026/970.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "screening",
+        "genres": [
+          "theater"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "古澤巖 ヴァイオリンの午後",
+      "date_from": "2026-11-01",
+      "date_to": "2026-11-01",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kanon-kaikan.jp/event/2026/971.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "久末 航 ピアノ・リサイタル",
+      "date_from": "2026-11-22",
+      "date_to": "2026-11-22",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kanon-kaikan.jp/event/2026/968.html",
       "source_type": null,
       "venue_name": null,
       "status": null,
@@ -29,9 +79,9 @@
       }
     },
     {
-      "title": "辻 彩奈＆阪田 知樹 デュオ・リサイタル",
-      "date_from": "2026-09-21",
-      "date_to": "2026-09-21",
+      "title": "久末 航 ピアノ・リサイタル【18歳以下無料招待】",
+      "date_from": "2026-11-22",
+      "date_to": "2026-11-22",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -39,7 +89,7 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://www.kanon-kaikan.jp/event/2026/954.html",
+      "source_url": "https://www.kanon-kaikan.jp/event/2026/969.html",
       "source_type": null,
       "venue_name": null,
       "status": null,
@@ -49,13 +99,15 @@
         "genres": [
           "music"
         ],
-        "flags": []
+        "flags": [
+          "weekend"
+        ]
       }
     },
     {
-      "title": "人形劇「パンどろぼう」",
-      "date_from": "2026-09-23",
-      "date_to": "2026-09-23",
+      "title": "横山だいすけ My Songs Concert",
+      "date_from": "2026-12-13",
+      "date_to": "2026-12-13",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -63,15 +115,46 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://www.kanon-kaikan.jp/event/2026/927.html",
+      "source_url": "https://www.kanon-kaikan.jp/event/2026/976.html",
       "source_type": null,
       "venue_name": null,
       "status": null,
       "body": null,
       "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": []
+        "type": "performance",
+        "genres": [
+          "music",
+          "nature"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "音楽のひろば～ピアノ・リレーコンサート～",
+      "date_from": "2027-01-24",
+      "date_to": "2027-01-24",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kanon-kaikan.jp/event/2027/985.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
       }
     }
   ]

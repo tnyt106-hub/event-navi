@@ -1,21 +1,21 @@
 {
   "venue_id": "kochi-skbh",
-  "last_success_at": "2026-06-28",
+  "last_success_at": "2026-09-27",
   "events": [
     {
-      "title": "高知県文化施設協議会 「文化施設のアクセシビリティーを学ぶ ～だれでも参加できる環境づくり～」",
-      "date_from": "2026-07-07",
-      "date_to": "2026-07-07",
-      "open_time": "10:30",
-      "start_time": "11:00",
-      "end_time": "17:00",
+      "title": "第41回国民文化祭/第26回全国障害者芸術・文化祭 よさこい高知文化祭2026 梶原徹也のリズム遊びワークショップ 手作り打楽器（ガムテープ太鼓）をつくろう！",
+      "date_from": "2026-09-27",
+      "date_to": "2026-09-27",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "関係者",
+      "price": "参加料：500円（材料費込・当日精算）",
       "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2881",
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2875",
       "source_type": "web",
-      "venue_name": "高知県立県民文化ホール オレンジホール",
+      "venue_name": "高知県立県民文化ホール",
       "status": null,
       "body": null,
       "tags": {
@@ -23,191 +23,8 @@
         "genres": [
           "culture"
         ],
-        "flags": []
-      }
-    },
-    {
-      "title": "歌彦・萬都の高知落語会2026 -笑中お見舞い申し上げます-",
-      "date_from": "2026-07-18",
-      "date_to": "2026-07-18",
-      "open_time": "13:30",
-      "start_time": "14:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "全席指定 前売 3,800円 ※未就学児入場不可 ※当日は500円UP ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください",
-      "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2805",
-      "source_type": "web",
-      "venue_name": "高知県立県民文化ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
         "flags": [
           "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "県文シネマ日和Vol.85 聴く隣人のいるところ",
-      "date_from": "2026-07-22",
-      "date_to": "2026-07-22",
-      "open_time": null,
-      "start_time": "11:00",
-      "end_time": "12:51",
-      "description": null,
-      "image_url": null,
-      "price": "全席自由 一般 1,500円 ※2歳以下膝上無料 ※チケット1枚につき、お一人様1回限り有効 ※当日は300円UP ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください",
-      "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2849",
-      "source_type": "web",
-      "venue_name": "高知県立県民文化ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "screening",
-        "genres": [],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "高知県立県民文化ホール開館50周年 ウルトラヒーローズ THE LIVE～紡ぎ続ける物語～ in 高知",
-      "date_from": "2026-07-25",
-      "date_to": "2026-07-25",
-      "open_time": "10:00",
-      "start_time": "10:30",
-      "end_time": "12:00",
-      "description": null,
-      "image_url": null,
-      "price": "全席指定 前売 4,000円 ※当日は500円UP ※ 下記「チケット購入時の注意事項」をご確認ください。",
-      "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2784",
-      "source_type": "web",
-      "venue_name": "高知県立県民文化ホール オレンジホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "culture"
-        ],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "県文シネマ日和Vol.84 高知こどもの映画館2026 機動戦士ガンダム 逆襲のシャア",
-      "date_from": "2026-08-08",
-      "date_to": "2026-08-08",
-      "open_time": null,
-      "start_time": "10:30",
-      "end_time": "12:30",
-      "description": null,
-      "image_url": null,
-      "price": "全席自由 一般（高校生以上） 1,000円 こども（中学生以下） 500円 ※当日は各200円UP ※2歳以下膝上無料 ※チケット1枚につき、お一人様１回限り有効 ※各部入替制 ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください ★トークイベント「物語から現実の宇宙（そら）へ」は、上映会チケットをお持ちの方ならどなたでも参加できます",
-      "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2843",
-      "source_type": "web",
-      "venue_name": "高知県立県民文化ホール オレンジホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "screening",
-        "genres": [
-          "theater",
-          "kids"
-        ],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "山里亮太の140 高知公演 ～不思議だと思いませんか？～",
-      "date_from": "2026-08-22",
-      "date_to": "2026-08-22",
-      "open_time": "16:15",
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "全席指定 4,000円 ※未就学児入場不可 ※当日は500円UP ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください",
-      "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2841",
-      "source_type": "web",
-      "venue_name": "高知県立県民文化ホール オレンジホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "nature"
-        ],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "市川團十郎・ぼたん・新之助 成田屋親子 「伝承への道」",
-      "date_from": "2026-08-27",
-      "date_to": "2026-08-27",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "全席指定 A席 9,500円 ※未就学児入場不可 ＜当館取り扱い分は完売しました＞",
-      "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2870",
-      "source_type": "web",
-      "venue_name": "高知県立県民文化ホール オレンジホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [
-          "kids"
-        ],
-        "flags": [
-          "paid",
-          "family"
-        ]
-      }
-    },
-    {
-      "title": "珠玉の名曲コンサート ～高知コンサート・グループの仲間と共に～ in 香南市",
-      "date_from": "2026-09-13",
-      "date_to": "2026-09-13",
-      "open_time": "13:30",
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "入場無料 ※予約不要、自由席",
-      "contact": null,
-      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2873",
-      "source_type": "web",
-      "venue_name": "高知県立県民文化ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "free",
           "weekend"
         ]
       }
@@ -217,8 +34,8 @@
       "date_from": "2026-10-02",
       "date_to": "2026-10-02",
       "open_time": "18:30",
-      "start_time": null,
-      "end_time": null,
+      "start_time": "19:00",
+      "end_time": "21:00",
       "description": null,
       "image_url": null,
       "price": "全席自由 一般 4,000円 学生 500円 ※未就学児入場不可 ※当日は、一般＝4,500円、学生＝800円 ※高知公演では入場順を示す整理番号はございません ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください",
@@ -232,6 +49,113 @@
         "type": "performance",
         "genres": [],
         "flags": [
+          "paid",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "NHKチャリティーステージ 「いないいないばあっ！ワンワンわんだーらんど」",
+      "date_from": "2026-10-11",
+      "date_to": "2026-10-11",
+      "open_time": "10:00",
+      "start_time": "11:00",
+      "end_time": "12:00",
+      "description": null,
+      "image_url": null,
+      "price": "全席指定 A席 4,200円 B席 3,500円",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2975",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール オレンジホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "県文シネマ日和Vol.87 ゲキ×シネ「髑髏城の七人」Season花",
+      "date_from": "2026-10-12",
+      "date_to": "2026-10-12",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "全席自由 2,300円 ※時間指定制 ※未就学児入場不可 ※チケット１枚につき、お一人様１回限り有効",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2867",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "screening",
+        "genres": [
+          "nature"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "舞台映像上映「Ｒｅライブシアター」 劇団アンパサンド『歩かなくても棒に当たる』",
+      "date_from": "2026-10-18",
+      "date_to": "2026-10-18",
+      "open_time": null,
+      "start_time": "13:00",
+      "end_time": "14:23",
+      "description": null,
+      "image_url": null,
+      "price": "全席自由 1,000円 ※時間指定制 ※未就学児入場不可",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2876",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music",
+          "theater"
+        ],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "下八川賞 50周年記念コンサート",
+      "date_from": "2026-11-02",
+      "date_to": "2026-11-02",
+      "open_time": "18:00",
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "入場料 一般 2,000円 ※高校生以下無料",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2921",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "free",
           "paid"
         ]
       }
@@ -261,7 +185,85 @@
       }
     },
     {
-      "title": "「歌彦・萬都のやってみよう！落語発表会」 ＼参加者募集／",
+      "title": "山下俊輔デビュー20周年記念コンサート第２弾 スペシャルゲスト May.J",
+      "date_from": "2026-11-11",
+      "date_to": "2026-11-11",
+      "open_time": "18:00",
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "全席指定 一般 6,000円 高校生以下 3,000円",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2944",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール オレンジホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music",
+          "nature"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "バレエ「赤毛のアン」全3幕 よさこい高知文化祭2026 応援事業",
+      "date_from": "2026-11-15",
+      "date_to": "2026-11-15",
+      "open_time": "13:45",
+      "start_time": "14:30",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": "入場料 １階席（全席指定） 7,700円 ２階席（全席自由） 5,500円 ※「チケット購入時の注意事項」をご確認ください",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2913",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール オレンジホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [
+          "culture"
+        ],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "高知追手前高校創立148周年記念芸術鑑賞会 DUO RECITAL 木嶋 真優・酒井 茜",
+      "date_from": "2026-11-20",
+      "date_to": "2026-11-20",
+      "open_time": "12:30",
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "入場料 一般 3,000円 ※未就学児入場不可 ※高知追手前高校生徒が1階席前方で鑑賞します。 (全席1500席中700席程度) 校友・一般のみなさまはそれ以外の席でご鑑賞いただきます。",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2963",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール オレンジホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "「歌彦・萬都のやってみよう！落語発表会」",
       "date_from": "2026-11-23",
       "date_to": "2026-11-23",
       "open_time": "12:30",
@@ -269,7 +271,7 @@
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "全席自由 1,500円 ※未就学児入場不可 ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください 上記は11月23日（月・祝）開催の発表会を観覧される方向けのチケット情報です。",
+      "price": "全席自由 1,500円 ※未就学児入場不可 ※車椅子でご来場希望のお客様は新来島高知重工ホールへチケット購入前にお問い合わせください",
       "contact": null,
       "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2842",
       "source_type": "web",
@@ -281,6 +283,109 @@
         "genres": [],
         "flags": [
           "paid"
+        ]
+      }
+    },
+    {
+      "title": "県文シネマ日和Vol.89 お終活３ 幸春！人生メモリーズ",
+      "date_from": "2026-12-07",
+      "date_to": "2026-12-07",
+      "open_time": null,
+      "start_time": "14:00",
+      "end_time": "15:55",
+      "description": null,
+      "image_url": null,
+      "price": "全席自由 1,500円 ※当日300円UP ※2歳以下膝上無料 ※チケット1枚につき、お一人様1回限り有効",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2960",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "screening",
+        "genres": [],
+        "flags": [
+          "free",
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "さんさんテレビ開局30周年・高知県立県民文化ホール開館50周年記念 エースワン50周年 presents ミュージカル 「ALICE ～不思議の国のアリスより～ 」 高知公演",
+      "date_from": "2026-12-10",
+      "date_to": "2026-12-10",
+      "open_time": "18:00",
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "全席指定 S席（1階） 9,500円 A席（2階1～6列） 7,500円 B席（2階7～12列） 6,000円 注釈付きS席（1階） 9,000円 ※当日各500円UP ＜当館取り扱い分は完売しました＞ ※「チケット購入時の注意事項」をご確認ください -->",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2906",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール オレンジホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "culture",
+          "theater"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "小林愛実 ピアノリサイタル",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-11",
+      "open_time": "18:00",
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "全席指定 4,400円 ※未就学児入場不可",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2943",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール オレンジホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "県文シネマ日和Vol.88 ゲキ×シネ「髑髏城の七人」Season鳥",
+      "date_from": "2027-01-30",
+      "date_to": "2027-01-30",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "全席自由 2,300円 ※時間指定制 ※未就学児入場不可 ※チケット１枚につき、お一人様１回限り有効",
+      "contact": null,
+      "source_url": "https://www.kkb-hall.jp/event/event_detail.cgi?event_id=2868",
+      "source_type": "web",
+      "venue_name": "高知県立県民文化ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "screening",
+        "genres": [],
+        "flags": [
+          "paid",
+          "weekend"
         ]
       }
     }
