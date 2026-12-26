@@ -1,164 +1,18 @@
 {
   "venue_id": "sunport_hall_takamatsu",
-  "last_success_at": "2026-09-27",
+  "last_success_at": "2026-12-26",
   "events": [
     {
-      "title": "真天地開闢集団-ジグザグ 47都道府県 ゆっくり行脚禊 〜第二弾〜",
-      "date_from": "2026-09-04",
-      "date_to": "2026-09-04",
-      "open_time": "17:30",
-      "start_time": "18:30",
-      "end_time": "20:00",
-      "description": null,
-      "image_url": null,
-      "price": "全席指定 7,500円お問合せデューク高松 087-822-2520",
-      "contact": "デューク高松 087-822-2520",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "第40回日本母乳哺育学会学術集会",
-      "date_from": "2026-09-05",
-      "date_to": "2026-09-05",
+      "title": "ふるさとかがわの農村景観写真展",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-01",
       "open_time": null,
-      "start_time": null,
-      "end_time": null,
+      "start_time": "13:00",
+      "end_time": "18:00",
       "description": null,
       "image_url": null,
-      "price": "関係者のみお問合せ第40回日本母乳哺育学会学術集会 087-891-2243",
-      "contact": "第40回日本母乳哺育学会学術集会 087-891-2243",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "(公社)高松青年会議所70周年記念式典",
-      "date_from": "2026-09-06",
-      "date_to": "2026-09-06",
-      "open_time": "13:30",
-      "start_time": "14:30",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "関係者のみお問合せ公益社団法人高松青年会議所 087-811-4677",
-      "contact": "公益社団法人高松青年会議所 087-811-4677",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "かがわスタートアップフェスタ2026",
-      "date_from": "2026-09-06",
-      "date_to": "2026-09-06",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ香川県産業政策課 087-832-3353",
-      "contact": "香川県産業政策課 087-832-3353",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "市民ギャラリー・コミュニケーションプラザ",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第40回日本母乳哺育学会学術集会",
-      "date_from": "2026-09-06",
-      "date_to": "2026-09-06",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "関係者のみ",
-      "contact": "第40回日本母乳哺育学会学術集会 087-891-2243",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "サンポートホール高松主催事業ニッセイ名作シリーズ2026 音楽劇『ロドリゴ・ラウバインと従者クニルプス』小学校招待公演",
-      "date_from": "2026-09-09",
-      "date_to": "2026-09-09",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "関係者のみお問合せ公益財団法人高松市文化芸術財団 087-825-5010",
-      "contact": "公益財団法人高松市文化芸術財団 087-825-5010",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "高松ニッパーズ 第20回展示会 “『20』と20回開催までの振り返り”",
-      "date_from": "2026-09-12",
-      "date_to": "2026-09-12",
-      "open_time": null,
-      "start_time": "10:30",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ高松ニッパーズ 090-1611-4377",
-      "contact": "高松ニッパーズ 090-1611-4377",
+      "price": "無料",
+      "contact": "香川県農政水産部農村整備課 087-832-3879",
       "source_url": "https://www.sunport-hall.jp/hall/",
       "source_type": null,
       "venue_name": "市民ギャラリー",
@@ -169,21 +23,468 @@
         "genres": [],
         "flags": [
           "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "「大規模災害への備え」～広域官民連携による国土強靱化～",
+      "date_from": "2026-12-02",
+      "date_to": "2026-12-02",
+      "open_time": "13:00",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料(要事前申込)お問合せ一般社団法人 四国クリエイト協会 087-822-1676",
+      "contact": "一般社団法人 四国クリエイト協会 087-822-1676",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "ふるさとかがわの農村景観写真展",
+      "date_from": "2026-12-02",
+      "date_to": "2026-12-02",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ香川県農政水産部農村整備課 087-832-3879",
+      "contact": "香川県農政水産部農村整備課 087-832-3879",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "exhibition",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "ふるさとかがわの農村景観写真展",
+      "date_from": "2026-12-03",
+      "date_to": "2026-12-03",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ香川県農政水産部農村整備課 087-832-3879",
+      "contact": "香川県農政水産部農村整備課 087-832-3879",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "exhibition",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "令和8年度 経営者講演会",
+      "date_from": "2026-12-03",
+      "date_to": "2026-12-03",
+      "open_time": "13:00",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "description": null,
+      "image_url": null,
+      "price": "無料(要整理券)お問合せ高松信用金庫 087-836-3021",
+      "contact": "高松信用金庫 087-836-3021",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "大ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "lecture",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "2026年度 香川大学危機管理シンポジウム",
+      "date_from": "2026-12-04",
+      "date_to": "2026-12-04",
+      "open_time": "12:30",
+      "start_time": "13:00",
+      "end_time": "16:45",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ国立大学法人香川大学四国危機管理教育・研究・地域連携推進機構 087-864-2544(担当:谷)",
+      "contact": "国立大学法人香川大学四国危機管理教育・研究・地域連携推進機構 087-864-2544(担当:谷)",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "lecture",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "ふるさとかがわの農村景観写真展",
+      "date_from": "2026-12-04",
+      "date_to": "2026-12-04",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ香川県農政水産部農村整備課 087-832-3879",
+      "contact": "香川県農政水産部農村整備課 087-832-3879",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "exhibition",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "お遊戯会",
+      "date_from": "2026-12-05",
+      "date_to": "2026-12-05",
+      "open_time": "8:30",
+      "start_time": "9:10",
+      "end_time": "12:00",
+      "description": null,
+      "image_url": null,
+      "price": "関係者のみお問合せ太田百華幼稚園 087-867-7445",
+      "contact": "太田百華幼稚園 087-867-7445",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "大ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
           "weekend"
         ]
       }
     },
     {
-      "title": "ピアノでつなぐ音のＷＡ～パク・ヘリム＆未来のピアニストたちによるコンサート",
-      "date_from": "2026-09-13",
-      "date_to": "2026-09-13",
+      "title": "ふるさとかがわの農村景観写真展",
+      "date_from": "2026-12-05",
+      "date_to": "2026-12-05",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ香川県農政水産部農村整備課 087-832-3879",
+      "contact": "香川県農政水産部農村整備課 087-832-3879",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "exhibition",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "軍鶏将弘 ONE MAN LIVE 「THE MOON」",
+      "date_from": "2026-12-05",
+      "date_to": "2026-12-05",
+      "open_time": "17:30",
+      "start_time": "18:30",
+      "end_time": "20:30",
+      "description": null,
+      "image_url": null,
+      "price": "前売 4,000円",
+      "contact": "軍鶏将弘 ONE MAN LIVE「THE MOON」実行委員会 090-9455-9446",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [],
+        "flags": [
+          "paid",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "第129回日本循環器学会四国地方会",
+      "date_from": "2026-12-05",
+      "date_to": "2026-12-05",
+      "open_time": "8:00",
+      "start_time": "8:50",
+      "end_time": "17:20",
+      "description": null,
+      "image_url": null,
+      "price": "関係者のみお問合せ運営事務局キョードープラス 086-250-7681",
+      "contact": "運営事務局キョードープラス 086-250-7681",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "lecture",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "サンポートのお手入れ部屋＋実休スマイリーマルシェ",
+      "date_from": "2026-12-06",
+      "date_to": "2026-12-06",
+      "open_time": "10:00",
+      "start_time": "10:00",
+      "end_time": "20:00",
+      "description": null,
+      "image_url": null,
+      "price": "当日のみ 1,000円お問合せニッカリ青江友の会 090-2781-4140",
+      "contact": "ニッカリ青江友の会 090-2781-4140",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [
+          "food"
+        ],
+        "flags": [
+          "paid",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "ふるさとかがわの農村景観写真展",
+      "date_from": "2026-12-06",
+      "date_to": "2026-12-06",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ香川県農政水産部農村整備課 087-832-3879",
+      "contact": "香川県農政水産部農村整備課 087-832-3879",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "exhibition",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "第40回ピアノコンサート",
+      "date_from": "2026-12-06",
+      "date_to": "2026-12-06",
       "open_time": "12:30",
-      "start_time": "13:00",
+      "start_time": "12:45",
       "end_time": "16:30",
       "description": null,
       "image_url": null,
-      "price": "前売・当日とも 一般1,200円 学生600円お問合せTIPC推進事業実行委員会 087-812-5583",
-      "contact": "TIPC推進事業実行委員会 087-812-5583",
+      "price": "無料お問合せ花崎 桂子 070-5514-3857",
+      "contact": "花崎 桂子 070-5514-3857",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "ふるさとかがわの農村景観写真展",
+      "date_from": "2026-12-07",
+      "date_to": "2026-12-07",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "15:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ香川県農政水産部農村整備課 087-832-3879",
+      "contact": "香川県農政水産部農村整備課 087-832-3879",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "exhibition",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "第25回 日本放射線安全管理学会学術大会",
+      "date_from": "2026-12-09",
+      "date_to": "2026-12-09",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "関係者のみ(要事前申込)お問合せ一般社団法人日本放射線安全管理学会 088-633-9862",
+      "contact": "一般社団法人日本放射線安全管理学会 088-633-9862",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "第25回 日本放射線安全管理学会学術大会",
+      "date_from": "2026-12-10",
+      "date_to": "2026-12-10",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "関係者のみ(要事前申込)お問合せ一般社団法人日本放射線安全管理学会 088-633-9862",
+      "contact": "一般社団法人日本放射線安全管理学会 088-633-9862",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "第25回 日本放射線安全管理学会学術大会",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-11",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "関係者のみ(要事前申込)お問合せ一般社団法人日本放射線安全管理学会 088-633-9862",
+      "contact": "一般社団法人日本放射線安全管理学会 088-633-9862",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "ピティナ・ピアノステップ 高松冬季地区",
+      "date_from": "2026-12-12",
+      "date_to": "2026-12-12",
+      "open_time": "10:00",
+      "start_time": "10:30",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "関係者のみお問合せピティナ さぬき高松ステーション 090-2786-5126",
+      "contact": "ピティナ さぬき高松ステーション 090-2786-5126",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "河口教昌×藤井睦子デュオリサイタル～歌とピアノで紡ぐ物語～",
+      "date_from": "2026-12-12",
+      "date_to": "2026-12-12",
+      "open_time": "14:30",
+      "start_time": "15:00",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": "前売 一般 2,500円",
+      "contact": "SETOUCHI SOLISTEN 090-5710-2951",
       "source_url": "https://www.sunport-hall.jp/hall/",
       "source_type": null,
       "venue_name": "第1小ホール",
@@ -201,41 +502,16 @@
       }
     },
     {
-      "title": "高松ニッパーズ 第20回展示会 “『20』と20回開催までの振り返り”",
-      "date_from": "2026-09-13",
-      "date_to": "2026-09-13",
-      "open_time": null,
-      "start_time": "9:30",
-      "end_time": "16:00",
+      "title": "第73回クリスマスこども大会",
+      "date_from": "2026-12-12",
+      "date_to": "2026-12-12",
+      "open_time": "13:15",
+      "start_time": "14:00",
+      "end_time": "15:30",
       "description": null,
       "image_url": null,
-      "price": "無料お問合せ高松ニッパーズ 090-1611-4377",
-      "contact": "高松ニッパーズ 090-1611-4377",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "市民ギャラリー",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "西日本ボディビル・フィットネス選手権大会",
-      "date_from": "2026-09-13",
-      "date_to": "2026-09-13",
-      "open_time": "10:00",
-      "start_time": "10:30",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": "前売 5,500円",
-      "contact": "香川県ボディビル・フィットネス連盟 090-8699-0834",
+      "price": "無料(要事前申込)お問合せ四国新聞社広告局企画開発部 087-833-1180",
+      "contact": "四国新聞社広告局企画開発部 087-833-1180",
       "source_url": "https://www.sunport-hall.jp/hall/",
       "source_type": null,
       "venue_name": "大ホール",
@@ -244,79 +520,29 @@
       "tags": {
         "type": "sports",
         "genres": [
-          "sports"
+          "sports",
+          "kids"
         ],
         "flags": [
-          "paid",
+          "free",
           "weekend"
         ]
       }
     },
     {
-      "title": "大学・短期大学・専門学校 進学相談会",
-      "date_from": "2026-09-17",
-      "date_to": "2026-09-17",
+      "title": "KURE 5-56 Presents Rockon Social Club Tour 2026 Warriors",
+      "date_from": "2026-12-13",
+      "date_to": "2026-12-13",
       "open_time": "15:00",
       "start_time": "16:00",
       "end_time": "18:00",
       "description": null,
       "image_url": null,
-      "price": "無料お問合せ株式会社ジンジブキャリア 06-6147-8061",
-      "contact": "株式会社ジンジブキャリア 06-6147-8061",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "第2小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "せとうち国際音楽祭2026～ゼロセッション～",
-      "date_from": "2026-09-19",
-      "date_to": "2026-09-19",
-      "open_time": "12:00",
-      "start_time": "13:00",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "全席指定",
-      "contact": "せとうち国際音楽祭実行委員会 070-9452-4577（代表）info@simf.jp",
+      "price": "デューク高松 087-822-2520お問合せ全席指定 13,500円",
+      "contact": "全席指定 13,500円",
       "source_url": "https://www.sunport-hall.jp/hall/",
       "source_type": null,
       "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "推し旅アジト ライブ前に立ち寄る、オタクの秘密基地",
-      "date_from": "2026-09-19",
-      "date_to": "2026-09-19",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "21:30",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ推し旅アジト https://www.instagram.com/oshitabi.ajito?utm_source=qr",
-      "contact": "推し旅アジト https://www.instagram.com/oshitabi.ajito?utm_source=qr",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "コミュニケーションプラザ",
       "status": null,
       "body": null,
       "tags": {
@@ -324,188 +550,6 @@
         "genres": [
           "music"
         ],
-        "flags": [
-          "free",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "(2026)第42回香川ジュニア音楽コンクール ピアノ部門(高校Bの部)",
-      "date_from": "2026-09-20",
-      "date_to": "2026-09-20",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ香川音楽連盟 070-2437-1371 詳細は9月上旬ホームページで発表https://kagawa-music.com/",
-      "contact": "香川音楽連盟 070-2437-1371 詳細は9月上旬ホームページで発表https://kagawa-music.com/",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "第1小ホール 時間未定",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "せとうち国際音楽祭2026～ゼロセッション～",
-      "date_from": "2026-09-20",
-      "date_to": "2026-09-20",
-      "open_time": "13:00",
-      "start_time": "14:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "全席自由",
-      "contact": "せとうち国際音楽祭実行委員会 070-9452-4577（代表）info@simf.jp",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "推し旅アジト ライブ前に立ち寄る、オタクの秘密基地",
-      "date_from": "2026-09-20",
-      "date_to": "2026-09-20",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "21:30",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ推し旅アジト https://www.instagram.com/oshitabi.ajito?utm_source=qr",
-      "contact": "推し旅アジト https://www.instagram.com/oshitabi.ajito?utm_source=qr",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "コミュニケーションプラザ",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "free",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "(2026)第42回香川ジュニア音楽コンクール 声楽部門(中学校の部・高校の部)",
-      "date_from": "2026-09-21",
-      "date_to": "2026-09-21",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ香川音楽連盟 070-2437-1371 詳細は9月上旬ホームページで発表https://kagawa-music.com/",
-      "contact": "香川音楽連盟 070-2437-1371 詳細は9月上旬ホームページで発表https://kagawa-music.com/",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "第1小ホール 時間未定",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "せとうち国際音楽祭2026～ゼロセッション～",
-      "date_from": "2026-09-21",
-      "date_to": "2026-09-21",
-      "open_time": "12:00",
-      "start_time": "13:00",
-      "end_time": "14:30",
-      "description": null,
-      "image_url": null,
-      "price": "完全招待制お問合せせとうち国際音楽祭実行委員会 070-9452-4577（代表）info@simf.jp",
-      "contact": "せとうち国際音楽祭実行委員会 070-9452-4577（代表）info@simf.jp",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [
-          "music"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "推し旅アジト ライブ前に立ち寄る、オタクの秘密基地",
-      "date_from": "2026-09-21",
-      "date_to": "2026-09-21",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ推し旅アジト https://www.instagram.com/oshitabi.ajito?utm_source=qr",
-      "contact": "推し旅アジト https://www.instagram.com/oshitabi.ajito?utm_source=qr",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "コミュニケーションプラザ",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "free",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "くらやみなんて怖くない!～みらいの電気と防災大冒険～",
-      "date_from": "2026-09-22",
-      "date_to": "2026-09-22",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "当日 ①1,000円 ②500円お問合せなぎさのお星サマ制作委員会 090-4508-3288",
-      "contact": "なぎさのお星サマ制作委員会 090-4508-3288",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "市民ギャラリー",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
         "flags": [
           "paid",
           "night"
@@ -513,69 +557,46 @@
       }
     },
     {
-      "title": "角野 未来 ピアノリサイタル",
-      "date_from": "2026-09-22",
-      "date_to": "2026-09-22",
+      "title": "杉山清貴アコースティックソロツアー2026",
+      "date_from": "2026-12-13",
+      "date_to": "2026-12-13",
       "open_time": "13:30",
       "start_time": "14:00",
       "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "前売・当日とも",
-      "contact": "穴吹エンタープライズ エンタテインメント事業部 087-802-5119",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "香川ホルンアンサンブル演奏会2026",
-      "date_from": "2026-09-22",
-      "date_to": "2026-09-22",
-      "open_time": "13:30",
-      "start_time": "14:00",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ香川ホルンアンサンブル 070-5511-4121",
-      "contact": "香川ホルンアンサンブル 070-5511-4121",
-      "source_url": "https://www.sunport-hall.jp/hall/",
-      "source_type": null,
-      "venue_name": "第2小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "milet Hall Tour 2026",
-      "date_from": "2026-09-23",
-      "date_to": "2026-09-23",
-      "open_time": "16:00",
-      "start_time": "17:00",
-      "end_time": "19:00",
       "description": null,
       "image_url": null,
       "price": "全席指定 8,800円お問合せデューク高松 087-822-2520",
       "contact": "デューク高松 087-822-2520",
       "source_url": "https://www.sunport-hall.jp/hall/",
       "source_type": null,
-      "venue_name": "大ホール",
+      "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "nature"
+        ],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第41回香川クラリネットグループ演奏会",
+      "date_from": "2026-12-13",
+      "date_to": "2026-12-13",
+      "open_time": "14:00",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": "前売・当日とも 500円お問合せ香川クラリネットグループ 090-9452-7406 (村上)",
+      "contact": "香川クラリネットグループ 090-9452-7406 (村上)",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第1小ホール",
       "status": null,
       "body": null,
       "tags": {
@@ -585,21 +606,258 @@
         ],
         "flags": [
           "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第35回ヴァリエコンサート",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-18",
+      "open_time": "18:30",
+      "start_time": "19:00",
+      "end_time": "20:40",
+      "description": null,
+      "image_url": null,
+      "price": "前売・当日とも",
+      "contact": "石川 090-2891-9978",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
           "night"
         ]
       }
     },
     {
-      "title": "くらやみなんて怖くない!～みらいの電気と防災大冒険～",
-      "date_from": "2026-09-23",
-      "date_to": "2026-09-23",
-      "open_time": null,
-      "start_time": "10:00",
+      "title": "日本音響学会 関西支部 第29回若手研究者交流研究発表会(若手の会)",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-18",
+      "open_time": "11:30",
+      "start_time": "12:00",
       "end_time": "18:00",
       "description": null,
       "image_url": null,
-      "price": "当日 ①1,000円 ②500円お問合せなぎさのお星サマ制作委員会 090-4508-3288",
-      "contact": "なぎさのお星サマ制作委員会 090-4508-3288",
+      "price": "無料お問合せ一般社団法人日本音響学会関西支部 080-6392-7967",
+      "contact": "一般社団法人日本音響学会関西支部 080-6392-7967",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "lecture",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "クリスマスを彩る:魅惑のプレゼント/アート",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せさとみアートスクール 080-3168-0714",
+      "contact": "さとみアートスクール 080-3168-0714",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "art"
+        ],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "マエストロによるレクチャーコンサート",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "open_time": "13:30",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "前売・当日とも",
+      "contact": "日本G.プッチーニ協会四国支部 事務局 080-5840-1267",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "香川大学合唱団第70回記念演奏会",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "open_time": "13:30",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": "前売・当日とも 500円お問合せ香川大学合唱団 kagawa.u.chorus@gmail.com",
+      "contact": "香川大学合唱団 kagawa.u.chorus@gmail.com",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "JA共済連香川presents かがわ子育て応援フェス",
+      "date_from": "2026-12-20",
+      "date_to": "2026-12-20",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "無料(要事前申込)お問合せかがわキッズフェス事務局 080-3273-5260",
+      "contact": "かがわキッズフェス事務局 080-3273-5260",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "大ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "クリスマスを彩る:魅惑のプレゼント/アート",
+      "date_from": "2026-12-20",
+      "date_to": "2026-12-20",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せさとみアートスクール 080-3168-0714",
+      "contact": "さとみアートスクール 080-3168-0714",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "art"
+        ],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "第60回定期演奏会",
+      "date_from": "2026-12-20",
+      "date_to": "2026-12-20",
+      "open_time": "13:30",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ香川大学 邦楽部 竹友会 070-8575-1678",
+      "contact": "香川大学 邦楽部 竹友会 070-8575-1678",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "かがわのまちづくりシンポジウム プレイベント 高松中央高等学校吹奏楽部によるクリスマスコンサート",
+      "date_from": "2026-12-25",
+      "date_to": "2026-12-25",
+      "open_time": null,
+      "start_time": "13:40",
+      "end_time": "14:20",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ公益社団法人香川県公共嘱託登記土地家屋調査士協会 087-823-8882",
+      "contact": "公益社団法人香川県公共嘱託登記土地家屋調査士協会 087-823-8882",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "大ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music",
+          "local"
+        ],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "振袖LUXE",
+      "date_from": "2026-12-25",
+      "date_to": "2026-12-25",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "19:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料(要事前申込)お問合せ株式会社 桂 087-869-2255",
+      "contact": "株式会社 桂 087-869-2255",
       "source_url": "https://www.sunport-hall.jp/hall/",
       "source_type": null,
       "venue_name": "市民ギャラリー",
@@ -609,25 +867,260 @@
         "type": "other",
         "genres": [],
         "flags": [
-          "paid",
+          "free",
           "night"
         ]
       }
     },
     {
-      "title": "ブルグミュラーコンクール 香川地区",
-      "date_from": "2026-09-23",
-      "date_to": "2026-09-23",
-      "open_time": "10:00",
-      "start_time": "10:30",
-      "end_time": "16:30",
+      "title": "かがわのまちづくりシンポジウム「防災×まちづくり×空き家」～土地家屋調査士が担う社会的役割～",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-26",
+      "open_time": "12:00",
+      "start_time": "13:00",
+      "end_time": "17:00",
       "description": null,
       "image_url": null,
-      "price": "無料お問合せヤマハミュージック高松店 087-851-7777",
-      "contact": "ヤマハミュージック高松店 087-851-7777",
+      "price": "無料お問合せ公益社団法人香川県公共嘱託登記土地家屋調査士協会 087-823-8882",
+      "contact": "公益社団法人香川県公共嘱託登記土地家屋調査士協会 087-823-8882",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "大ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "workshop",
+        "genres": [
+          "local"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "振袖LUXE",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-26",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "19:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料(要事前申込)お問合せ株式会社 桂 087-869-2255",
+      "contact": "株式会社 桂 087-869-2255",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "第17回 日本バッハコンクール 高松地区大会",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-26",
+      "open_time": "9:30",
+      "start_time": "10:00",
+      "end_time": "19:00",
+      "description": null,
+      "image_url": null,
+      "price": "関係者のみお問合せ日本バッハコンクール高松実行委員会ヤマハ高松店内 087-851-7777",
+      "contact": "日本バッハコンクール高松実行委員会ヤマハ高松店内 087-851-7777",
       "source_url": "https://www.sunport-hall.jp/hall/",
       "source_type": null,
       "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第21回 児島・宮崎門下生によるピアノコンサート",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-26",
+      "open_time": "13:00",
+      "start_time": "13:30",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ河野 陽子 090-9453-0882",
+      "contact": "河野 陽子 090-9453-0882",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "Kagawa Brass Rings 第22回定期演奏会",
+      "date_from": "2026-12-27",
+      "date_to": "2026-12-27",
+      "open_time": "13:00",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ香川ブラスリングス 090-7148-5085",
+      "contact": "香川ブラスリングス 090-7148-5085",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "大ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "ウィンターファミリーコンサート2026",
+      "date_from": "2026-12-27",
+      "date_to": "2026-12-27",
+      "open_time": "12:30",
+      "start_time": "13:00",
+      "end_time": "20:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ大山 まゆみ 090-7148-5085",
+      "contact": "大山 まゆみ 090-7148-5085",
+      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_type": null,
+      "venue_name": "第2小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "振袖LUXE",
+      "date_from": "2026-12-27",
+      "date_to": "2026-12-27",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料(要事前申込)お問合せ株式会社 桂 087-869-2255",
+      "contact": "株式会社 桂 087-869-2255",
+      "source_url": "https://www.sunport-hall.jp/event/",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "振袖LUXE",
+      "date_from": "2027-01-04",
+      "date_to": "2027-01-04",
+      "open_time": null,
+      "start_time": "13:00",
+      "end_time": "19:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せきものサロン桂 087-869-2255",
+      "contact": "きものサロン桂 087-869-2255",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "振袖LUXE",
+      "date_from": "2027-01-05",
+      "date_to": "2027-01-05",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "19:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せきものサロン桂 087-869-2255",
+      "contact": "きものサロン桂 087-869-2255",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "振袖LUXE",
+      "date_from": "2027-01-06",
+      "date_to": "2027-01-06",
+      "open_time": null,
+      "start_time": "9:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せきものサロン桂 087-869-2255",
+      "contact": "きものサロン桂 087-869-2255",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "市民ギャラリー",
       "status": null,
       "body": null,
       "tags": {
@@ -639,19 +1132,194 @@
       }
     },
     {
-      "title": "煌めきに満ちた音楽をあなたへ オペラとオペレッタの華麗なる世界",
-      "date_from": "2026-09-23",
-      "date_to": "2026-09-23",
+      "title": "絵画展 口と足で表現する世界の芸術家たち",
+      "date_from": "2027-01-08",
+      "date_to": "2027-01-08",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ三菱電機ビルソリューションズ株式会社 03-6206-5030",
+      "contact": "三菱電機ビルソリューションズ株式会社 03-6206-5030",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "市民ギャラリー・コミュニケーションプラザ",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "Fever Candlelight コンサート",
+      "date_from": "2027-01-09",
+      "date_to": "2027-01-09",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "※金額は販売サイトにてご確認ください。",
+      "contact": "Feverカスタマーサポート 050-1807-4383",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "絵画展 口と足で表現する世界の芸術家たち",
+      "date_from": "2027-01-09",
+      "date_to": "2027-01-09",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ三菱電機ビルソリューションズ株式会社 03-6206-5030",
+      "contact": "三菱電機ビルソリューションズ株式会社 03-6206-5030",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "市民ギャラリー・コミュニケーションプラザ",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "ヴォラーレ ピアノコンサート",
+      "date_from": "2027-01-10",
+      "date_to": "2027-01-10",
       "open_time": "13:30",
       "start_time": "14:00",
       "end_time": "16:00",
       "description": null,
       "image_url": null,
-      "price": "前売 2,500円",
-      "contact": "ニューオペラ香川 090-4507-5308",
-      "source_url": "https://www.sunport-hall.jp/hall/",
+      "price": "無料お問合せヴォラーレ(花崎桂子） 070-5514-3857",
+      "contact": "ヴォラーレ(花崎桂子） 070-5514-3857",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
       "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "絵画展 口と足で表現する世界の芸術家たち",
+      "date_from": "2027-01-10",
+      "date_to": "2027-01-10",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ三菱電機ビルソリューションズ株式会社 03-6206-5030",
+      "contact": "三菱電機ビルソリューションズ株式会社 03-6206-5030",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "市民ギャラリー・コミュニケーションプラザ",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "Setona Quartet vol.2",
+      "date_from": "2027-01-11",
+      "date_to": "2027-01-11",
+      "open_time": "13:30",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "前売",
+      "contact": "SetonaQuartetコンサート実行委員 050-7115-0324",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": []
+      }
+    },
+    {
+      "title": "振袖Festa in 高松",
+      "date_from": "2027-01-16",
+      "date_to": "2027-01-16",
+      "open_time": null,
+      "start_time": "9:30",
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せアケボノスタジオ 高松本店 087-884-1367",
+      "contact": "アケボノスタジオ 高松本店 087-884-1367",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "市民ギャラリー・コミュニケーションプラザ",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "第52回全日本ジュニアクラシック音楽コンクール 香川予選",
+      "date_from": "2027-01-16",
+      "date_to": "2027-01-16",
+      "open_time": "10:00",
+      "start_time": "10:30",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "一般社団法人 東京国際芸術協会 03-6806-7108",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "第2小ホール",
       "status": null,
       "body": null,
       "tags": {
@@ -660,22 +1328,75 @@
           "music"
         ],
         "flags": [
-          "paid"
+          "free",
+          "weekend"
         ]
       }
     },
     {
-      "title": "なとり ONE-MAN LIVE TOUR「行進」",
-      "date_from": "2026-09-26",
-      "date_to": "2026-09-26",
-      "open_time": "17:00",
-      "start_time": "18:00",
-      "end_time": "20:00",
+      "title": "令和8年度サンポートホール高松主催事業 音楽の絵本「con tenerezza(コンテネレッツァ)」",
+      "date_from": "2027-01-16",
+      "date_to": "2027-01-16",
+      "open_time": "13:00",
+      "start_time": "14:00",
+      "end_time": "15:30",
       "description": null,
       "image_url": null,
-      "price": "全席指定",
+      "price": "前売・当日とも",
+      "contact": "公益財団法人高松市文化芸術財団 087-825-5010",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "大ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "event",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "Dolphin コンサート",
+      "date_from": "2027-01-17",
+      "date_to": "2027-01-17",
+      "open_time": "14:30",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": "前売・当日とも",
+      "contact": "ドルフィン波多 090-8977-7713 https://peatix.com/event/5191886",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "柴咲コウ KO SHIBASAKI LIVE TOUR 2026 ACTOR'S THE BEST～泡沫～presented by「アサヒゴールド」",
+      "date_from": "2027-01-17",
+      "date_to": "2027-01-17",
+      "open_time": "16:45",
+      "start_time": "17:30",
+      "end_time": "19:30",
+      "description": null,
+      "image_url": null,
+      "price": "前売",
       "contact": "デューク高松 087-822-2520",
-      "source_url": "https://www.sunport-hall.jp/hall/",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
       "venue_name": "大ホール",
       "status": null,
@@ -692,36 +1413,83 @@
       }
     },
     {
-      "title": "子どもの「いのち」を守る体験フェスタ",
-      "date_from": "2026-09-27",
-      "date_to": "2026-09-27",
+      "title": "振袖Festa in 高松",
+      "date_from": "2027-01-17",
+      "date_to": "2027-01-17",
       "open_time": null,
-      "start_time": "12:50",
-      "end_time": "16:00",
+      "start_time": "9:30",
+      "end_time": "18:00",
       "description": null,
       "image_url": null,
-      "price": "無料お問合せ香川県健康福祉部子ども政策推進局子ども家庭課 087-832-3285",
-      "contact": "香川県健康福祉部子ども政策推進局子ども家庭課 087-832-3285",
-      "source_url": "https://www.sunport-hall.jp/event/",
+      "price": "無料お問合せアケボノスタジオ 高松本店 087-884-1367",
+      "contact": "アケボノスタジオ 高松本店 087-884-1367",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
       "venue_name": "市民ギャラリー・コミュニケーションプラザ",
       "status": null,
       "body": null,
       "tags": {
-        "type": "workshop",
-        "genres": [
-          "kids"
-        ],
+        "type": "other",
+        "genres": [],
         "flags": [
           "free",
-          "weekend"
+          "night"
         ]
       }
     },
     {
-      "title": "第33回愛媛真珠展",
-      "date_from": "2026-10-02",
-      "date_to": "2026-10-02",
+      "title": "四国の防災拠点としての香川の取組",
+      "date_from": "2027-01-19",
+      "date_to": "2027-01-19",
+      "open_time": "12:15",
+      "start_time": "12:45",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ国立大学法人香川大学四国危機管理教育・研究・地域連携推進機構 087-832-1656",
+      "contact": "国立大学法人香川大学四国危機管理教育・研究・地域連携推進機構 087-832-1656",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "大学・短期大学・専門学校 進学ガイダンス",
+      "date_from": "2027-01-21",
+      "date_to": "2027-01-21",
+      "open_time": null,
+      "start_time": "15:30",
+      "end_time": "18:30",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ㈱日本ドリコム関西支社 進学ガイダンス係 06-6399-0888",
+      "contact": "㈱日本ドリコム関西支社 進学ガイダンス係 06-6399-0888",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "市民ギャラリー・コミュニケーションプラザ",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "第34回愛媛真珠展",
+      "date_from": "2027-01-22",
+      "date_to": "2027-01-22",
       "open_time": null,
       "start_time": "12:30",
       "end_time": "18:00",
@@ -744,63 +1512,9 @@
       }
     },
     {
-      "title": "(2026) 第42回香川ジュニア音楽コンクール 打楽器部門・金管楽器部門・弦楽器部門",
-      "date_from": "2026-10-03",
-      "date_to": "2026-10-03",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ香川音楽連盟 詳細は9月中旬ホームページで発表 https://kagawa-music.com/",
-      "contact": "香川音楽連盟 詳細は9月中旬ホームページで発表 https://kagawa-music.com/",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第2小ホール 時間未定",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "Gero Live Tour 2026 「ECHOES」",
-      "date_from": "2026-10-03",
-      "date_to": "2026-10-03",
-      "open_time": "16:00",
-      "start_time": "17:00",
-      "end_time": "19:00",
-      "description": null,
-      "image_url": null,
-      "price": "全席指定 8,000円お問合せデューク高松 087-822-2520",
-      "contact": "デューク高松 087-822-2520",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "第33回愛媛真珠展",
-      "date_from": "2026-10-03",
-      "date_to": "2026-10-03",
+      "title": "第34回愛媛真珠展",
+      "date_from": "2027-01-23",
+      "date_to": "2027-01-23",
       "open_time": null,
       "start_time": "10:30",
       "end_time": "18:00",
@@ -823,23 +1537,23 @@
       }
     },
     {
-      "title": "(2026) 第42回香川ジュニア音楽コンクール 木管楽器部門",
-      "date_from": "2026-10-04",
-      "date_to": "2026-10-04",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
+      "title": "第70回記念むさしの会 合同演奏会",
+      "date_from": "2027-01-23",
+      "date_to": "2027-01-23",
+      "open_time": "13:00",
+      "start_time": "13:30",
+      "end_time": "16:00",
       "description": null,
       "image_url": null,
-      "price": "無料お問合せ香川音楽連盟 詳細は9月中旬ホームページで発表 https://kagawa-music.com/",
-      "contact": "香川音楽連盟 詳細は9月中旬ホームページで発表 https://kagawa-music.com/",
+      "price": "無料お問合せ武蔵野音楽大学同窓会香川県支部 090-8970-0546",
+      "contact": "武蔵野音楽大学同窓会香川県支部 090-8970-0546",
       "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
-      "venue_name": "第2小ホール 時間未定",
+      "venue_name": "第1小ホール",
       "status": null,
       "body": null,
       "tags": {
-        "type": "other",
+        "type": "performance",
         "genres": [
           "music"
         ],
@@ -850,9 +1564,34 @@
       }
     },
     {
-      "title": "第33回愛媛真珠展",
-      "date_from": "2026-10-04",
-      "date_to": "2026-10-04",
+      "title": "スマイルフェスティバル in たかまつ 2026～広げよう！つなげよう！人権の輪！～",
+      "date_from": "2027-01-24",
+      "date_to": "2027-01-24",
+      "open_time": "12:30",
+      "start_time": "13:30",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ高松市教育委員会 087-839-2640",
+      "contact": "高松市教育委員会 087-839-2640",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第34回愛媛真珠展",
+      "date_from": "2027-01-24",
+      "date_to": "2027-01-24",
       "open_time": null,
       "start_time": "10:30",
       "end_time": "16:00",
@@ -875,96 +1614,24 @@
       }
     },
     {
-      "title": "令和8年度サンポートホール高松主催事業桂南光独演会",
-      "date_from": "2026-10-04",
-      "date_to": "2026-10-04",
-      "open_time": "13:20",
-      "start_time": "14:00",
-      "end_time": "16:10",
+      "title": "踊り場2027ワークショップ＆ショーイング",
+      "date_from": "2027-01-24",
+      "date_to": "2027-01-24",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "前売・当日とも",
-      "contact": "公益財団法人高松市文化芸術財団 087-825-5010",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第1小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "event",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "高松市戦争犠牲者追悼式",
-      "date_from": "2026-10-06",
-      "date_to": "2026-10-06",
-      "open_time": "13:00",
-      "start_time": "14:00",
-      "end_time": "15:00",
-      "description": null,
-      "image_url": null,
-      "price": "関係者のみお問合せ高松市地域共生社会推進課 087-839-2372",
-      "contact": "高松市地域共生社会推進課 087-839-2372",
+      "price": "無料お問合せ踊り場実行委員会 087-834-0907",
+      "contact": "踊り場実行委員会 087-834-0907",
       "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
       "venue_name": "第2小ホール",
       "status": null,
       "body": null,
       "tags": {
-        "type": "festival",
+        "type": "workshop",
         "genres": [],
-        "flags": []
-      }
-    },
-    {
-      "title": "ポレポレ農園チャリティーイベント in サンポート",
-      "date_from": "2026-10-10",
-      "date_to": "2026-10-10",
-      "open_time": "12:30",
-      "start_time": "13:30",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "【要事前申込】",
-      "contact": "株式会社タケダ 087-868-6688",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第1小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "event",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第37回 全国高等専門学校プログラミングコンテスト 香川(高松)大会",
-      "date_from": "2026-10-10",
-      "date_to": "2026-10-10",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ香川高等専門学校学務課 学生支援係 087-869-3833",
-      "contact": "香川高等専門学校学務課 学生支援係 087-869-3833",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
         "flags": [
           "free",
           "weekend"
@@ -972,140 +1639,16 @@
       }
     },
     {
-      "title": "香川大学医学部附属病院膵臓・胆道センター市民公開講座",
-      "date_from": "2026-10-11",
-      "date_to": "2026-10-11",
-      "open_time": "13:00",
-      "start_time": "14:00",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "要事前申込お問合せ香川大学医学部附属病院 087-891-2050",
-      "contact": "香川大学医学部附属病院 087-891-2050",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第1小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第37回 全国高等専門学校プログラミングコンテスト 香川(高松)大会",
-      "date_from": "2026-10-11",
-      "date_to": "2026-10-11",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ香川高等専門学校学務課 学生支援係 087-869-3833",
-      "contact": "香川高等専門学校学務課 学生支援係 087-869-3833",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "令和8年度全国高等学校長協会家庭部会 第136回研究協議会(秋季)香川大会",
-      "date_from": "2026-10-15",
-      "date_to": "2026-10-15",
-      "open_time": "13:00",
-      "start_time": "13:30",
-      "end_time": "17:30",
-      "description": null,
-      "image_url": null,
-      "price": "要事前申込お問合せ香川県高等学校長協会家庭部会 087-885-1131",
-      "contact": "香川県高等学校長協会家庭部会 087-885-1131",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第2小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "令和8年度全国高等学校長協会家庭部会 第136回研究協議会(秋季)香川大会",
-      "date_from": "2026-10-16",
-      "date_to": "2026-10-16",
-      "open_time": "9:00",
-      "start_time": "9:20",
-      "end_time": "12:15",
-      "description": null,
-      "image_url": null,
-      "price": "要事前申込お問合せ香川県高等学校長協会家庭部会 087-885-1131",
-      "contact": "香川県高等学校長協会家庭部会 087-885-1131",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第2小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "刀剣展示即売会",
-      "date_from": "2026-10-17",
-      "date_to": "2026-10-17",
+      "title": "ネイル祭in香川2027POP UP MARKET",
+      "date_from": "2027-01-25",
+      "date_to": "2027-01-25",
       "open_time": null,
       "start_time": "10:00",
       "end_time": "17:00",
       "description": null,
       "image_url": null,
-      "price": "無料お問合せ株式会社安東貿易 086-226-1251",
-      "contact": "株式会社安東貿易 086-226-1251",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "市民ギャラリー",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "かがわレクリエーションフェスティバル",
-      "date_from": "2026-10-18",
-      "date_to": "2026-10-18",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ特定非営利活動法人 香川県レクリエーション協会 087-813-3172",
-      "contact": "特定非営利活動法人 香川県レクリエーション協会 087-813-3172",
+      "price": "無料お問合せ：【ネイル祭in香川公式オープンチャット】https://x.gd/ZmBbg",
+      "contact": "【ネイル祭in香川公式オープンチャット】https://x.gd/ZmBbg",
       "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
       "venue_name": "コミュニケーションプラザ",
@@ -1115,80 +1658,101 @@
         "type": "festival",
         "genres": [],
         "flags": [
-          "free",
-          "weekend"
+          "free"
         ]
       }
     },
     {
-      "title": "トータルテンボス全国漫才ツアー2026「ニコイチ」in香川",
-      "date_from": "2026-10-18",
-      "date_to": "2026-10-18",
-      "open_time": "15:45",
-      "start_time": "16:30",
-      "end_time": "18:30",
+      "title": "ネイル祭in香川2027POP UP MARKET",
+      "date_from": "2027-01-26",
+      "date_to": "2027-01-26",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "17:00",
       "description": null,
       "image_url": null,
-      "price": "特典付き 6,000円",
-      "contact": "FANYチケットお問合せダイヤル（10時～19時/年中無休） 0570-550-100",
+      "price": "無料お問合せ問合せ先：【ネイル祭in香川公式オープンチャット】https://x.gd/ZmBbg",
+      "contact": "問合せ先：【ネイル祭in香川公式オープンチャット】https://x.gd/ZmBbg",
       "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
-      "venue_name": "第1小ホール",
+      "venue_name": "コミュニケーションプラザ",
       "status": null,
       "body": null,
       "tags": {
-        "type": "other",
+        "type": "festival",
         "genres": [],
         "flags": [
-          "paid",
-          "night"
+          "free"
         ]
       }
     },
     {
-      "title": "瀬戸フィルハーモニー交響楽団 第45回定期演奏会",
-      "date_from": "2026-10-18",
-      "date_to": "2026-10-18",
-      "open_time": "13:00",
-      "start_time": "14:00",
-      "end_time": "16:00",
+      "title": "大学・短期大学・専門学校 進学相談会",
+      "date_from": "2027-01-28",
+      "date_to": "2027-01-28",
+      "open_time": "15:00",
+      "start_time": "16:00",
+      "end_time": "18:00",
       "description": null,
       "image_url": null,
-      "price": "指定席",
-      "contact": "公益社団法人 瀬戸フィルハーモニー交響楽団 087-822-5540",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第11回音楽教室ルーチェ リトルコンサート",
-      "date_from": "2026-10-18",
-      "date_to": "2026-10-18",
-      "open_time": "12:30",
-      "start_time": "13:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ音楽教室ルーチェ 090-6374-6134",
-      "contact": "音楽教室ルーチェ 090-6374-6134",
+      "price": "無料お問合せ株式会社ジンジブキャリア 06-6147-8061",
+      "contact": "株式会社ジンジブキャリア 06-6147-8061",
       "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
       "venue_name": "第2小ホール",
       "status": null,
       "body": null,
       "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "Fever Candlelight コンサート",
+      "date_from": "2027-01-29",
+      "date_to": "2027-01-29",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "※金額は販売サイトにてご確認ください。",
+      "contact": "Feverカスタマーサポート 050-1807-4383",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
         "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "title": "宮崎世利子門下生ピアノ発表会",
+      "date_from": "2027-01-30",
+      "date_to": "2027-01-30",
+      "open_time": "12:30",
+      "start_time": "13:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料お問合せ宮崎 世利子 087-866-8468",
+      "contact": "宮崎 世利子 087-866-8468",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "第1小ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
         "genres": [
           "music"
         ],
@@ -1199,165 +1763,16 @@
       }
     },
     {
-      "title": "刀剣展示即売会",
-      "date_from": "2026-10-18",
-      "date_to": "2026-10-18",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ株式会社安東貿易 086-226-1251",
-      "contact": "株式会社安東貿易 086-226-1251",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "市民ギャラリー",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第41回香川県人権・同和教育研究大会 分科会",
-      "date_from": "2026-10-20",
-      "date_to": "2026-10-20",
-      "open_time": "13:00",
-      "start_time": "13:30",
-      "end_time": "16:30",
-      "description": null,
-      "image_url": null,
-      "price": "関係者のみお問合せ香川県人権・同和教育研究協議会 087-831-7247",
-      "contact": "香川県人権・同和教育研究協議会 087-831-7247",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第1小ホール・第2小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第62回全国知的障害福祉関係職員研究大会（香川大会）",
-      "date_from": "2026-10-22",
-      "date_to": "2026-10-22",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "関係者のみお問合せ第62回全国知的障害福祉関係職員研究大会 香川大会事務局 087-884-7780",
-      "contact": "第62回全国知的障害福祉関係職員研究大会 香川大会事務局 087-884-7780",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "第62回全国知的障害福祉関係職員研究大会（香川大会）",
-      "date_from": "2026-10-23",
-      "date_to": "2026-10-23",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "関係者のみお問合せ第62回全国知的障害福祉関係職員研究大会 香川大会事務局 087-884-7780",
-      "contact": "第62回全国知的障害福祉関係職員研究大会 香川大会事務局 087-884-7780",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "サルゴリラのコントと旅2026",
-      "date_from": "2026-10-24",
-      "date_to": "2026-10-24",
-      "open_time": "13:30",
-      "start_time": "14:00",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "前売 4,000円",
-      "contact": "FANYチケットお問合せダイヤル（10時～19時/年中無休） 0570-550-100",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第1小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "サンポートキッズフェスティバル2026",
-      "date_from": "2026-10-24",
-      "date_to": "2026-10-24",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ高松信用金庫 業務推進部 0120-842-880",
-      "contact": "高松信用金庫 業務推進部 0120-842-880",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "市民ギャラリー・コミュニケーションプラザ",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [
-          "kids"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "『みらいゆ健康法』 香川講演会",
-      "date_from": "2026-10-25",
-      "date_to": "2026-10-25",
-      "open_time": "12:30",
+      "title": "第119回日本泌尿器科学会四国地方会",
+      "date_from": "2027-01-30",
+      "date_to": "2027-01-30",
+      "open_time": "12:00",
       "start_time": "13:00",
-      "end_time": "16:00",
+      "end_time": "18:00",
       "description": null,
       "image_url": null,
-      "price": "要事前申込（当日参加も可）お問合せNPO法人 みらいゆ健康法実践研究会 06-6310-6905",
-      "contact": "NPO法人 みらいゆ健康法実践研究会 06-6310-6905",
+      "price": "関係者のみお問合せ香川大学医学部泌尿器科 087-891-2202",
+      "contact": "香川大学医学部泌尿器科 087-891-2202",
       "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
       "venue_name": "第2小ホール",
@@ -1365,157 +1780,8 @@
       "body": null,
       "tags": {
         "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "浅田 萌 ピアノリサイタルⅤ～音楽のおくりもの Series～",
-      "date_from": "2026-10-25",
-      "date_to": "2026-10-25",
-      "open_time": "13:00",
-      "start_time": "13:30",
-      "end_time": "15:30",
-      "description": null,
-      "image_url": null,
-      "price": "前売",
-      "contact": "M.A コンサート実行委員会 090-2823-3842",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第1小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
         "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第37回MOA美術館 高松 児童作品展・表彰式",
-      "date_from": "2026-10-25",
-      "date_to": "2026-10-25",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せMOA美術館高松児童作品展 実行委員会 087-868-0022",
-      "contact": "MOA美術館高松児童作品展 実行委員会 087-868-0022",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [
-          "art"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "合唱コンクール",
-      "date_from": "2026-10-29",
-      "date_to": "2026-10-29",
-      "open_time": "10:00",
-      "start_time": "10:20",
-      "end_time": "12:15",
-      "description": null,
-      "image_url": null,
-      "price": "関係者のみお問合せ高松市立牟礼中学校 087-845-9604",
-      "contact": "高松市立牟礼中学校 087-845-9604",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": []
-      }
-    },
-    {
-      "title": "第9回四国アライアンスビジネスプランコンテスト",
-      "date_from": "2026-10-29",
-      "date_to": "2026-10-29",
-      "open_time": "10:00",
-      "start_time": "10:30",
-      "end_time": "16:30",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ百十四銀行 087-836-2985",
-      "contact": "百十四銀行 087-836-2985",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "第1小ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "business",
-        "genres": [
-          "business"
-        ],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "ウィッグユキ 展示会",
-      "date_from": "2026-10-30",
-      "date_to": "2026-10-30",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料お問合せ株式会社ユキ 0120-20-3020",
-      "contact": "株式会社ユキ 0120-20-3020",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "市民ギャラリー",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "exhibition",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "第12回日本呼吸理学療法学会学術大会",
-      "date_from": "2026-10-31",
-      "date_to": "2026-10-31",
-      "open_time": "9:00",
-      "start_time": "9:30",
-      "end_time": "18:30",
-      "description": null,
-      "image_url": null,
-      "price": "要事前申込お問合せ第12回日本呼吸理学療法 学会学術大会事務局 080-2989-2173",
-      "contact": "第12回日本呼吸理学療法 学会学術大会事務局 080-2989-2173",
-      "source_url": "https://www.sunport-hall.jp/hall/next.html",
-      "source_type": null,
-      "venue_name": "大ホール",
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
+          "science"
         ],
         "flags": [
           "night",
@@ -1524,54 +1790,82 @@
       }
     },
     {
-      "title": "第12回日本呼吸理学療法学会学術大会",
-      "date_from": "2026-10-31",
-      "date_to": "2026-10-31",
+      "title": "被災地から学び、地域でつながる 防災・減災フェス～知る・体験する・つながることから始める防災～",
+      "date_from": "2027-01-30",
+      "date_to": "2027-01-30",
       "open_time": null,
-      "start_time": null,
-      "end_time": null,
+      "start_time": "10:00",
+      "end_time": "16:00",
       "description": null,
       "image_url": null,
-      "price": "要事前申込お問合せ第12回日本呼吸理学療法 学会学術大会事務局 080-2989-2173",
-      "contact": "第12回日本呼吸理学療法 学会学術大会事務局 080-2989-2173",
-      "source_url": "https://www.sunport-hall.jp/event/",
+      "price": "無料お問合せ一般社団法人四国災害ボランティアネットワーク 080-2980-5144",
+      "contact": "一般社団法人四国災害ボランティアネットワーク 080-2980-5144",
+      "source_url": "https://www.sunport-hall.jp/hall/next.html",
       "source_type": null,
-      "venue_name": null,
+      "venue_name": "市民ギャラリー・コミュニケーションプラザ",
       "status": null,
       "body": null,
       "tags": {
-        "type": "sports",
+        "type": "workshop",
         "genres": [
-          "sports"
+          "local"
         ],
         "flags": [
+          "free",
           "weekend"
         ]
       }
     },
     {
-      "title": "令和8年度菊池寛記念館特別講演会 講談で聞く菊池寛作品・神田愛山",
-      "date_from": "2026-10-31",
-      "date_to": "2026-10-31",
-      "open_time": "10:00",
-      "start_time": "10:30",
-      "end_time": "12:00",
+      "title": "ASIAN KUNG-FU GENERATION 30th Anniversary Tour 2027 \"Take The World Back Again\"",
+      "date_from": "2027-01-31",
+      "date_to": "2027-01-31",
+      "open_time": "17:30",
+      "start_time": "18:00",
+      "end_time": "20:00",
       "description": null,
       "image_url": null,
-      "price": "無料（要事前申込） お問合せ菊池寛顕彰事業実行委員会 087-861-4502",
-      "contact": "菊池寛顕彰事業実行委員会 087-861-4502",
+      "price": "前売",
+      "contact": "デューク高松 087-822-2520",
       "source_url": "https://www.sunport-hall.jp/hall/next.html",
+      "source_type": null,
+      "venue_name": "大ホール",
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "ふみ いろんなところでライブやります2027",
+      "date_from": "2027-01-31",
+      "date_to": "2027-01-31",
+      "open_time": "14:00",
+      "start_time": "14:30",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": "前売 4,500円",
+      "contact": "Fumiproject 011-822-1555",
+      "source_url": "https://www.sunport-hall.jp/event/",
       "source_type": null,
       "venue_name": "第1小ホール",
       "status": null,
       "body": null,
       "tags": {
-        "type": "lecture",
+        "type": "performance",
         "genres": [
-          "nature"
+          "music"
         ],
         "flags": [
-          "free",
+          "paid",
           "weekend"
         ]
       }

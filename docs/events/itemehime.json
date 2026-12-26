@@ -1,7 +1,210 @@
 {
   "venue_id": "itemehime",
-  "last_success_at": "2026-09-27",
+  "last_success_at": "2026-12-26",
   "events": [
+    {
+      "title": "お仕事フェスタ2027",
+      "date_from": "2027-03-06",
+      "date_to": "2027-03-07",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "16:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "一般社団法人愛媛県専修学校各種学校連合会 お仕事フェスタ2027予約係 （学校法人河原学園 本部内） 電話番号：089-935-4510 メールアドレス：oshifes@ehime-senkaku.jp",
+      "source_url": "https://itemehime.com/event/event-other/2027/03/7631/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "えひめハンドメイド＆雑貨フェア 2027",
+      "date_from": "2027-02-11",
+      "date_to": "2027-02-14",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "15:30",
+      "description": null,
+      "image_url": null,
+      "price": "当日券500円・アソビューの前売り購入で400円（11月１日よりアソビュー前売券発売中） ※招待ハガキ持参者・中学生以下は無料 ※アソビューチケットはこちら→当日券500円・アソビューの前売り購入で400円（11月１日よりアソビュー前売券発売） ※招待ハガキ持参者・中学生以下は無料 ※アソビューチケットはこちら→https://www.asoview.com/channel/tickets/lmYwosU79h/",
+      "contact": "089-953-0130",
+      "source_url": "https://itemehime.com/event/sale/2027/02/7614/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "business",
+        "genres": [],
+        "flags": [
+          "free",
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "全国くらしの器フェア in 愛媛 2027",
+      "date_from": "2027-02-11",
+      "date_to": "2027-02-14",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "15:30",
+      "description": null,
+      "image_url": null,
+      "price": "当日券500円・アソビューの前売り購入で400円（11月１日よりアソビュー前売券発売中） ※招待ハガキ持参者・中学生以下は無料 ※アソビューチケットはこちら→当日券500円・アソビューの前売り購入で400円（11月１日よりアソビュー前売券発売） ※招待ハガキ持参者・中学生以下は無料 ※アソビューチケットはこちら→https://www.asoview.com/channel/tickets/lmYwosU79h/",
+      "contact": "089-953-0130",
+      "source_url": "https://itemehime.com/event/sale/2027/02/7612/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "business",
+        "genres": [],
+        "flags": [
+          "free",
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "えひめプチパンマルシェ2027",
+      "date_from": "2027-02-12",
+      "date_to": "2027-02-12",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": "器ハンドメイド共通入場券で入場可能 当日券500円・アソビューの前売り購入で400円※招待ハガキ持参者・中学生以下は無料 ※アソビューチケットはこちら→当日券500円・アソビューの前売り購入で400円（11月１日よりアソビュー前売券発売） ※招待ハガキ持参者・中学生以下は無料 ※アソビューチケットはこちら→https://www.asoview.com/channel/tickets/lmYwosU79h/",
+      "contact": "089-953-0130",
+      "source_url": "https://itemehime.com/event/festival/2027/02/7625/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [
+          "food"
+        ],
+        "flags": [
+          "free",
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "おでかけライブin愛媛177",
+      "date_from": "2027-01-31",
+      "date_to": "2027-01-31",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "有料 料金詳細：パンフレット代900円",
+      "contact": "お問合せフォーム https://www.youyou.co.jp/contact/ お問合せメールアドレス abvert@youmedia.net",
+      "source_url": "https://itemehime.com/event/sale/2027/01/7605/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "トミカ博 in EHIME",
+      "date_from": "2027-01-02",
+      "date_to": "2027-01-02",
+      "open_time": null,
+      "start_time": "09:30",
+      "end_time": "15:30",
+      "description": null,
+      "image_url": null,
+      "price": "大人（中学生以上）：1,600円 小人（3歳～小学生）：1,200円) 入場記念トミカを含みます",
+      "contact": "089-915-3838 10：00～17：00 平日のみ（土日祝は除く）",
+      "source_url": "https://itemehime.com/event/festival/2027/01/7600/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "愛媛プロレス 冬のビッグマッチ",
+      "date_from": "2026-12-13",
+      "date_to": "2026-12-13",
+      "open_time": null,
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": "ウルトラシート8000円、スーパーシート7000円、プレミアムシート6000円、 スタンダードシート1000～5000円、自由席500～4000円",
+      "contact": "090-6417-7139",
+      "source_url": "https://itemehime.com/event/festival/2026/12/7583/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "70周年 感謝をこめて アカマツちょっとソリューションEXPO2026",
+      "date_from": "2026-12-10",
+      "date_to": "2026-12-11",
+      "open_time": null,
+      "start_time": "09:30",
+      "end_time": "17:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "アカマツ株式会社 本社 【電話】０８９－９７５－１２３４",
+      "source_url": "https://itemehime.com/event/exhibition/2026/12/7538/",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "business",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
     {
       "title": "マイナビ インターンシップ＆キャリア発見フェア 松山会場",
       "date_from": "2026-11-29",
@@ -54,208 +257,6 @@
         "flags": [
           "free",
           "weekend"
-        ]
-      }
-    },
-    {
-      "title": "令和8年度行政書士国家試験",
-      "date_from": "2026-11-08",
-      "date_to": "2026-11-08",
-      "open_time": null,
-      "start_time": "13:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "03-3263-7700",
-      "source_url": "https://itemehime.com/event/exam/2026/11/7430/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第4回 Komachi プレママ＆ベビーFes 2026 in Ehime",
-      "date_from": "2026-10-15",
-      "date_to": "2026-10-15",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "17:00",
-      "description": null,
-      "image_url": null,
-      "price": "有料：デジタルチケット制／1枚300円（1枚につき4名まで有効）",
-      "contact": "電話番号：089-990-8333 メールアドレス：premama-babyfes@e-komachi.com",
-      "source_url": "https://itemehime.com/event/exhibition/2026/10/7182/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "おでかけライブin愛媛176",
-      "date_from": "2026-10-12",
-      "date_to": "2026-10-12",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "有料 料金詳細：パンフレット代 900円",
-      "contact": "お問合せフォーム→https://www.youyou.co.jp/contact/ メールアドレス→abvert@youmedia.net",
-      "source_url": "https://itemehime.com/event/sale/2026/10/7349/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "ガスDEスマートライフフェア",
-      "date_from": "2026-09-12",
-      "date_to": "2026-09-12",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "リンナイ株式会社 松山営業所 【電話】089-925-5616 【メール】matsuyama-support@rinnai.co.jp",
-      "source_url": "https://itemehime.com/event/exhibition/2026/09/7193/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "business",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "ディスカバーリンナイ2026",
-      "date_from": "2026-09-11",
-      "date_to": "2026-09-11",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "16:30",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "リンナイ株式会社 松山営業所 【電話】089-925-5616 【メール】matsuyama-support@rinnai.co.jp",
-      "source_url": "https://itemehime.com/event/exhibition/2026/09/7192/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "リトル・ママフェスタ 松山2026 Sep.",
-      "date_from": "2026-09-05",
-      "date_to": "2026-09-05",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "メールアドレス：contact@l-ma.co.jp",
-      "source_url": "https://itemehime.com/event/exhibition/2026/09/7189/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [
-          "nature"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第232回えひめ青空市場",
-      "date_from": "2026-08-30",
-      "date_to": "2026-08-30",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": "15:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "089-953-0130",
-      "source_url": "https://itemehime.com/event/sale/2026/08/7057/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [
-          "food"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "MEGA LOVE FES",
-      "date_from": "2026-08-29",
-      "date_to": "2026-08-29",
-      "open_time": null,
-      "start_time": "18:00",
-      "end_time": "17:20",
-      "description": null,
-      "image_url": null,
-      "price": "男性6,900円 女性2,900円 ※グループ割引あり",
-      "contact": "【お問合せフォーム】 https://forms.gle/QGUpofxogTRzPJb27",
-      "source_url": "https://itemehime.com/event/event-other/2026/08/7080/",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "night"
         ]
       }
     }

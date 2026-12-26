@@ -1,24 +1,48 @@
 {
   "venue_id": "asutamuland",
   "venue_name": "あすたむらんど徳島",
-  "last_success_at": "2026-09-27",
+  "last_success_at": "2026-12-26",
   "events": [
     {
-      "title": "9月 屋内サイエンスショー(毎日開催)",
-      "date_from": "2026-09-01",
-      "date_to": "2026-09-29",
+      "title": "体験工房「クリスマスステッキ」",
+      "date_from": "2026-12-12",
+      "date_to": "2026-12-31",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "\r\n        キラキラ虹色に光るステッキを作って\nイルミネーションをさらに楽しもう！\n \n\n      ",
+      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/11/クリスマスステッキ-768x1024.jpg",
+      "price": null,
+      "contact": null,
+      "source_url": "https://asutamuland.jp/events/event/19102/",
+      "source_type": "web",
+      "venue_name": "体験工房",
+      "status": null,
+      "body": "時間: 時間 平 日：①10：30～12：00 ②13：00～16：00 土日祝：10：00～16：30 （受付は各回終了３０分前まで）\n備考: 参加費 ５００円",
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "12月 屋内サイエンスショー(毎日開催)",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-31",
       "open_time": null,
       "start_time": "11:00",
       "end_time": "11:20",
-      "description": "\r\n        午前と午後で異なる科学実験が楽しめるよ！🧪\nその場で一緒に体験しながら、科学の驚きを発見しよう！\n（AM）11:00～11:20／サウンドオブサイエンス",
-      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/03/サイエンスショー「液体のふしぎ」-rotated.jpg",
+      "description": "\r\n        午前と午後で異なる科学実験が楽しめるよ！🧪\nその場で一緒に体験しながら、科学の驚きを発見しよう！\n（AM）11:00～11:20／サイエンスパーティー",
+      "image_url": "https://asutamuland.jp/wp-content/themes/asutamuland/img/cmn/arrow_nav01.svg",
       "price": null,
       "contact": null,
-      "source_url": "https://asutamuland.jp/events/event/18102/",
+      "source_url": "https://asutamuland.jp/events/event/18878/",
       "source_type": "web",
       "venue_name": "子ども科学館 常設展示場 サイエンスキッチン他",
       "status": null,
-      "body": "時間: AM 11:00～11:20（サウンドオブサイエンス） PM 14:00～14:20（光と色の世界）\n備考: 常設展示の観覧券が必要 ※実演内容・実演タイトルは変更になる場合がございます。",
+      "body": "時間: AM 11:00～11:20（サイエンスパーティー） PM 14:00～14:20（おもしろ静電気）\n備考: 常設展示の観覧券が必要 ※実演内容・実演タイトルは変更になる場合がございます。",
       "tags": {
         "type": "other",
         "genres": [
@@ -30,23 +54,123 @@
       }
     },
     {
-      "title": "あすたむ天文教室",
-      "date_from": "2026-09-27",
-      "date_to": "2026-09-27",
+      "title": "体験工房「クリスマスキャンドル」",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-31",
       "open_time": null,
       "start_time": null,
       "end_time": null,
-      "description": "\r\n        星座の成り立ちから現代まで、星座について詳しく解説する特別なプログラム。\n全編無料で聴けるので、初めてのプラネタリウム観賞にもおススメです。\n今月のテーマ：星座のひみつ\n\n \n時　間／13：00～13：50\n会　場／プラネタリウム\n参加費／無料\n      ",
-      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/08/『大解明！北極星のすがた』-1.jpg",
+      "description": "\r\n        四角の瓶にジェルワックスをいれて、\nクリスマスを彩るキャンドルを作ろう！\n \n\n \n      ",
+      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/11/クリスマスキャンドル-768x1024.jpg",
       "price": null,
       "contact": null,
-      "source_url": "https://asutamuland.jp/events/event/18576/",
+      "source_url": "https://asutamuland.jp/events/event/19081/",
+      "source_type": "web",
+      "venue_name": "体験工房",
+      "status": null,
+      "body": "時間: 時間 平 日：①10：30～12：00 ②13：00～16：00 土日祝：10：00～16：30 （受付は各回終了３０分前まで）\n備考: 参加費 ３００円",
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "体験工房「あにまるランタン」",
+      "date_from": "2026-12-12",
+      "date_to": "2026-12-31",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "\r\n        可愛い動物のランタンを作ろう！\n \n\n \n※売り切れ次第終了いたします。\n      ",
+      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/11/あにまるランタン-1024x768.jpg",
+      "price": null,
+      "contact": null,
+      "source_url": "https://asutamuland.jp/events/event/19096/",
+      "source_type": "web",
+      "venue_name": "体験工房",
+      "status": null,
+      "body": "時間: 時間 平 日：①10：30～12：00 ②13：00～16：00 土日祝：10：00～16：30 （受付は各回終了３０分前まで）\n備考: 参加費 ５００円",
+      "tags": {
+        "type": "workshop",
+        "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "ふしぎと科学の作品展　作品募集！！",
+      "date_from": "2026-09-01",
+      "date_to": "2027-01-10",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "\r\n        あすたむらんど徳島 子ども科学館で作品を大募集！\n\nあなたが興味のあること、科学について「ふしぎ」に感じることなどを\n自由な形で表現して、みんなに伝えてみませんか？\n小さなお子様から大人の方まで、だれでも、自由にご応募ください！\n夏休みに取り組んだ自由研究の成果物も大歓迎です！\nご応募いただいた作品の中から、\n【中学生以下】【一般】に分けて最優秀賞・優秀賞等を選出します。\nまた、応募者のみなさまには参加賞をプレゼント！！\n \n募集要項\n①テーマ「きみが見つけたふしぎは科学」\n②応募の流れ\n 応募期間：令和8年9月1日(火)～令和9年1月10日(日) \n◎応募用紙をダウンロード、もしくは印刷して必要事項を記入し、作品と一緒に提出してください。\n■提出方法：郵送／持ち込み／メール\n▶応募用紙ダウンロードはこちら\n展示期間\n令和9年1月17日（日）～2月23日（火）\nご提出いただいた作品は、あすたむらんど徳島 子ども科学館 常設展示場展示ロビー、水鏡通路にて展示させていただきます。\n返却\n作品の返却をご希望される方は、以下の方法でご返却いたします。\n現地受け取り／郵送（着",
+      "image_url": "https://asutamuland.jp/wp-content/uploads/2025/09/②募集ポスター.jpg",
+      "price": null,
+      "contact": null,
+      "source_url": "https://asutamuland.jp/events/event/15636/",
+      "source_type": "web",
+      "venue_name": "あすたむらんど徳島",
+      "status": null,
+      "body": "時間: \n備考:",
+      "tags": {
+        "type": "exhibition",
+        "genres": [
+          "science"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "「未来を紡ぐヨルダンからの贈り物～大阪・関西万博から徳島へつなぐ文化と交流～」",
+      "date_from": "2026-10-10",
+      "date_to": "2027-03-22",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": "\r\n        大阪・関西万博を契機として生まれた徳島県とヨルダンとの交流を未来へつなぐため、ヨルダンパビリオンから徳島県に贈られた大型羊毛タペストリーを、あすたむらんど徳島に展示します！\n\nこのタペストリーは、令和7年12月から令和8年3月まで開催した「EXPO LEGACY TOKUSHIMA 感謝展inあすたむらんど」でも展示されておりました。\n今回の展示では、ヨルダンパビリオンと同様のタペストリーにアラビア文字が投影され、お客様がたたく火打ち石の音に反応して日本語に代わるインタラクティブな展示を再現し、阿波弁やすだちくんが登場するなど、徳島らしさも追加されたものとなっております。\n万博で生まれたヨルダンとのつながり、ヨルダンの文化や国際交流の魅力をぜひ感じてください。\n \n      ",
+      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/10/チラシデータ_page-0001-725x1024.jpg",
+      "price": null,
+      "contact": null,
+      "source_url": "https://asutamuland.jp/events/event/18930/",
+      "source_type": "web",
+      "venue_name": "子ども科学館 常設展示場ロビー",
+      "status": null,
+      "body": "時間: 9：30～16：30(12月の夜間開館中は9：30～20：30)\n備考: 参加費：常設展示の観覧券が必要",
+      "tags": {
+        "type": "other",
+        "genres": [
+          "culture"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "たっぷりプラネ☆『大解明！オリオン座のすがた』",
+      "date_from": "2026-12-01",
+      "date_to": "2027-02-28",
+      "open_time": null,
+      "start_time": "15:40",
+      "end_time": "16:30",
+      "description": "\r\n        知っているつもりのオリオン座には、知らない世界がいっぱい！ 神話の物語から星の誕生まで、冬の星空に隠されたさまざまなひみつをたっぷり紹介します。\n\n※土曜日の開催はございません。\n※12/6(日)、2/14(日)、2/21(日)は特別投映のため、開催がございません。\n※その他、イベントや特別投映の実施により、内容が急遽変更される可能性がございます。予めご了承ください。\n      ",
+      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/11/1-1.jpg",
+      "price": null,
+      "contact": null,
+      "source_url": "https://asutamuland.jp/events/event/19160/",
       "source_type": "web",
       "venue_name": "プラネタリウム",
       "status": null,
-      "body": "時間: 13：00～13：50\n備考:",
+      "body": "時間: 15:40～16:30 ※土曜日の開催はございません。 ※12/6(日)、2/14(日)、2/21(日)は特別投映のため、開催がございません。 ※その他、イベントや特別投映の実施により、内容が急遽変更される可能性がございます。予めご了承ください。\n備考: 参加費：プラネタリウム観覧券が必要 ※投映スケジュールは変更になる場合がありますので、事前にお問い合わせください。",
       "tags": {
-        "type": "workshop",
+        "type": "other",
         "genres": [],
         "flags": [
           "weekend"
@@ -60,7 +184,7 @@
       "open_time": null,
       "start_time": null,
       "end_time": null,
-      "description": "\r\n        子どもから大人まで楽しめる日本最大規模のAIエージェント体験展示！\n目の前に大きく現れるAIエージェントとお話しながら、未来のくらしと、それを支える科学技術について楽しく学び、考えてみよう！\n\n \n\nこれは「つなぐAI」エイリン。エイリンは、人・情報・地域・未来をつなぐAIキャラクターとして制作されました。\nAIやロボット、通信技術など、科学技術の進化により、私たちの暮らしや社会は大きく変化しています。\nエイリンは、科学技術によって生まれる人・情報・地域・未来のさまざまな「つながり」を象徴するキャラクターです。\nエイリンとの対話を通じて、身近な科学技術から未来のくらしまでを楽しく紹介し、「科学技術によって未来はどう変わるのか」「自分ならどんな未来にしたいのか」を考えるきっかけをつくりましょう。\n\n \n■協力：エイドコード株式会社・国立大学法人徳島大学\n \n■展示期間：2026/9/19～2027/3/28\n■時　　間：(9月・10月・11月・1月・2月・3月)9：30～16：30／(12月)9：30～20：30\n■会　　場：子ども科学館 常設展示場 科学技術と人間ブ",
+      "description": "\r\n        子どもから大人まで楽しめる日本最大規模のAIエージェント体験展示！\n目の前に大きく現れるAIエージェントとお話しながら、未来のくらしと、それを支える科学技術について楽しく学び、考えてみよう！\n\n \n\nこれは「つなぐAI」エイリン。エイリンは、人・情報・地域・未来をつなぐAIキャラクターとして制作されました。\nAIやロボット、通信技術など、科学技術の進化により、私たちの暮らしや社会は大きく変化しています。\nエイリンは、科学技術によって生まれる人・情報・地域・未来のさまざまな「つながり」を象徴するキャラクターです。\nエイリンとの対話を通じて、身近な科学技術から未来のくらしまでを楽しく紹介し、「科学技術によって未来はどう変わるのか」「自分ならどんな未来にしたいのか」を考えるきっかけをつくりましょう。\n\n \n■協力：エイドコード株式会社・国立大学法人徳島大学\n \n■展示期間：2026/9/19～2027/3/28\n■時　　間：9：30～16：30\n■会　　場：子ども科学館 常設展示場 科学技術と人間ブース\n      ",
       "image_url": "https://asutamuland.jp/wp-content/uploads/2026/09/IMG_2997-768x1024.jpg",
       "price": null,
       "contact": null,
@@ -68,7 +192,7 @@
       "source_type": "web",
       "venue_name": "子ども科学館 常設展示場 科学技術と人間ブース",
       "status": null,
-      "body": "時間: (9月・10月・11月・1月・2月・3月)9：30～16：30 (12月)9：30～20：30\n備考: 参加費：常設展示の観覧券が必要",
+      "body": "時間: 9：30～16：30\n備考: 参加費：常設展示の観覧券が必要",
       "tags": {
         "type": "other",
         "genres": [],
@@ -78,45 +202,21 @@
       }
     },
     {
-      "title": "体験工房「ビーズアクセサリー」",
-      "date_from": "2026-09-01",
-      "date_to": "2026-09-29",
+      "title": "明日多夢子ども会社",
+      "date_from": "2026-10-25",
+      "date_to": "2027-03-14",
       "open_time": null,
-      "start_time": "10:30",
-      "end_time": "12:00",
-      "description": "\r\n        自分だけのビーズアクセサリーを作ろう！\n\n☝　めじるしアクセサリー\n \n\n☝　ビーズブレスレット\n \nビーズブレスレットとめじるしアクセサリーの２種類から選べるよ！\n自分だけのビーズアクセサリーを作ろう！\n \n※材料は十分ご用意しておりますが、在庫がなくなり次第終了します。\n※９月は３日、１０日、１７日の毎週木曜日、体験工房は休館いたします。（２４日は休園日）\n※１２日（土）は申込制教室開催のため体験工房メニューは実施いたしません。\n      ",
-      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/08/めじるしアクセサリー.png",
-      "price": null,
-      "contact": null,
-      "source_url": "https://asutamuland.jp/events/event/18531/",
-      "source_type": "web",
-      "venue_name": "体験工房",
-      "status": null,
-      "body": "時間: 平 日／10:30～12:00、13:00～16:00（受付は各回終了30分前まで） 土日祝／10:00～16:30（受付は16:00まで） ※９月は３日、１０日、１７日の毎週木曜日、体験工房は休館いたします。（２４日は休園日） ※１２日（土）は申込制教室開催のため体験工房メニューは実施いたしません。\n備考:",
-      "tags": {
-        "type": "workshop",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "「エコみらいとくしま」親子ふれあい学習INあすたむらんど",
-      "date_from": "2026-09-27",
-      "date_to": "2026-09-27",
-      "open_time": null,
-      "start_time": "11:00",
+      "start_time": null,
       "end_time": null,
-      "description": "\r\n        大空へはばたけ！巨大シャボン玉🫧\n 事前申込期間は終了いたしました。当日先着順にて受付いたします。 \n\n\n*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\" data-turn-id=\"request-WEB:1e918d39-9474-40fa-bb71-467898b7240b-2\" data-turn-id-container=\"request-WEB:1e918d39-9474-40fa-bb71-467898b7240b-2\" data-testid=\"conversation-turn-6\" data-scroll-anchor=\"false\" data-turn=\"ass",
-      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/06/エコみらいとくしま.png",
+      "description": "\r\n         申込締切：応募を締め切りいたしました。 \n\n\n\n▲募集チラシをPDFで見る\n \n１０月２５日（日）１１月２２日（日）１２月６日（日）",
+      "image_url": "https://asutamuland.jp/wp-content/uploads/2025/08/子ども会社紹介①-01.jpg",
       "price": null,
       "contact": null,
-      "source_url": "https://asutamuland.jp/events/event/18108/",
+      "source_url": "https://asutamuland.jp/events/event/14256/",
       "source_type": "web",
-      "venue_name": "子ども科学館 多目的ホール、屋外芝生エリア ※雨天時は会場が変更となる場合があります。",
+      "venue_name": "あすたむらんど徳島 管理棟大会議室",
       "status": null,
-      "body": "時間: ①11:00～ ②14:00～\n備考: 無料 【事前申込期間は終了いたしました。当日先着順にて受付いたします。】 ■定員：各回 40名まで ■対象：小学生以上とその保護者",
+      "body": "時間: 令和８年１０月２５日・１１月２２日・１２月６日 令和９年１月２４日・２月２１日・３月７日・３月１４日（全７回） 午後１時から午後３時３０分まで\n備考: 申込締切：申し込みを締め切りいたしました。 ■参加費：無料 ■対 象：小学３年生から中学２年生 ■採用人数：20名程度 【お願い】 ・イベント内容は予告なく変更となる場合があります。あらかじめご了承ください。 ・本イベントは参加者がアイデアを出して商品を企画し、協力企業がその商品を製造します。参加者による調理はありません。",
       "tags": {
         "type": "other",
         "genres": [
@@ -125,106 +225,6 @@
         "flags": [
           "weekend",
           "family"
-        ]
-      }
-    },
-    {
-      "title": "全日本小中学生ロボット選手権２０２６　四国地区予選　中学生の部",
-      "date_from": "2026-06-28",
-      "date_to": "2026-11-01",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "\r\n         申込を締め切りいたしました \n▼日程\n①6月28日（日）　組立講習・ルール説明会 　13：00～15：00\n今年の競技ルールの説明を行います。ロボット競技初心者の方でも，組立講習会でロボットの組み立てのサポートを行います！（当日キットの配付がありますので必ずご参加ください）\n②8月2日（日）　競技練習会\n③9月6日（日）　競技練習会\n本番と同様のコートで，競技練習会を開催！\n④11月1日（日）　小学生の部　四国地区予選会（予定）13:00~16:00\n自分で改良・改善したロボットで競技大会にチャレンジ！\n \n対象：中学生（定員20名）\n \n【注意事項】\n・組立講習・ルール説明会および予選会には必ずご参加ください。\n★初回のロボット組立講習会に参加いただけない方は、以降のロボット選手権関連のイベントに参加することができなくなります。\n・募集定員が超過した場合は抽選を行います。\n      ",
-      "image_url": "https://asutamuland.jp/wp-content/themes/asutamuland/img/cmn/arrow_nav01.svg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://asutamuland.jp/events/event/17677/",
-      "source_type": "web",
-      "venue_name": "あすたむらんど徳島",
-      "status": null,
-      "body": "時間: \n備考: 対象：中学生（定員20名） 申込締切日：申込を締め切りいたしました 【注意事項】 ・組立講習・ルール説明会および予選会には必ずご参加ください。 ・募集定員が超過した場合は抽選を行います。",
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "全日本小中学生ロボット選手権２０２６　四国地区予選　小学生の部",
-      "date_from": "2026-06-27",
-      "date_to": "2026-10-31",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "\r\n        申込を締め切りいたしました。\n▼日程\n①6月27日（土）　　組立講習・ルール説明会\n②8月2日（日）　競技練習会\n③9月6日（日）　競技練習会\n本番と同様のコートで，競技練習会を開催！\n④10月31日（土）　小学生の部　四国地区予選会（予定）13:00~16:00\n自分で改良・改善したロボットで競技大会にチャレンジ！\n \n対象：小学生（定員20名）\n \n【注意事項】\n・組立講習・ルール説明会および予選会には必ずご参加ください。\n・募集定員が超過した場合は抽選を行います。\n      ",
-      "image_url": "https://asutamuland.jp/wp-content/themes/asutamuland/img/cmn/arrow_nav01.svg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://asutamuland.jp/events/event/17675/",
-      "source_type": "web",
-      "venue_name": "あすたむらんど徳島",
-      "status": null,
-      "body": "時間: \n備考: 対象：小学生（定員20名） 申込締め切りました 【注意事項】 ・組立講習・ルール説明会および予選会には必ずご参加ください。 ・募集定員が超過した場合は抽選を行います。",
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "たっぷりプラネ☆『大解明！北極星のすがた』",
-      "date_from": "2026-09-01",
-      "date_to": "2026-11-30",
-      "open_time": null,
-      "start_time": "15:40",
-      "end_time": "16:30",
-      "description": "\r\n        北の空の中心で輝く星の移り変わりを見てみよう！\n\n      ",
-      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/08/『大解明！北極星のすがた』.jpg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://asutamuland.jp/events/event/17176/",
-      "source_type": "web",
-      "venue_name": "プラネタリウム",
-      "status": null,
-      "body": "時間: 15:40～16:30 ※土曜日の開催はございません。 ※9/21(月・祝)は番組を変更し、「星空と音楽の時間～昭和歌謡曲～」をお送りいたします。 ※その他、イベントや特別投映の実施により、内容が急遽変更される可能性がございます。予めご了承ください。\n備考: プラネタリウム観覧券が必要 ※投映スケジュールは変更になる場合がありますので、事前にお問い合わせください。",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "【参加者募集】「“伝わる”をデザインするイベントクリエイター育成講座」",
-      "date_from": "2026-09-06",
-      "date_to": "2026-12-13",
-      "open_time": null,
-      "start_time": "13:30",
-      "end_time": "15:30",
-      "description": "\r\n        「イベントを企画してみたい！」\n「子どもたちを楽しませるイベントをつくってみたい！」\nそんな高校生・大学生・専門学校生の皆さんを対象に、実践型の育成講座を開催します。\n\n本講座では、イベント企画の考え方やチームでのアイデアづくり、広報・チラシ作成などを学びながら、科学イベントをゼロから企画します。最終回には、受講生自身が企画したイベントを、科学館で実際に来館者へ実施します。\n企画力やコミュニケーション力、広報力など、学校生活や将来の進学・就職にも役立つ実践的なスキルを身に付けることができる講座です。\nこんな人におすすめ！\nイベント企画や運営に興味がある\n子どもと関わる活動をしてみたい\n科学館や教育に興味がある\n仲間と一緒に何かをつくり上げたい\n将来に活かせる経験を積みたい\n開催日程\n第1回　9月6日（日）13:30～15:30\n「イベントを企画してみよう！」\n第2回　10月25日（日）13:30～15:30\n「体験をデザインしよう！」\n第3回　12月13日（日）13:00～16:30\n「科学館でイベントを実施しよう！」\n▶申込みはこちらから！\nあなたのアイデアが、科",
-      "image_url": "https://asutamuland.jp/wp-content/uploads/2026/07/伝わる_青少年講座チラシ_pages-to-jpg-0001.jpg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://asutamuland.jp/events/event/18232/",
-      "source_type": "web",
-      "venue_name": "第1・2回：とくぎんトモニプラザ 大会議室 第3回：徳島県立あすたむらんど子ども科学館",
-      "status": null,
-      "body": "時間: 第1回 9月6日（日）13:30～15:30 「イベントを企画してみよう！」 第2回 10月25日（日）13:30～15:30 「体験をデザインしよう！」 第3回 12月13日（日）13:00～16:30 「科学館でイベントを実施しよう！」\n備考: 【参加費】無料 【対象】 高校生・大学生・専門学校生、地域活動やイベント運営に興味のある若者 【定員】 各回30～40名程度（先着順）",
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "weekend"
         ]
       }
     }

@@ -1,11 +1,11 @@
 {
   "venue_id": "highstaff_hall",
-  "last_success_at": "2026-09-27",
+  "last_success_at": "2026-12-26",
   "events": [
     {
-      "title": "第44回観音寺映画鑑賞会「てっぺんの向こうにあなたがいる」",
-      "date_from": "2026-10-04",
-      "date_to": "2026-10-04",
+      "title": "【予定枚数終了】劇団四季ミュージカル「コーラスライン」",
+      "date_from": "2027-01-17",
+      "date_to": "2027-01-17",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -13,126 +13,24 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://www.kanon-kaikan.jp/event/2026/970.html",
+      "source_url": "https://www.kanon-kaikan.jp/event/2027/984.html",
       "source_type": null,
       "venue_name": null,
       "status": null,
       "body": null,
       "tags": {
-        "type": "screening",
+        "type": "performance",
         "genres": [
           "theater"
         ],
         "flags": [
-          "weekend"
+          "weekend",
+          "sold_out"
         ]
       }
     },
     {
-      "title": "古澤巖 ヴァイオリンの午後",
-      "date_from": "2026-11-01",
-      "date_to": "2026-11-01",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kanon-kaikan.jp/event/2026/971.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "久末 航 ピアノ・リサイタル",
-      "date_from": "2026-11-22",
-      "date_to": "2026-11-22",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kanon-kaikan.jp/event/2026/968.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "久末 航 ピアノ・リサイタル【18歳以下無料招待】",
-      "date_from": "2026-11-22",
-      "date_to": "2026-11-22",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kanon-kaikan.jp/event/2026/969.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "横山だいすけ My Songs Concert",
-      "date_from": "2026-12-13",
-      "date_to": "2026-12-13",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.kanon-kaikan.jp/event/2026/976.html",
-      "source_type": null,
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music",
-          "nature"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "音楽のひろば～ピアノ・リレーコンサート～",
+      "title": "【申込定員に達しました】音楽のひろば～ピアノ・リレーコンサート～",
       "date_from": "2027-01-24",
       "date_to": "2027-01-24",
       "open_time": null,
@@ -154,6 +52,112 @@
         ],
         "flags": [
           "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第46回観音寺映画鑑賞会「ゴッドマザー」コシノアヤコの生涯",
+      "date_from": "2027-02-06",
+      "date_to": "2027-02-06",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kanon-kaikan.jp/event/2027/1017.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "screening",
+        "genres": [
+          "theater"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "宮田 大 チェロデュオ＆ピアノ・コンサート",
+      "date_from": "2027-02-21",
+      "date_to": "2027-02-21",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kanon-kaikan.jp/event/2027/994.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "宝くじおしゃべり音楽館",
+      "date_from": "2027-02-28",
+      "date_to": "2027-02-28",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kanon-kaikan.jp/event/2027/1008.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "観音寺こどもミュージカル「さぬき マジカルミステリーツアー」",
+      "date_from": "2027-03-14",
+      "date_to": "2027-03-14",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://www.kanon-kaikan.jp/event/2027/1019.html",
+      "source_type": null,
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "theater",
+          "kids"
+        ],
+        "flags": [
+          "weekend",
+          "family"
         ]
       }
     }

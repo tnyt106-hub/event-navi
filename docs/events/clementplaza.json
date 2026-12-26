@@ -1,12 +1,12 @@
 {
   "venue_id": "clementplaza",
   "venue_name": "徳島駅クレメントプラザ",
-  "last_success_at": "2026-09-27",
+  "last_success_at": "2026-12-26",
   "events": [
     {
-      "title": "初登場！ギンザプティカスタ！",
-      "date_from": "2026-10-02",
-      "date_to": "2026-10-12",
+      "title": "四国ブリックランド★レゴブロック★登場♪",
+      "date_from": "2026-01-09",
+      "date_to": "2026-01-11",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -14,11 +14,11 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://clementplaza.com/event/detail/310",
+      "source_url": "https://clementplaza.com/event/detail/361",
       "source_type": "web",
       "venue_name": "徳島駅クレメントプラザ",
       "status": null,
-      "body": "開催期間: 10月02日〜10月12日",
+      "body": "開催期間: 01月09日〜01月11日",
       "tags": {
         "type": "other",
         "genres": [],
@@ -28,9 +28,9 @@
       }
     },
     {
-      "title": "「名探偵コナン 謎解きチャレンジ」開催！",
-      "date_from": "2026-10-18",
-      "date_to": "2026-10-18",
+      "title": "井筒八ッ橋登場♪",
+      "date_from": "2026-01-04",
+      "date_to": "2026-01-12",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -38,14 +38,40 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://clementplaza.com/event/detail/309",
+      "source_url": "https://clementplaza.com/event/detail/360",
       "source_type": "web",
       "venue_name": "徳島駅クレメントプラザ",
       "status": null,
-      "body": "開催期間: 10月18日",
+      "body": "開催期間: 01月04日〜01月12日",
       "tags": {
         "type": "other",
         "genres": [],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "【11/25追記】とくしま食べて！吞んで！応援キャンペーンご利用可能店",
+      "date_from": "2026-10-01",
+      "date_to": "2026-12-31",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://clementplaza.com/event/detail/318",
+      "source_type": "web",
+      "venue_name": "徳島駅クレメントプラザ",
+      "status": null,
+      "body": "開催期間: 10月01日〜12月31日",
+      "tags": {
+        "type": "other",
+        "genres": [
+          "food"
+        ],
         "flags": [
           "weekend"
         ]
@@ -53,8 +79,8 @@
     },
     {
       "title": "JR四国SCポイント★ポイントアップデーご案内",
-      "date_from": "2026-09-25",
-      "date_to": "2026-09-27",
+      "date_from": "2026-01-02",
+      "date_to": "2026-01-03",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -62,11 +88,11 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://clementplaza.com/event/detail/308",
+      "source_url": "https://clementplaza.com/event/detail/351",
       "source_type": "web",
       "venue_name": "徳島駅クレメントプラザ",
       "status": null,
-      "body": "開催期間: 09月25日〜09月27日",
+      "body": "開催期間: 01月02日〜01月03日",
       "tags": {
         "type": "other",
         "genres": [],
@@ -76,9 +102,9 @@
       }
     },
     {
-      "title": "大阪鶴橋キムチ登場♪",
-      "date_from": "2026-09-25",
-      "date_to": "2026-09-30",
+      "title": "花神楽パンダ焼き登場♪",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-31",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -86,11 +112,62 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://clementplaza.com/event/detail/302",
+      "source_url": "https://clementplaza.com/event/detail/357",
       "source_type": "web",
       "venue_name": "徳島駅クレメントプラザ",
       "status": null,
-      "body": "開催期間: 09月25日〜09月30日",
+      "body": "開催期間: 12月26日〜12月31日",
+      "tags": {
+        "type": "other",
+        "genres": [
+          "nature"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "JR四国SCポイント会員様限定！紅白餅つかみどり！！",
+      "date_from": "2026-01-02",
+      "date_to": "2026-01-03",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://clementplaza.com/event/detail/352",
+      "source_type": "web",
+      "venue_name": "徳島駅クレメントプラザ",
+      "status": null,
+      "body": "開催期間: 01月02日〜01月03日",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "limited",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "年の初めの運試し！お年玉キャンペーン☆",
+      "date_from": "2026-01-02",
+      "date_to": "2026-01-17",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": null,
+      "source_url": "https://clementplaza.com/event/detail/353",
+      "source_type": "web",
+      "venue_name": "徳島駅クレメントプラザ",
+      "status": null,
+      "body": "開催期間: 01月02日〜01月17日",
       "tags": {
         "type": "other",
         "genres": [],
@@ -100,9 +177,9 @@
       }
     },
     {
-      "title": "クレメントオータム～秋の味覚フェア～",
-      "date_from": "2026-09-07",
-      "date_to": "2026-10-30",
+      "title": "JR四国SCポイント還元キャンペーン！",
+      "date_from": "2026-01-04",
+      "date_to": "2026-01-24",
       "open_time": null,
       "start_time": null,
       "end_time": null,
@@ -110,39 +187,17 @@
       "image_url": null,
       "price": null,
       "contact": null,
-      "source_url": "https://clementplaza.com/event/detail/305",
+      "source_url": "https://clementplaza.com/event/detail/355",
       "source_type": "web",
       "venue_name": "徳島駅クレメントプラザ",
       "status": null,
-      "body": "開催期間: 09月07日〜10月30日",
+      "body": "開催期間: 01月04日〜01月24日",
       "tags": {
-        "type": "business",
+        "type": "other",
         "genres": [],
         "flags": [
           "weekend"
         ]
-      }
-    },
-    {
-      "title": "TAX FREE SHOP",
-      "date_from": "2026-04-29",
-      "date_to": "2026-04-29",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": null,
-      "source_url": "https://clementplaza.com/event/detail/131",
-      "source_type": "web",
-      "venue_name": "徳島駅クレメントプラザ",
-      "status": null,
-      "body": "開催期間: 04月29日",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": []
       }
     }
   ]

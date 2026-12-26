@@ -1,331 +1,74 @@
 {
   "venue_id": "awagin-hall",
-  "last_success_at": "2026-09-27",
+  "last_success_at": "2026-12-26",
   "events": [
     {
-      "title": "第51回徳島県音楽協会コンサート",
-      "date_from": "2026-10-04",
-      "date_to": "2026-10-04",
+      "title": "第45期徳島県シルバー大学校",
+      "date_from": "2027-01-08",
+      "date_to": "2027-01-08",
       "open_time": null,
-      "start_time": "13:30",
+      "start_time": "10:00",
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "自由席 1,000円",
+      "price": "受講生 無料",
       "contact": null,
       "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
       "source_type": "web",
       "venue_name": "あわぎんホール",
       "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 徳島県音楽協会 090-4784-3059（事務局 石本）",
+      "body": "会場: ホール（1階）\nお問合せ先: 徳島県社会福祉協議会アクティブシニア活躍推進センター 088-655-5080",
       "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第19回民踊大会",
-      "date_from": "2026-10-07",
-      "date_to": "2026-10-07",
-      "open_time": null,
-      "start_time": "13:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 徳島市民踊協会 080-3922-1719",
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
+        "type": "other",
+        "genres": [],
         "flags": [
           "free"
         ]
       }
     },
     {
-      "title": "新舞踊発表会 舞友の集い",
-      "date_from": "2026-10-10",
-      "date_to": "2026-10-10",
+      "title": "PTNA徳島支部 第50回ピティナ・ピアノコンペティション入賞記念コンサート",
+      "date_from": "2027-01-10",
+      "date_to": "2027-01-30",
       "open_time": null,
       "start_time": "11:00",
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "無料",
+      "price": "徳島支部会員 無料 一般 800円",
       "contact": null,
       "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
       "source_type": "web",
       "venue_name": "あわぎんホール",
       "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 舞友の会 088-642-1909",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第56回邦楽大会",
-      "date_from": "2026-10-11",
-      "date_to": "2026-10-11",
-      "open_time": null,
-      "start_time": "12:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 徳島県邦楽協会 088-675-0101（遠藤）",
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "田尻洋一ピアノリサイタル「皇帝」",
-      "date_from": "2026-10-12",
-      "date_to": "2026-10-12",
-      "open_time": null,
-      "start_time": "14:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "自由席 3,000円 当日 500円増 ※未就学児の入場不可",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 徳島新聞社事業部 088-655-7331",
+      "body": "会場: ホール（1階）\nお問合せ先: 一社)全日本ピアノ指導者協会徳島支部 090-9774-2522（錦織）",
       "tags": {
         "type": "performance",
         "genres": [
           "music"
         ],
         "flags": [
+          "free",
           "paid"
         ]
       }
     },
     {
-      "title": "令和8年度高野山真言宗四国地区特別伝道大会",
-      "date_from": "2026-10-16",
-      "date_to": "2026-10-16",
-      "open_time": null,
-      "start_time": "12:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "参加志納金 1,000円 ※要申込（当日受付あり）",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 高野山真言宗徳島宗務支所 088-626-4644",
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports",
-          "nature"
-        ],
-        "flags": [
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "マチ★アソビVol.31",
-      "date_from": "2026-10-17",
-      "date_to": "2026-10-17",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "未定",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: NPO法人マチ★アソビ",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第77回日本学校農業クラブ全国大会（令和8年度南四国大会）",
-      "date_from": "2026-10-20",
-      "date_to": "2026-10-20",
-      "open_time": null,
-      "start_time": "12:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 第77回日本学校農業クラブ全国大会 (令和8年度南四国大会)実行委員会 088-676-0029",
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "饗宴 徳島の洋舞 徳島公演",
-      "date_from": "2026-10-24",
-      "date_to": "2026-10-24",
-      "open_time": null,
-      "start_time": "14:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "一般指定席 4,000円 U-25指定席 2,000円 当日 各500円増 ※3歳以下の入場不可",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: （公財）徳島県文化振興財団 088-622-8121（あわぎんホール）",
-      "tags": {
-        "type": "performance",
-        "genres": [],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "饗宴 徳島の洋舞 脇町公演",
-      "date_from": "2026-10-25",
-      "date_to": "2026-10-25",
-      "open_time": null,
-      "start_time": "14:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "自由席 2,000円 当日 500円増 ※3歳以下の入場不可 会場：脇町劇場オデオン座",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: （公財）徳島県文化振興財団 088-622-8121（あわぎんホール）",
-      "tags": {
-        "type": "performance",
-        "genres": [],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "徳島市シニアクラブ連合会 芸能大会",
-      "date_from": "2026-10-26",
-      "date_to": "2026-10-30",
+      "title": "第32回徳島県合唱アンサンブルコンテスト",
+      "date_from": "2027-01-11",
+      "date_to": "2027-01-11",
       "open_time": null,
       "start_time": "10:00",
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "無料",
+      "price": "一般 無料 ※未就学児の入場不可",
       "contact": null,
       "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
       "source_type": "web",
       "venue_name": "あわぎんホール",
       "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 徳島市シニアクラブ連合会 088-625-4358（9:30～15:00）",
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "第30回水シンポジウム2026inとくしま",
-      "date_from": "2026-10-27",
-      "date_to": "2026-10-27",
-      "open_time": null,
-      "start_time": "13:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 「第30回水シンポジウム2026inとくしま」実行委員会 088-621-2625（徳島県県土整備部河川政策課）",
-      "tags": {
-        "type": "lecture",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "令和8年度とくしま健康福祉のつどい",
-      "date_from": "2026-10-29",
-      "date_to": "2026-10-29",
-      "open_time": null,
-      "start_time": "10:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 徳島県 088-621-2208（健康寿命推進課 健康プロジェクト担当）",
+      "body": "会場: ホール（1階）\nお問合せ先: 徳島県合唱連盟 090-2824-5006（事務局 大井）",
       "tags": {
         "type": "other",
         "genres": [],
@@ -335,150 +78,215 @@
       }
     },
     {
-      "title": "第45回徳島県高等学校総合文化祭 日本音楽・郷土芸能・吟詠剣詩舞部門",
-      "date_from": "2026-10-31",
-      "date_to": "2026-10-31",
-      "open_time": null,
-      "start_time": "13:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: ホール（1階）\nお問合せ先: 徳島県高等学校文化連盟 088-611-4111",
-      "tags": {
-        "type": "festival",
-        "genres": [
-          "culture",
-          "music"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第80回記念徳島県美術展 【1期】日本画・洋画・立体（彫刻）",
-      "date_from": "2026-10-07",
-      "date_to": "2026-10-07",
-      "open_time": null,
-      "start_time": "09:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "大展示室／A展示室／B展示室 一般 前売 800円 当日 1,000円 ※高校生以下無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: 展示室（2・3階）\nお問合せ先: 徳島県美術家協会 088-655-7331（徳島県美術展事務局（徳島新聞社事業部内））",
-      "tags": {
-        "type": "other",
-        "genres": [
-          "art"
-        ],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "第80回記念徳島県美術展 【2期】写真・美術工芸・デザイン",
-      "date_from": "2026-10-14",
-      "date_to": "2026-10-19",
-      "open_time": null,
-      "start_time": "09:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "大展示室／A展示室／B展示室 一般 前売 800円 当日 1,000円 ※高校生以下無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: 展示室（2・3階）\nお問合せ先: 徳島県美術家協会 088-655-7331（徳島県美術展事務局（徳島新聞社事業部内））",
-      "tags": {
-        "type": "other",
-        "genres": [
-          "art",
-          "culture"
-        ],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "第80回記念徳島県美術展 【3期】書道",
-      "date_from": "2026-10-21",
-      "date_to": "2026-10-26",
-      "open_time": null,
-      "start_time": "09:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "大展示室／A展示室／B展示室 一般 前売 800円 当日 1,000円 ※高校生以下無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: 展示室（2・3階）\nお問合せ先: 徳島県美術家協会 088-655-7331（徳島県美術展事務局（徳島新聞社事業部内））",
-      "tags": {
-        "type": "other",
-        "genres": [
-          "art"
-        ],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "第75回県華道展",
-      "date_from": "2026-10-31",
-      "date_to": "2026-10-03",
-      "open_time": null,
-      "start_time": "10:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "大展示室／A展示室／B展示室 一般 前売（前・後期セット）1,000円 当日 700円",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: 展示室（2・3階）\nお問合せ先: 徳島県華道連盟 088-655-7331（徳島新聞社事業部）",
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "paid",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "歴史文化俱楽部市民公開講演会「橋は語る-徳島とロンドンの橋をめぐって」",
-      "date_from": "2026-10-02",
-      "date_to": "2026-10-02",
+      "title": "オペラ徳島 第23回公演 ジュゼッペ・ヴェルディ作曲 オペラ「仮面舞踏会」全3幕 （イタリア語・日本語字幕付き）",
+      "date_from": "2027-01-17",
+      "date_to": "2027-01-17",
       "open_time": null,
       "start_time": "13:30",
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": "入場無料",
+      "price": "指定席 完売 自由席 4,000円 学生自由席（高校生まで）2,000円 ※当日 500円増 ※未就学児の入場不可",
+      "contact": null,
+      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
+      "source_type": "web",
+      "venue_name": "あわぎんホール",
+      "status": null,
+      "body": "会場: ホール（1階）\nお問合せ先: (特非)オペラ徳島 090-6287-8823（事務局）",
+      "tags": {
+        "type": "performance",
+        "genres": [],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第6回名西高校フェスティバル",
+      "date_from": "2027-01-23",
+      "date_to": "2027-01-23",
+      "open_time": null,
+      "start_time": "13:30",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "一般 無料",
+      "contact": null,
+      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
+      "source_type": "web",
+      "venue_name": "あわぎんホール",
+      "status": null,
+      "body": "会場: ホール（1階）\nお問合せ先: 徳島県立名西高等学校 088-674-2151",
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第47回部落解放・人権徳島地方研究集会",
+      "date_from": "2027-01-26",
+      "date_to": "2027-01-26",
+      "open_time": null,
+      "start_time": "13:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "一般・関係者 参加券 3,000円（当日券あり）",
+      "contact": null,
+      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
+      "source_type": "web",
+      "venue_name": "あわぎんホール",
+      "status": null,
+      "body": "会場: ホール（1階）\nお問合せ先: 部落解放・人権徳島地方研究集会実行委員会 088-655-4105",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "第55回徳島市芸術祭 芸能祭",
+      "date_from": "2027-01-31",
+      "date_to": "2027-01-10",
+      "open_time": null,
+      "start_time": "11:30",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "自由席 900円",
+      "contact": null,
+      "source_url": "https://kyoubun.or.jp/moyoshi/1.html",
+      "source_type": "web",
+      "venue_name": "あわぎんホール",
+      "status": null,
+      "body": "会場: ホール（1階）\nお問合せ先: 徳島市文化協会 088-626-0408",
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "令和8年度 第77回徳島県書初め書道展覧会",
+      "date_from": "2027-01-16",
+      "date_to": "2027-01-16",
+      "open_time": null,
+      "start_time": "09:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "B展示室 一般 無料",
+      "contact": null,
+      "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
+      "source_type": "web",
+      "venue_name": "あわぎんホール",
+      "status": null,
+      "body": "会場: 展示室（2・3階）\nお問合せ先: 徳島県書道協会 088-686-4577（鳴門渦潮高等学校 木内理映子）",
+      "tags": {
+        "type": "exhibition",
+        "genres": [
+          "art"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "第6回名西高校フェスティバル",
+      "date_from": "2027-01-22",
+      "date_to": "2027-01-24",
+      "open_time": null,
+      "start_time": "09:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "大展示室／B展示室／A展示室 一般 無料",
+      "contact": null,
+      "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
+      "source_type": "web",
+      "venue_name": "あわぎんホール",
+      "status": null,
+      "body": "会場: 展示室（2・3階）\nお問合せ先: 徳島県立名西高等学校 088-674-2151",
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "大学・短期大学・専門学校 進学ガイダンス",
+      "date_from": "2027-01-25",
+      "date_to": "2027-01-25",
+      "open_time": null,
+      "start_time": "15:45",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "大展示室 一般 無料",
+      "contact": null,
+      "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
+      "source_type": "web",
+      "venue_name": "あわぎんホール",
+      "status": null,
+      "body": "会場: 展示室（2・3階）\nお問合せ先: (株)日本ドリコム 06-6399-0888",
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "徳島県障がい者芸術祭 第32回エナジー",
+      "date_from": "2027-01-30",
+      "date_to": "2027-01-04",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "大展示室／A展示室 一般 無料",
+      "contact": null,
+      "source_url": "https://kyoubun.or.jp/moyoshi/2.html",
+      "source_type": "web",
+      "venue_name": "あわぎんホール",
+      "status": null,
+      "body": "会場: 展示室（2・3階）\nお問合せ先: 徳島新聞社会文化事業団 088-655-7365",
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "歴史文化倶楽部月例講座「蜂須賀十五代ｰ武の伝統と心の継承ｰ」",
+      "date_from": "2027-01-08",
+      "date_to": "2027-01-08",
+      "open_time": null,
+      "start_time": "13:30",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "会員 無料",
       "contact": null,
       "source_url": "https://kyoubun.or.jp/moyoshi/3.html",
       "source_type": "web",
@@ -497,36 +305,9 @@
       }
     },
     {
-      "title": "徳島県歌人クラブ秋季大会",
-      "date_from": "2026-10-03",
-      "date_to": "2026-10-03",
-      "open_time": null,
-      "start_time": "12:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "一般 当日 1,000円 ※学生無料（高校生まで）",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/3.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: 大会議室（4階）\nお問合せ先: 徳島県歌人クラブ 090-4974-2070（松田）",
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
       "title": "第45期徳島県シルバー大学校",
-      "date_from": "2026-10-23",
-      "date_to": "2026-10-23",
+      "date_from": "2027-01-22",
+      "date_to": "2027-01-22",
       "open_time": null,
       "start_time": "10:00",
       "end_time": null,
@@ -541,30 +322,6 @@
       "body": "会場: 大会議室（4階）\nお問合せ先: 徳島県社会福祉協議会 アクティブシニア活躍推進センター 088-655-5080",
       "tags": {
         "type": "other",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "令和8年度危険物取扱者保安講習会",
-      "date_from": "2026-10-27",
-      "date_to": "2026-10-27",
-      "open_time": null,
-      "start_time": "09:15",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "受講者 無料",
-      "contact": null,
-      "source_url": "https://kyoubun.or.jp/moyoshi/3.html",
-      "source_type": "web",
-      "venue_name": "あわぎんホール",
-      "status": null,
-      "body": "会場: 大会議室（4階）\nお問合せ先: (一社)徳島県危険物安全協会連合会 088-653-0399",
-      "tags": {
-        "type": "workshop",
         "genres": [],
         "flags": [
           "free"

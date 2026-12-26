@@ -1,405 +1,19 @@
 {
   "venue_id": "anabuki_arena_kagawa",
-  "last_success_at": "2026-09-27",
+  "last_success_at": "2026-12-26",
   "events": [
     {
-      "title": "プラセール フットサルスクール",
-      "date_from": "2026-09-02",
-      "date_to": "2026-09-02",
-      "open_time": "17:00",
-      "start_time": null,
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "公式サイトにお問い合わせください。",
-      "source_url": "https://kagawa-arena.com/event/1187/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "2026-27 プレシーズンゲーム 香川ファイブアローズ vs 名古屋ダイヤモンドドルフィンズ",
-      "date_from": "2026-09-04",
-      "date_to": "2026-09-04",
-      "open_time": null,
-      "start_time": "19:00",
+      "title": "香川県民の日創設記念式典",
+      "date_from": "2026-12-03",
+      "date_to": "2026-12-03",
+      "open_time": "12:00",
+      "start_time": "12:50",
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": null,
-      "contact": "株式会社ファイブアローズ\r\nメール：t.fivearrows@gmail.com\r\n電話：087-813-7120（平日 10:00～18:00）",
-      "source_url": "https://kagawa-arena.com/event/1441/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "高松みらいフェス2026",
-      "date_from": "2026-09-05",
-      "date_to": "2026-09-05",
-      "open_time": "12:30",
-      "start_time": "13:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "入場無料",
-      "contact": "公益社団法人高松青年会議所 \r\nTEL：087-811-4677（平日10:00〜12:00 / 13:00〜17:00） \r\nE-mail：takamatsu-jc@ca.pikara.ne.jp",
-      "source_url": "https://kagawa-arena.com/event/1502/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "全日本卓球選手権大会(カデットの部)香川県予選会",
-      "date_from": "2026-09-05",
-      "date_to": "2026-09-05",
-      "open_time": "08:00",
-      "start_time": "08:15",
-      "end_time": "18:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": null,
-      "source_url": "https://kagawa-arena.com/event/1397/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "香川県レディース卓球フェスティバル大会",
-      "date_from": "2026-09-06",
-      "date_to": "2026-09-06",
-      "open_time": "08:00",
-      "start_time": "09:00",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "担当：石田\r\n090-4783-0563",
-      "source_url": "https://kagawa-arena.com/event/1372/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "【ディズニー・オン・アイス】日本公演40周年記念 ディズニー・オン・アイス “Let’s Party!”",
-      "date_from": "2026-09-11",
-      "date_to": "2026-09-11",
-      "open_time": "09:45",
-      "start_time": "10:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "プレミアム席￥13,500\r\nSS席￥8,900\r\nS席￥7,900\r\nA席￥5,900\r\n入場条件\r\n※2歳以下のお子様は保護者（大人）1名につき、1名まで膝上鑑賞無料。但しお席が必要な場合は有料。",
-      "contact": "デューク高松 087-822-2520（平日11:00～17:00）",
-      "source_url": "https://kagawa-arena.com/event/1330/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "【ディズニー・オン・アイス】日本公演40周年記念 ディズニー・オン・アイス “Let’s Party!”",
-      "date_from": "2026-09-12",
-      "date_to": "2026-09-12",
-      "open_time": "09:15",
-      "start_time": "10:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "プレミアム席￥13,500\r\nSS席￥8,900\r\nS席￥7,900\r\nA席￥5,900\r\n入場条件\r\n※2歳以下のお子様は保護者（大人）1名につき、1名まで膝上鑑賞無料。但しお席が必要な場合は有料。",
-      "contact": "デューク高松 087-822-2520（平日11:00～17:00）",
-      "source_url": "https://kagawa-arena.com/event/1333/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "【ディズニー・オン・アイス】日本公演40周年記念 ディズニー・オン・アイス “Let’s Party!”",
-      "date_from": "2026-09-13",
-      "date_to": "2026-09-13",
-      "open_time": "09:15",
-      "start_time": "10:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "プレミアム席￥13,500\r\nSS席￥8,900\r\nS席￥7,900\r\nA席￥5,900\r\n入場条件\r\n※2歳以下のお子様は保護者（大人）1名につき、1名まで膝上鑑賞無料。但しお席が必要な場合は有料。",
-      "contact": "デューク高松 087-822-2520（平日11:00～17:00）",
-      "source_url": "https://kagawa-arena.com/event/1334/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [],
-        "flags": [
-          "free",
-          "paid"
-        ]
-      }
-    },
-    {
-      "title": "プラセール フットサルスクール",
-      "date_from": "2026-09-16",
-      "date_to": "2026-09-16",
-      "open_time": "17:00",
-      "start_time": null,
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "公式サイトにお問い合わせください。",
-      "source_url": "https://kagawa-arena.com/event/1188/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "【なにわ男子】なにわ男子 LIVE TOUR 2026 「ND⁵」",
-      "date_from": "2026-09-19",
-      "date_to": "2026-09-21",
-      "open_time": null,
-      "start_time": "13:30",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "ファミリークラブ　\r\nhttps://www.familyclub.jp/",
-      "source_url": "https://kagawa-arena.com/event/1250/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "穴吹カレッジグループ 高松7校合同穴吹祭",
-      "date_from": "2026-09-23",
-      "date_to": "2026-09-23",
-      "open_time": "10:00",
-      "start_time": null,
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "087-823-5500　専門学校穴吹ビューティカレッジ",
-      "source_url": "https://kagawa-arena.com/event/1510/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "festival",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "プラセール フットサルスクール",
-      "date_from": "2026-09-23",
-      "date_to": "2026-09-23",
-      "open_time": "17:00",
-      "start_time": null,
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "公式サイトにお問い合わせください。",
-      "source_url": "https://kagawa-arena.com/event/1307/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "【Mrs. GREEN APPLE】Mrs. GREEN APPLE Ringo Jam Tour “SHADOWS”",
-      "date_from": "2026-09-30",
-      "date_to": "2026-10-01",
-      "open_time": "17:00",
-      "start_time": "18:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "指定席　15,000円(税込)\r\n着席指定席　15,000円(税込)",
-      "contact": "デューク高松 087-822-2520（平日11:00～17:00）",
-      "source_url": "https://kagawa-arena.com/event/1392/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 第2節 香川ファイブアローズ vs ライジングゼファー福岡",
-      "date_from": "2026-10-03",
-      "date_to": "2026-10-04",
-      "open_time": null,
-      "start_time": "14:05",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "株式会社ファイブアローズ\r\nメール：t.fivearrows@gmail.com\r\n電話：087-813-7120（平日 10:00～18:00）",
-      "source_url": "https://kagawa-arena.com/event/1406/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第69回読売旗争奪柔道大会",
-      "date_from": "2026-10-04",
-      "date_to": "2026-10-04",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "高松柔道協会　前田\r\n090-9456ｰ1525",
-      "source_url": "https://kagawa-arena.com/event/1295/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "第21回ステップ21 in 香川",
-      "date_from": "2026-10-06",
-      "date_to": "2026-10-06",
-      "open_time": "09:50",
-      "start_time": "10:00",
-      "end_time": "12:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "ステップ21香川支部　中澤千津子\r\n電話　090-4335-6504",
-      "source_url": "https://kagawa-arena.com/event/1342/",
+      "price": "入場料無料（事前申込・抽選）\r\n※現在応募は締め切られています",
+      "contact": "香川県民の日 創設記念式典事務局 080-1018-7008",
+      "source_url": "https://kagawa-arena.com/event/1618/",
       "source_type": "hybrid_api_scraping",
       "venue_name": null,
       "status": null,
@@ -409,393 +23,6 @@
         "genres": [],
         "flags": [
           "free"
-        ]
-      }
-    },
-    {
-      "title": "プラセール フットサルスクール",
-      "date_from": "2026-10-07",
-      "date_to": "2026-10-07",
-      "open_time": "17:00",
-      "start_time": null,
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "公式サイトにお問い合わせください。",
-      "source_url": "https://kagawa-arena.com/event/1255/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 第3節 香川ファイブアローズ vs 鹿児島レブナイズ",
-      "date_from": "2026-10-10",
-      "date_to": "2026-10-11",
-      "open_time": null,
-      "start_time": "14:05",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "株式会社ファイブアローズ\r\nメール：t.fivearrows@gmail.com\r\n電話：087-813-7120（平日 10:00～18:00）",
-      "source_url": "https://kagawa-arena.com/event/1407/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "NEXUS GROUP Presents 高円宮牌フェンシングワールドカップ2026",
-      "date_from": "2026-10-15",
-      "date_to": "2026-10-18",
-      "open_time": "09:00",
-      "start_time": "09:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "入場無料",
-      "contact": "公益社団法人 日本フェンシング協会　\r\n高円宮牌フェンシングワールドカップ実行委員会\r\nメールアドレス：: org-ptwc@fencing-jpn.jp",
-      "source_url": "https://kagawa-arena.com/event/1543/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "プラセール フットサルスクール",
-      "date_from": "2026-10-21",
-      "date_to": "2026-10-21",
-      "open_time": "17:00",
-      "start_time": null,
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "公式サイトにお問い合わせください。",
-      "source_url": "https://kagawa-arena.com/event/1304/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 第6節 香川ファイブアローズ vs 横浜エクセレンス",
-      "date_from": "2026-10-24",
-      "date_to": "2026-10-25",
-      "open_time": null,
-      "start_time": "15:05",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "株式会社ファイブアローズ\r\nメール：t.fivearrows@gmail.com\r\n電話：087-813-7120（平日 10:00～18:00）",
-      "source_url": "https://kagawa-arena.com/event/1409/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "Crossminton Japan Kagawa Doubles Open 2026",
-      "date_from": "2026-10-24",
-      "date_to": "2026-10-24",
-      "open_time": "09:00",
-      "start_time": "10:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料（大会参加者は受付にて徴収）",
-      "contact": "一般社団法人日本クロスミントン協会\r\n櫻井颯太（sota111114@icloud.com）",
-      "source_url": "https://kagawa-arena.com/event/1279/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "other",
-        "genres": [],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "プラセール フットサルスクール",
-      "date_from": "2026-10-28",
-      "date_to": "2026-10-28",
-      "open_time": "17:00",
-      "start_time": null,
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "公式サイトにお問い合わせください。",
-      "source_url": "https://kagawa-arena.com/event/1256/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "全日本社会人卓球選手権大会",
-      "date_from": "2026-10-30",
-      "date_to": "2026-11-01",
-      "open_time": "08:00",
-      "start_time": "09:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "担当：片岡\r\n090 -2789 -6012",
-      "source_url": "https://kagawa-arena.com/event/1369/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "高松市空手道錬成大会2026",
-      "date_from": "2026-11-01",
-      "date_to": "2026-11-01",
-      "open_time": "09:00",
-      "start_time": "09:30",
-      "end_time": "16:00",
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "090-4509-2977",
-      "source_url": "https://kagawa-arena.com/event/1311/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "free",
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 第8節 香川ファイブアローズ vs 東京ユナイテッドバスケットボールクラブ",
-      "date_from": "2026-11-04",
-      "date_to": "2026-11-04",
-      "open_time": null,
-      "start_time": "13:05",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "株式会社ファイブアローズ\r\nメール：t.fivearrows@gmail.com\r\n電話：087-813-7120（平日 10:00～18:00）",
-      "source_url": "https://kagawa-arena.com/event/1410/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": []
-      }
-    },
-    {
-      "title": "プラセール フットサルスクール",
-      "date_from": "2026-11-04",
-      "date_to": "2026-11-04",
-      "open_time": "17:00",
-      "start_time": null,
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "公式サイトにお問い合わせください。",
-      "source_url": "https://kagawa-arena.com/event/1299/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "プラセール フットサルスクール",
-      "date_from": "2026-11-18",
-      "date_to": "2026-11-18",
-      "open_time": "17:00",
-      "start_time": null,
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "公式サイトにお問い合わせください。",
-      "source_url": "https://kagawa-arena.com/event/1300/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "【BUMP OF CHICKEN】BUMP OF CHICKEN TOUR 2026-2027 Ratio Clavis",
-      "date_from": "2026-11-21",
-      "date_to": "2026-11-22",
-      "open_time": "17:00",
-      "start_time": "18:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "アリーナS指定：16,500円（税込）\r\nスタンドA指定：13,200円（税込）\r\nスタンドA着席指定：13,200円（税込）\r\nスタンドA車椅子指定：13,200円（税込）\r\nスタンドBステージサイド指定：8,800円（税込",
-      "contact": "YUMEBANCHI（岡山）\r\n086-231-3531（平日 12:00～17:00）",
-      "source_url": "https://kagawa-arena.com/event/1374/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "paid",
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "建設フェア四国２０２６ in 高松",
-      "date_from": "2026-11-25",
-      "date_to": "2026-11-26",
-      "open_time": "10:00",
-      "start_time": "10:00",
-      "end_time": null,
-      "description": null,
-      "image_url": null,
-      "price": "無料",
-      "contact": "URL 　https://www.skr.mlit.go.jp/kikaku/shikokukensetsu/fair.html\r\nをご覧ください",
-      "source_url": "https://kagawa-arena.com/event/1419/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "business",
-        "genres": [],
-        "flags": [
-          "free"
-        ]
-      }
-    },
-    {
-      "title": "プラセール フットサルスクール",
-      "date_from": "2026-11-25",
-      "date_to": "2026-11-25",
-      "open_time": "17:00",
-      "start_time": null,
-      "end_time": "21:00",
-      "description": null,
-      "image_url": null,
-      "price": null,
-      "contact": "公式サイトにお問い合わせください。",
-      "source_url": "https://kagawa-arena.com/event/1301/",
-      "source_type": "hybrid_api_scraping",
-      "venue_name": null,
-      "status": null,
-      "body": null,
-      "tags": {
-        "type": "sports",
-        "genres": [
-          "sports"
-        ],
-        "flags": [
-          "night"
         ]
       }
     },
@@ -803,13 +30,13 @@
       "title": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～",
       "date_from": "2026-12-05",
       "date_to": "2026-12-06",
-      "open_time": null,
-      "start_time": null,
+      "open_time": "17:00",
+      "start_time": "18:00",
       "end_time": null,
       "description": null,
       "image_url": null,
-      "price": null,
-      "contact": null,
+      "price": "ステージアラウンド指定席 19,800円\r\nスタンダード指定席 17,800円\r\n注釈付き指定席 14,800円\r\n見切席 11,800円",
+      "contact": "夢番地（岡山）TEL: 086-231-3531\r\n（平日12:00～17:00 ※祝日除く）",
       "source_url": "https://kagawa-arena.com/event/1464/",
       "source_type": "hybrid_api_scraping",
       "venue_name": null,
@@ -821,6 +48,84 @@
           "theater"
         ],
         "flags": [
+          "paid",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "後期日本卓球リーグ入替戦",
+      "date_from": "2026-12-07",
+      "date_to": "2026-12-07",
+      "open_time": "15:00",
+      "start_time": "16:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "百十四銀行 経営企画部 広報グループ\r\n電話番号：087-836-2916\r\n受付可能時間：平日9時～17時",
+      "source_url": "https://kagawa-arena.com/event/1690/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "free"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2026-12-09",
+      "date_to": "2026-12-09",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1568/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "GO by NIPPON SERIES 香川",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-13",
+      "open_time": "09:00",
+      "start_time": "09:30",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "観覧無料（大会への参加は別途エントリー費が必要です）",
+      "contact": "NIPPON SERIES お問い合わせフォーム \r\nhttps://nippon-series.jp/contact",
+      "source_url": "https://kagawa-arena.com/event/1621/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
           "weekend"
         ]
       }
@@ -952,6 +257,31 @@
       }
     },
     {
+      "title": "高松西高西風会同窓会",
+      "date_from": "2027-01-02",
+      "date_to": "2027-01-02",
+      "open_time": "13:00",
+      "start_time": "14:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "当日受付の方　3,000円\r\n事前申込済の方　　0円",
+      "contact": "香川県立高松西高等学校 同窓会「西風会」事務局\r\n高松市鬼無町山口257-1\r\nTEL:087-882-6411",
+      "source_url": "https://kagawa-arena.com/event/1698/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
       "title": "プラセール フットサルスクール",
       "date_from": "2027-01-06",
       "date_to": "2027-01-06",
@@ -972,6 +302,55 @@
         "genres": [
           "sports"
         ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "2027年高松市二十歳のつどい",
+      "date_from": "2027-01-10",
+      "date_to": "2027-01-10",
+      "open_time": "11:30",
+      "start_time": "13:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "【入場料金】無料（2027年高松市二十歳のつどい対象者のみ）",
+      "contact": "高松市教育委員会生涯学習課\r\n087-839-2633",
+      "source_url": "https://kagawa-arena.com/event/1696/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "festival",
+        "genres": [],
+        "flags": [
+          "free",
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "香川ファイブアローズ アカデミー",
+      "date_from": "2027-01-12",
+      "date_to": "2027-01-12",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにてお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1652/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
         "flags": [
           "night"
         ]
@@ -1004,6 +383,80 @@
       }
     },
     {
+      "title": "第1回あなぶき金刀旗争奪剣道大会",
+      "date_from": "2027-01-17",
+      "date_to": "2027-01-17",
+      "open_time": "08:00",
+      "start_time": "09:00",
+      "end_time": "16:30",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "あなぶき金刀旗争奪剣道大会事務局\r\n070-5262-7910　\r\n（平日9:00~17:00)",
+      "source_url": "https://kagawa-arena.com/event/1702/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "香川ファイブアローズ アカデミー",
+      "date_from": "2027-01-18",
+      "date_to": "2027-01-18",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにてお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1692/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "香川ファイブアローズ アカデミー",
+      "date_from": "2027-01-19",
+      "date_to": "2027-01-19",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにてお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1693/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
       "title": "プラセール フットサルスクール",
       "date_from": "2027-01-20",
       "date_to": "2027-01-20",
@@ -1026,6 +479,33 @@
         ],
         "flags": [
           "night"
+        ]
+      }
+    },
+    {
+      "title": "グリンシャーモ香川 Vリーグ西カンファレンス第8節 ホーム戦",
+      "date_from": "2027-01-23",
+      "date_to": "2027-01-24",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "FREE",
+      "contact": "https://grinshamokagawa.com/\r\nグリンシャーモ香川 公式サイト",
+      "source_url": "https://kagawa-arena.com/event/1472/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "free",
+          "weekend"
         ]
       }
     },
@@ -1056,6 +536,54 @@
       }
     },
     {
+      "title": "香川ファイブアローズ アカデミー",
+      "date_from": "2027-01-25",
+      "date_to": "2027-01-25",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにてお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1694/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "香川ファイブアローズ アカデミー",
+      "date_from": "2027-01-26",
+      "date_to": "2027-01-26",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにてお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1695/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
       "title": "プラセール フットサルスクール",
       "date_from": "2027-01-27",
       "date_to": "2027-01-27",
@@ -1077,6 +605,31 @@
           "sports"
         ],
         "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "大人の友活運動会",
+      "date_from": "2027-01-31",
+      "date_to": "2027-01-31",
+      "open_time": "14:30",
+      "start_time": null,
+      "end_time": "18:00",
+      "description": null,
+      "image_url": null,
+      "price": "無料",
+      "contact": "電話：087-862-7100\r\n（株）ナイスタウン",
+      "source_url": "https://kagawa-arena.com/event/1686/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
           "night"
         ]
       }
@@ -1187,6 +740,33 @@
       }
     },
     {
+      "title": "【＆TEAM】2026-2027 ＆TEAM CONCERT TOUR &#8216;Mark on You&#8217;",
+      "date_from": "2027-02-27",
+      "date_to": "2027-02-28",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "■プレミアムシート (アップグレードチケット)\r\n27,500円(税込)\r\n※指定席16,500円＋アップグレードチケット11,000円\r\n※LUNÉ Membership限定\r\n■指定席\r\n16,500円(税込)",
+      "contact": "デューク高松 087-822-2520（平日11:00～17:00）",
+      "source_url": "https://kagawa-arena.com/event/1578/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
       "title": "プラセール フットサルスクール",
       "date_from": "2027-03-03",
       "date_to": "2027-03-03",
@@ -1263,6 +843,113 @@
       }
     },
     {
+      "title": "【Aぇ! group】Aぇ! group LIVE TOUR 2027 ENJOYN",
+      "date_from": "2027-03-13",
+      "date_to": "2027-03-14",
+      "open_time": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "ファミリークラブ　\r\nhttps://www.familyclub.jp/",
+      "source_url": "https://kagawa-arena.com/event/1729/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "かがわマラソン 2027",
+      "date_from": "2027-03-21",
+      "date_to": "2027-03-21",
+      "open_time": null,
+      "start_time": "10:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "入場料無料",
+      "contact": "かがわマラソン実行委員会事務局（香川県交流推進課マラソン推進室）\r\nTEL: 087-832-3867\r\nE-mail：marathon@pref.kagawa.lg.jp",
+      "source_url": "https://kagawa-arena.com/event/1563/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "free",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-03-24",
+      "date_to": "2027-03-24",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1569/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "【MISIA】STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
+      "date_from": "2027-03-27",
+      "date_to": "2027-03-28",
+      "open_time": "16:00",
+      "start_time": "17:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "全席指定：15,500円（税込）",
+      "contact": null,
+      "source_url": "https://kagawa-arena.com/event/1559/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "paid",
+          "weekend"
+        ]
+      }
+    },
+    {
       "title": "プラセール フットサルスクール",
       "date_from": "2027-03-31",
       "date_to": "2027-03-31",
@@ -1274,6 +961,422 @@
       "price": null,
       "contact": "公式サイトにお問い合わせください。",
       "source_url": "https://kagawa-arena.com/event/1534/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "【サカナクション】SAKANAQUARIUM 2026-2027 “透明”",
+      "date_from": "2027-04-03",
+      "date_to": "2027-04-04",
+      "open_time": "17:00",
+      "start_time": "18:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "アリーナSS指定　¥16,500\r\nS指定／S着席指定　¥13,200\r\nA指定／A着席指定　¥8,800\r\nB指定　¥6,000",
+      "contact": "YUMEBANCHI（岡山）\r\n086-231-3531（平日 12:00～17:00）",
+      "source_url": "https://kagawa-arena.com/event/1633/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-04-07",
+      "date_to": "2027-04-07",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1570/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-04-14",
+      "date_to": "2027-04-14",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1571/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-04-21",
+      "date_to": "2027-04-21",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1572/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 第36節 香川ファイブアローズ vs 鹿児島レブナイズ",
+      "date_from": "2027-04-24",
+      "date_to": "2027-04-25",
+      "open_time": null,
+      "start_time": null,
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "株式会社ファイブアローズ\r\nメール：t.fivearrows@gmail.com\r\n電話：087-813-7120（平日 10:00～18:00）",
+      "source_url": "https://kagawa-arena.com/event/1417/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-04-28",
+      "date_to": "2027-04-28",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1573/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "ソフトダーツプロフェッショナルツアージャパン／フラワーカップ2027",
+      "date_from": "2027-04-29",
+      "date_to": "2027-04-29",
+      "open_time": "09:00",
+      "start_time": "10:00",
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": "入場料無料",
+      "contact": "info@one-ep.co.jp",
+      "source_url": "https://kagawa-arena.com/event/1436/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "other",
+        "genres": [],
+        "flags": [
+          "free",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-05-12",
+      "date_to": "2027-05-12",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1631/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "【SPITZ】SPITZ JAMBOREE TOUR 2027 “kettle”",
+      "date_from": "2027-05-15",
+      "date_to": "2027-05-16",
+      "open_time": "17:00",
+      "start_time": "18:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "5月15日　券種/料金　13,500円（税込）\r\n5月16日　券種/料金　12,000円（税込）",
+      "contact": "デューク高松 087-822-2520（平日11:00～17:00）",
+      "source_url": "https://kagawa-arena.com/event/1638/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "paid",
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "【矢沢永吉】EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
+      "date_from": "2027-05-19",
+      "date_to": "2027-05-19",
+      "open_time": "15:30",
+      "start_time": "17:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "S席　23,000円\r\n注釈付きS席　18,000円\r\nA席　9,000円\r\n立見　6,500円",
+      "contact": "音\r\nTEL：03-3582-3030",
+      "source_url": "https://kagawa-arena.com/event/1495/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "paid"
+        ]
+      }
+    },
+    {
+      "title": "【HANA】 HANA Arena Tour 2027 “Born to Bloom Ⅱ”",
+      "date_from": "2027-05-22",
+      "date_to": "2027-05-23",
+      "open_time": "16:00",
+      "start_time": "17:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "SS指定席￥18,000\r\n一般指定席￥13,000\r\n着席指定席￥13,000",
+      "contact": "デューク高松 087-822-2520（平日11:00～17:00）",
+      "source_url": "https://kagawa-arena.com/event/1639/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-05-26",
+      "date_to": "2027-05-26",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1632/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "【あいみょん】 AIMYON TOUR 2027 &#8211; cosmic % &#8211;",
+      "date_from": "2027-05-29",
+      "date_to": "2027-05-30",
+      "open_time": "17:00",
+      "start_time": "18:00",
+      "end_time": null,
+      "description": null,
+      "image_url": null,
+      "price": "指定席￥10,000",
+      "contact": "デューク高松 087-822-2520（平日11:00～17:00）",
+      "source_url": "https://kagawa-arena.com/event/1640/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "performance",
+        "genres": [
+          "music"
+        ],
+        "flags": [
+          "night",
+          "weekend"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-06-02",
+      "date_to": "2027-06-02",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1699/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-06-09",
+      "date_to": "2027-06-09",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1700/",
+      "source_type": "hybrid_api_scraping",
+      "venue_name": null,
+      "status": null,
+      "body": null,
+      "tags": {
+        "type": "sports",
+        "genres": [
+          "sports"
+        ],
+        "flags": [
+          "night"
+        ]
+      }
+    },
+    {
+      "title": "プラセール フットサルスクール",
+      "date_from": "2027-06-23",
+      "date_to": "2027-06-23",
+      "open_time": "17:00",
+      "start_time": null,
+      "end_time": "21:00",
+      "description": null,
+      "image_url": null,
+      "price": null,
+      "contact": "公式サイトにお問い合わせください。",
+      "source_url": "https://kagawa-arena.com/event/1701/",
       "source_type": "hybrid_api_scraping",
       "venue_name": null,
       "status": null,

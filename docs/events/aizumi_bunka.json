@@ -1,213 +1,27 @@
 {
   "venue_id": "aizumi_bunka",
   "venue_name": "藍住町総合文化ホール",
-  "last_success_at": "2026-09-27",
+  "last_success_at": "2026-12-26",
   "events": [
     {
-      "title": "親子で楽しむクラシック",
-      "date_from": "2026-09-05",
-      "date_to": "2026-09-05",
+      "title": "【終了】人間国宝　五街道雲助・古今亭志ん丸　ふたり会",
+      "date_from": "2026-12-06",
+      "date_to": "2026-12-06",
       "open_time": null,
       "start_time": null,
       "end_time": null,
-      "description": "日本テレマン協会　特別演奏会 in 藍住町\r\n親子で楽しむクラシック\r\n\r\n　関西を拠点に活動するテレマン室内オーケストラがお届けするクラシック・コンサート。\r\n　親子でお楽しみいただける楽曲を中心に、オーケストラの指揮者を体験できるコーナーや一緒に歌える曲もあり、聴くだけではなく参加して楽しめるコンサートです。\r\n\r\n　\r\n\r\n日時\r\n\r\n　令和８年９月５日（土曜日）　２回公演\r\n　①開演／午前11時（開場／午前10時30分）\r\n　②開演／午後２時（開場／午後１時30分）\r\n\r\n場所\r\n\r\n　藍住町総合文化ホール　小ホール\r\n\r\nプログラム\r\n\r\n　おもちゃのチャチャチャ／越部信義\r\n　楽器紹介・指揮者体験コーナー\r\n　アイネ・クライネ・ナハトムジーク／W.A.モーツァルト　ほか\r\n\r\n入場料【全席自由席】\r\n\r\n　親子ペア　1,000円\r\n　※３人目からは１人500円追加\r\n　※３歳以下膝上鑑賞無料\r\n\r\nチケット取扱い\r\n\r\n　藍住町総合文化ホール\r\n\r\nヴァイオリン体験コーナー\r\n\r\n　公演終了後にヴァイオリン体験コーナー（10名様限定）がございます。\r\n　ご希望の方はチケット",
-      "image_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026071300021/file_contents/oyako.jpg",
+      "description": "この公演は終演しました。\r\n\r\n人間国宝　五街道雲助・古今亭志ん丸　ふたり会\r\n\r\n　今回の「江戸落語を楽しむ会」は、スペシャルバージョンです。藍住でお馴染みの古今亭志ん丸師匠に加え、人間国宝(重要無形文化財保持者)の五街道雲助師匠をお迎えして、たっぷり江戸落語を堪能していただきます。それも二席ずつ。腹を抱えて笑える滑稽噺としんみり聴かせる人情噺をお届け。二席はネタ出し、そしてもう二席は何が出てくるのかのお楽しみ。徳島で人間国宝の話芸をたっぷり二席聴けるまたとない機会です。志ん丸師匠は滑稽噺「野ざらし」、トリネタは雲助師匠の「夜鷹そば屋」。この話は新作落語「ラーメン屋」を雲助師匠が江戸に時代を置き換えて練り上げた人情噺です。大勢様のお運びをお持ちしております。\r\n\r\n\r\n\r\n日時\r\n\r\n令和８年12月６日(日曜日)\r\n開演／午後２時（開場／午後１時30分）\r\n\r\n場所\r\n\r\n藍住町総合文化ホール　大ホール\r\n\r\n出演者\r\n\r\n五街道雲助、古今亭志ん丸\r\n\r\n演目\r\n\r\n◆古今亭志ん丸　落語「野ざらし」\r\n◆五街道雲助　落語　お楽しみ\r\n◆対談　雲助、落語・師匠を語る\r\n　～中入り～\r\n",
+      "image_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026052100015/file_contents/omote.jpg",
       "price": null,
       "contact": null,
-      "source_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026071300021/",
+      "source_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026052100015/",
       "source_type": "web",
       "venue_name": "藍住町総合文化ホール",
       "status": null,
-      "body": "開催分: 2026年09月05日（土）",
+      "body": "開催分: 2026年12月06日（日）",
       "tags": {
         "type": "other",
-        "genres": [
-          "kids"
-        ],
-        "flags": [
-          "weekend",
-          "family"
-        ]
-      }
-    },
-    {
-      "title": "珠玉の映画音楽＆クラシック名曲選（日本テレマン協会　特別演奏会 in 藍住町）",
-      "date_from": "2026-09-05",
-      "date_to": "2026-09-05",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "日本テレマン協会　特別演奏会 in 藍住町\r\n珠玉の映画音楽＆クラシック名曲選\r\n\r\n　関西を拠点に活動するテレマン室内オーケストラがお届けするクラシック・ミニコンサート。\r\n　懐かしの映画音楽とクラシックの名曲で優雅な午後をお過ごしください。\r\n\r\n　　　　　　\r\n\r\n日時\r\n\r\n　令和８年11月15日（日曜日）　開演／午後２時（開場／午後１時30分）\r\n　※約30分のミニコンサートです。\r\n\r\n場所\r\n\r\n　藍住町総合文化ホール　小ホール\r\n\r\nプログラム\r\n\r\n　映画「エデンの東」より\r\n　映画「ひまわり」より\r\n　映画映画「卒業」より\r\n　J.シュトラウスⅡ／美しく青きドナウ　ほか\r\n\r\n入場料【全席自由席】\r\n\r\n　一般　1,000円\r\n\r\nチケット取扱い\r\n\r\n　藍住町総合文化ホール\r\n\r\n主催・共催・助成\r\n\r\n　主催：日本テレマン協会\r\n　共催：藍住町総合文化ホール\r\n　助成：文化庁文化芸術振興費補助金（劇場・音楽堂等と芸術団体との連携による地域活動基盤形成支援事業）｜独立行政法人日本芸術文化振興会\r\n\r\nお問合せ\r\n\r\n　藍住町総合文化ホール　088-637-3344",
-      "image_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026090400016/file_contents/261115B.jpg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026090400016/",
-      "source_type": "web",
-      "venue_name": "藍住町総合文化ホール",
-      "status": null,
-      "body": "開催分: 2026年09月05日（土）",
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music",
-          "theater"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "親子で楽しむクラシックVol.2（日本テレマン協会　特別演奏会 in 藍住町）",
-      "date_from": "2026-09-05",
-      "date_to": "2026-09-05",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "日本テレマン協会　特別演奏会 in 藍住町\r\n親子で楽しむクラシックVol.2\r\n\r\n　関西を拠点に活動するテレマン室内オーケストラがお届けするクラシック・コンサート。\r\n　親子でお楽しみいただける楽曲を中心に、オーケストラの指揮者を体験できるコーナーや一緒に歌える曲もあり、聴くだけではなく参加して楽しめるミニコンサートです。\r\n\r\n　　　　　　　\r\n\r\n日時\r\n\r\n　令和８年11月15日（日曜日）\r\n　開演／午前11時（開場／午前10時30分）\r\n　※約30分のミニコンサートです。\r\n\r\n場所\r\n\r\n　藍住町総合文化ホール　小ホール\r\n\r\nプログラム\r\n\r\n　L.アンダーソン／ワルツを踊る猫\r\n　楽器紹介・指揮者体験コーナー\r\n　W.A.モーツァルト／ディヴェルティメント　ほか\r\n\r\n入場料【全席自由席】\r\n\r\n　ペアチケット　1,000円\r\n　※３人目からは１人500円追加\r\n　※３歳以下膝上鑑賞無料\r\n\r\nチケット取扱い\r\n\r\n　藍住町総合文化ホール\r\n\r\nヴァイオリン体験コーナー\r\n\r\n　公演終了後にヴァイオリン体験コーナー（10名様限定）がございます。\r\n　ご希望の方はチケッ",
-      "image_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026090400030/file_contents/261115.jpg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026090400030/",
-      "source_type": "web",
-      "venue_name": "藍住町総合文化ホール",
-      "status": null,
-      "body": "開催分: 2026年09月05日（土）",
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music",
-          "kids"
-        ],
-        "flags": [
-          "weekend",
-          "family"
-        ]
-      }
-    },
-    {
-      "title": "命どぅ宝（公演：劇団文化座）",
-      "date_from": "2026-09-10",
-      "date_to": "2026-09-10",
-      "open_time": "18:00",
-      "start_time": "18:30",
-      "end_time": null,
-      "description": "命どぅ宝（公演：劇団文化座）\r\n\r\n1950年代、沖縄。戦後の復興と日本復帰に生涯をかけ戦い抜いた瀬長亀次郎と阿波根昌鴻の不屈の魂がいま再び蘇る感動の群像劇！\r\n\r\n\r\n\r\n日時\r\n\r\n令和8年9月10日（木曜日）開演／午後6時30分（開場／午後6時）\r\n\r\n場所\r\n\r\n　藍住町総合文化ホール　大ホール\r\n\r\n出演者\r\n\r\n　出演：白幡 大介、藤原 章寛　他　\r\n　作：杉浦 久幸\r\n　演出：鵜山 仁\r\n\r\n入場料(入場には鳴門市民劇場の会員登録が必要です)\r\n\r\n　入会金　　一般　　　　　　　　　2,500円　　\r\n　　　　　　小・中・高生及び学生　1,000円\r\n　月会費　　一般　　　　　　　　　2,500円　　\r\n　　　　　　小・中・高生及び学生　   500円\r\n\r\nチラシ\r\n\r\n　\r\n\r\n\r\n\r\n\t\r\n\r\n\r\n\r\n\t\r\n\r\n",
-      "image_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026061700039/file_contents/1.jpg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026061700039/",
-      "source_type": "web",
-      "venue_name": "藍住町総合文化ホール",
-      "status": null,
-      "body": "開催分: 2026年09月10日（木）",
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "culture"
-        ],
-        "flags": [
-          "night"
-        ]
-      }
-    },
-    {
-      "title": "TOKYOタクシー（藍住町シネマサロンVol.7）",
-      "date_from": "2026-09-12",
-      "date_to": "2026-09-12",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "TOKYOタクシー（藍住町シネマサロンVol.7）\r\n\r\n『男はつらいよ』シリーズをはじめ、数多くの名作を生み出してきた山田洋次監督の91本目となる最新作。\r\n松竹創業130周年記念作品。\r\n\r\nタクシー運転手とひとりの乗客――\r\n見知らぬ者同士だったふたりの、奇跡のような一日。\r\n観る人の心にあたたかな光を灯す珠玉のヒューマンドラマ。\r\n\r\n\r\n&copy;2025映画「TOKYOタクシー」製作委員会\r\n\r\n日時\r\n\r\n　令和8年9月12日（土曜日） 2回上映\r\n　上映時間／(1)午前10時30分から、(2)午後2時から（上映時間103分）\r\n\r\n場所\r\n\r\n　藍住町総合文化ホール　大ホール\r\n\r\n出演者　ほか\r\n\r\n倍賞千恵子　木村拓哉\r\n蒼井優　迫田孝也　優香　中島瑠菜\r\n神野三鈴　イ・ジュニョン　マキタスポーツ　北山雅康　木村優来　\r\n小林稔侍　笹野高史\r\n\r\n脚本：山田洋次　朝原雄三　音楽：岩崎太整\r\n原作：映画「パリタクシー」（監督：クリスチャン・カリオン）\r\n撮影：近森眞史　美術：西村貴志　照明：土山正人　編集：杉本博史　録音：長村翔太\r\n企画：石塚慶生　プロデューサー：",
-      "image_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026030500042/file_contents/2025TOKYO.jpg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026030500042/",
-      "source_type": "web",
-      "venue_name": "藍住町総合文化ホール",
-      "status": null,
-      "body": "開催分: 2026年09月12日（土）",
-      "tags": {
-        "type": "screening",
         "genres": [],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "令和8 年度 在宅医療・介護連携推進事業 第13 回一般公開講座 演題 やさしさを伝える技術 “ユマニチュード® ”",
-      "date_from": "2026-09-13",
-      "date_to": "2026-09-13",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "令和8 年度 在宅医療・介護連携推進事業 第13 回一般公開講座\r\n演題 やさしさを伝える技術 &ldquo;ユマニチュード&reg; &rdquo;\r\n\r\nご家族や身近な方との関わりで「どう声をかけたらいいのだろう」と感じたことはありませんか。\r\nユマニチュードは「あなたは私にとって大切な存在です」という思いを伝えるコミュケーションの方法です。\r\n認知症への理解を深めながら、安心につながる声掛けや接し方を、わかりやすく学んでみませんか。\r\n\r\n\r\n\r\n日時\r\n\r\n令和８年９月13日（日曜日）開演 午後1 時50 分（受付 午後1 時～）/ 終演 午後3 時30 分\r\n\r\n場所\r\n\r\n　藍住町総合文化ホール　大ホール\r\n\r\n出演者（講師）\r\n\r\n　関西医科大学 看護学部・看護学研究科 教授\r\n   日本ユマニチュード学会 認定インストラクター\r\n   伊東 美緒 先生　\r\n\r\n入場料\r\n\r\n　無料\r\n\r\nチラシ\r\n\r\n　チラシデータ[PDF：750KB]\r\n\r\n主催・お問合せ\r\n\r\n主催：板野郡医師会 共催：松茂町・北島町・藍住町・板野町・上板町\r\n\r\n連絡先　板野郡医師会：088 6",
-      "image_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026082900012/file_contents/A4002.jpg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026082900012/",
-      "source_type": "web",
-      "venue_name": "藍住町総合文化ホール",
-      "status": null,
-      "body": "開催分: 2026年09月13日（日）",
-      "tags": {
-        "type": "lecture",
-        "genres": [
-          "science"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "【終了】藍住町クラシック音楽シリーズ　ピアノ四重奏～N響メンバーと松田華音が紡ぐ至福のひととき～",
-      "date_from": "2026-09-20",
-      "date_to": "2026-09-20",
-      "open_time": "13:30",
-      "start_time": "14:00",
-      "end_time": null,
-      "description": "この公演は終演しました。\r\n\r\n藍住町クラシック音楽シリーズ\r\nピアノ四重奏～N響メンバーと松田華音が紡ぐ至福のひととき～\r\n\r\n　NHK交響楽団第1コンサートマスターの長原幸太さんをはじめとした、豪華N響メンバーと、ロシア音楽を得意とするピアニスト松田華音さんによるピアノ四重奏のコンサートです。上質で豊かな空間をお楽しみください。\r\n\r\n\r\n\r\n日時\r\n\r\n令和8年9月20日（日曜日）　開演／午後2時（開場／午後1時30分）\r\n\r\n場所\r\n\r\n藍住町総合文化ホール　大ホール\r\n\r\n出演者\r\n\r\n　松田 華音（ピアノ）　\r\n　長原 幸太（ヴァイオリン）   \r\n　飛澤 浩人（ヴィオラ）\r\n　藤森 洸一（チェロ）\r\n\r\nプログラム\r\n\r\n　モーツァルト／ピアノ四重奏曲 第1番 K.478\r\n　シューマン／ピアノ四重奏曲 作品47\r\n　タネーエフ／ピアノ四重奏曲 作品20\r\n\r\n※曲目・曲順は変更になる場合があります。あらかじめご了承ください。\r\n\r\n入場料【全席指定席】\r\n\r\n一般　　　　4,000円（当日4,500円）\r\n高校生以下　1,000円（当日1,500円）\r\n藍住町民券　3,",
-      "image_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026032900017/file_contents/A4_07__1.jpg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026032900017/",
-      "source_type": "web",
-      "venue_name": "藍住町総合文化ホール",
-      "status": null,
-      "body": "開催分: 2026年09月20日（日）",
-      "tags": {
-        "type": "other",
-        "genres": [
-          "music"
-        ],
-        "flags": [
-          "weekend"
-        ]
-      }
-    },
-    {
-      "title": "JOKI Wind Ensemble Concert ～小編成吹奏楽によるコンサート～",
-      "date_from": "2026-09-27",
-      "date_to": "2026-09-27",
-      "open_time": null,
-      "start_time": null,
-      "end_time": null,
-      "description": "JOKI Wind Ensemble Concert ～小編成吹奏楽によるコンサート～\r\n\r\n「joki（ヨキ）」は、フィンランド語で「川」を意味します。徳島を代表する吉野川をはじめ、多くの川が人々の暮らしを支えるこの地にちなみ、一人ひとりの音が水源のように集まり、豊かな流れとなって美しいハーモニーを奏でる吹奏楽団を目指して名付けました。「良き」音楽、「良き」仲間、「良き」演奏を届けたいという願いも込めています。\r\n本演奏会では、小編成吹奏楽ならではの繊細で豊かな響きを通して、音楽の楽しさや感動を広くお届けするとともに、徳島の吹奏楽文化のさらなる発展につながる機会となることを願っています。\r\n\r\n\r\n\r\n日時\r\n\r\n令和８年９月27日（日曜日）開演 午後２時（開場 午後1 時30分） \r\n\r\n場所\r\n\r\n　藍住町総合文化ホール　大ホール\r\n\r\n出演者\r\n\r\n　指揮：三宅孝典（特別出演）\r\n　演奏：JOKI　Wind Ensemble(徳島県吹奏楽連盟役員)\r\n　\r\n\r\n入場料\r\n\r\n　500円（全自由席）\r\n\r\nチラシ\r\n\r\n　チラシデータ[PDF：2.15MB]\r\n\r\n入場券販売所\r",
-      "image_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026082900029/file_contents/JOKI002__1.jpg",
-      "price": null,
-      "contact": null,
-      "source_url": "https://www.town.aizumi.lg.jp/bunka-h/event_docs/2026082900029/",
-      "source_type": "web",
-      "venue_name": "藍住町総合文化ホール",
-      "status": null,
-      "body": "開催分: 2026年09月27日（日）",
-      "tags": {
-        "type": "performance",
-        "genres": [
-          "music"
-        ],
         "flags": [
           "weekend"
         ]
